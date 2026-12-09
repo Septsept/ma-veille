@@ -1,8 +1,349 @@
 {
-  "lastRun": "2026-12-06T06:55:00+01:00",
+  "lastRun": "2026-12-07T06:55:00+01:00",
   "nextRun": "demain vers 6 h 45",
   "note": "Mediapart, L'Humanité, So Foot et Alternatives Économiques ne sont pas lisibles par la veille automatique : leurs sujets peuvent apparaître via d'autres médias.",
   "days": [
+    {
+      "date": "2026-12-07",
+      "items": [
+        {
+          "image": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/LOUD_erde_with_the_VALORANT_Champions_2026_trophy_9294f718c8.jpg",
+          "publishedAt": "2026-12-07T02:02:00+00:00",
+          "source": "Strafe Esports",
+          "summary": "Riot a dévoilé les récompenses régionales de la saison 2026 de Valorant. Pour les Amériques, erde (LOUD) remporte les titres de joueur de l'année et de meilleur IGL, et Romanilly celui de meilleur coach. En EMEA, marteen (Gentle Mates) est élu joueur de l'année, Jamppi (Vitality) meilleur IGL.",
+          "tab": "esport",
+          "title": "VCT Awards 2026 : erde (LOUD) sacré meilleur joueur et meilleur IGL des Amériques",
+          "url": "https://www.strafe.com/news/read/vct-awards-2026-full-list-winners-best-player-igl-duelist-and-all-major-categories/"
+        },
+        {
+          "image": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/2game_valorant_kickoff_2026_qualifier_b6df6604c4.jpg",
+          "publishedAt": "2026-12-07T01:47:00+00:00",
+          "source": "Strafe Esports",
+          "summary": "2GAME Esports a remporté dimanche le qualificatif brésilien en battant ELEVATE 3-1 en finale, sans perdre une seule série (6-0). L'équipe touche 100 000 dollars de soutien de Riot et disputera en janvier à São Paulo le Kickoff, dont les trois premiers iront au Masters Seoul.",
+          "tab": "esport",
+          "title": "VCT Americas : 2GAME retrouve l'élite en se qualifiant pour le Kickoff 2027",
+          "url": "https://www.strafe.com/news/read/2game-return-to-tier-1-after-qualifying-for-vct-americas-kickoff-2027/"
+        },
+        {
+          "image": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/fbi_lcs_lol_c90dc61569.jpg",
+          "publishedAt": "2026-12-06T21:46:00+00:00",
+          "source": "Strafe Esports",
+          "summary": "Team Liquid a officialisé l'arrivée de FBI, qui sort d'une saison 2026 difficile chez Dignitas, dernière des splits de printemps et d'été. Il rejoint Morgan, Josedeodo, Quid et Ackerman, sous la direction de l'entraîneur Spawn.",
+          "tab": "esport",
+          "title": "LCS 2027 : Team Liquid recrute FBI au poste d'ADC",
+          "url": "https://www.strafe.com/news/read/team-liquid-sign-fbi-as-their-new-adc-for-the-2027-lcs-season/"
+        },
+        {
+          "image": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/Caps_Red_Bull_League_of_Its_Own_2026_01c494e6fd.jpg",
+          "publishedAt": "2026-12-06T14:40:00+00:00",
+          "source": "Strafe Esports",
+          "summary": "Présenté à Barcelone lors du Red Bull League of Its Own, le nouvel effectif de G2 ne conserve que Caps et Hans Sama, rejoints notamment par Mikyx, Rooster et Lyncas. Le capitaine affirme vouloir encore devenir le meilleur et vise la LEC, le MSI et surtout un titre mondial qui lui manque.",
+          "tab": "esport",
+          "title": "LEC : Caps fait des Worlds son grand objectif avec le nouveau G2",
+          "url": "https://www.strafe.com/news/read/g2-caps-i-still-have-the-drive-to-become-the-best-and-worlds-is-my-biggest-goal/"
+        },
+        {
+          "image": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/jogo_futebol_riot_529980faa0.jpg",
+          "publishedAt": "2026-12-05T18:14:00+00:00",
+          "source": "Strafe Esports",
+          "summary": "Un informateur a diffusé des images présentées comme celles du projet de football de Riot, connu sous les noms de Project G, Griffin ou FLX. Il s'agirait d'un jeu d'arcade en 3 contre 3 avec des personnages dotés de capacités, prévu sur PC et consoles. Riot n'a rien confirmé.",
+          "tab": "esport",
+          "title": "Riot Games : des images du jeu de football en développement fuitent",
+          "url": "https://www.strafe.com/news/read/gameplay-footage-of-riot-games-rumored-football-game-leaks-online/"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/zidanebleus.jpg",
+          "publishedAt": "2026-12-06T18:44:00+01:00",
+          "source": "Foot Mercato, AFP via La DH",
+          "summary": "Le groupe des Bleus dépendra de leur quart de finale de Ligue des nations contre l'Espagne en mars. En cas de victoire, la France affrontera la Tchéquie, la Pologne et les îles Féroé ; en cas de défaite, l'Irlande, la Macédoine du Nord et l'Arménie.",
+          "tab": "football",
+          "title": "Euro 2028 : le tirage des qualifications réserve à la France la Tchéquie ou l'Irlande",
+          "url": "https://www.footmercato.net/a4266650424835200830-euro-2028-le-tirage-au-sort-complet-de-la-france-pour-les-qualifications"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo825788-1920x1080.jpg",
+          "publishedAt": "2026-12-06T22:42:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Pierre-Emile Højbjerg a donné la victoire à Marseille d'une frappe lointaine à la 93e minute, lors de la 13e journée. L'OM, sixième avant la rencontre, remonte à la deuxième place derrière le Paris Saint-Germain.",
+          "tab": "football",
+          "title": "Ligue 1 : l'OM bat Nice 1-0 au bout du temps additionnel et devient dauphin du PSG",
+          "url": "https://www.footmercato.net/a2272025388286611733-ligue-1-grace-a-un-bijou-surpuissant-de-hojbjerg-lom-fait-chuter-nice-sur-le-fil"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour826223-1920x1080.jpg",
+          "publishedAt": "2026-12-06T19:23:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Kudus a ouvert le score pour Tottenham à la 38e minute avant que Gabriel n'égalise de la tête à la 74e. Arsenal reste en tête du championnat mais enchaîne un cinquième match nul consécutif.",
+          "tab": "football",
+          "title": "Premier League : Arsenal tenu en échec 1-1 par Tottenham, cinquième nul de suite",
+          "url": "https://www.footmercato.net/a3317209181871583797-premier-league-arsenal-cale-encore-a-tottenham-et-laisse-filer-des-points-dans-le-derby"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kylian-mbappe-kritisch-1920x1080.jpg",
+          "publishedAt": "2026-12-06T15:09:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Touché à la cuisse gauche selon Onda Cero, Kylian Mbappé a manqué le déplacement à Bilbao et reste incertain pour la réception d'Arsenal en Ligue des champions mercredi. Sur le terrain de l'Athletic, Aurélien Tchouameni a été exclu après une demi-heure de jeu à la suite d'un recours à la VAR.",
+          "tab": "football",
+          "title": "Real Madrid : Mbappé blessé à la cuisse, Tchouameni expulsé à Bilbao",
+          "url": "https://www.footmercato.net/a1884055334315378349-real-madrid-kylian-mbappe-sest-blesse"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lepaul-rennes.jpg",
+          "publishedAt": "2026-12-06T19:17:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Porté par un doublé d'Estéban Lepaul, Rennes s'est imposé dans un match à rebondissements, conclu par un but d'Arnaud Nordin dans le temps additionnel. Brest avait réduit l'écart à la 96e minute par Gautier Lloris.",
+          "tab": "football",
+          "title": "Ligue 1 : Rennes renverse Brest 4-3 dans le derby breton",
+          "url": "https://www.footmercato.net/a1016876700642295822-ligue-1-porte-par-un-grand-esteban-lepaul-rennes-renverse-brest-dans-un-derby-fou"
+        },
+        {
+          "image": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_ap23078937_000017-scaled-e1796583801326-1200x630.jpg",
+          "publishedAt": "2026-12-06T20:00:00+01:00",
+          "source": "Public Sénat, LCP",
+          "summary": "Pour son premier grand meeting au Paris Event Center, Raphaël Glucksmann a promis la suppression du 49.3, la proportionnelle aux législatives et une dissolution s'il est élu, ainsi qu'une hausse de 85 à 150 euros des salaires inférieurs à 4 000 euros net. Martine Aubry, Jean-Marc Ayrault et Olivier Faure étaient présents ; les adhérents écologistes voteront du 10 au 13 décembre sur l'accord avec LFI.",
+          "tab": "presidentielle",
+          "tag": "Suivi",
+          "title": "Glucksmann réunit environ 12 000 personnes à Paris et propose la fin du 49.3",
+          "url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne"
+        },
+        {
+          "image": "https://img.youtube.com/vi/2WEAsI0Q6Ic/maxresdefault.jpg",
+          "publishedAt": "2026-12-05T19:22:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Les sénateurs ont rejeté par 219 voix contre 124 l'amendement Retailleau rendant le RSA dégressif dans le temps, tout en adoptant la baisse de crédits de 220 millions d'euros prévue pour l'accompagner. Le RSA étant une dépense obligatoire, l'État devrait compenser si le texte restait en l'état.",
+          "tab": "lois",
+          "title": "Budget 2027 : le Sénat coupe 220 millions d'euros sur le RSA mais rejette la réforme qui les justifiait",
+          "url": "https://www.publicsenat.fr/actualites/parlementaire/le-senat-reduit-le-budget-du-rsa-de-220-millions-pour-sadapter-a-une-reforme-finalement-rejetee"
+        },
+        {
+          "image": "https://img.youtube.com/vi/rZujrQcigjk/maxresdefault.jpg",
+          "publishedAt": "2026-12-04T17:35:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Un amendement prévoyant 90 millions d'euros pour prolonger après le 31 décembre 2026 le cumul de ces deux allocations a été rejeté. Entre 9 000 personnes selon le gouvernement et 15 000 selon APF Handicap pourraient perdre jusqu'à environ 584 euros par mois.",
+          "tab": "lois",
+          "title": "Handicap : le Sénat refuse de prolonger le cumul de l'ASS et de l'AAH",
+          "url": "https://www.publicsenat.fr/actualites/politique/handicap-pourquoi-le-rejet-de-la-prolongation-du-cumul-entre-ass-et-aah-vote-au-senat-inquiete-les-personnes-concernees"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-01/Capture%20d%27%C3%A9cran%202026-01-29%20154737.png?itok=SxoCjP06",
+          "publishedAt": "2026-12-04T08:42:00+01:00",
+          "source": "LCP",
+          "summary": "La proposition de loi écologiste impose aux magasins d'au moins 400 m2 de proposer au moins 100 produits alimentaires à prix coûtant, dont une part de bio. Adoptée en première lecture, elle part au Sénat, tout comme le texte sur l'indemnisation des sinistres liés au retrait-gonflement des argiles, voté en deuxième lecture.",
+          "tab": "lois",
+          "title": "L'Assemblée adopte un panier de 100 produits alimentaires à prix coûtant",
+          "url": "https://lcp.fr/actualites/panier-alimentaire-a-prix-coutant-cancer-du-sein-esclavage-les-quatre-victoires-des"
+        },
+        {
+          "publishedAt": "2026-12-06T12:17:00+01:00",
+          "source": "AFP via La DH, Iran International",
+          "summary": "Faute d'accord avec le parti ultraorthodoxe Judaïsme unifié de la Torah, Gadi Eisenkot a choisi la voie d'un gouvernement minoritaire, appuyé par les partis arabes Raam et Liste commune. Un vote de confiance doit avoir lieu à la Knesset dans les sept jours ; Benyamin Netanyahu promet de poursuivre la bataille.",
+          "tab": "international",
+          "tag": "Suivi",
+          "title": "Israël : Eisenkot opte pour un gouvernement minoritaire face à Netanyahu",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/06/israel-annoncer-un-gouvernement-ou-poursuivre-les-tractations-lheure-du-choix-pour-eisenkot-C35HL5BEOVDLBNTMFV6EE5L6LE/"
+        },
+        {
+          "publishedAt": "2026-12-06T20:47:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "Le président sortant devance Ousainou Darboe (34 %) et Talib Ahmed Bensouda (13 %), qui l'ont tous deux félicité. Le scrutin à un tour s'est tenu samedi ; la Constitution gambienne ne limite pas le nombre de mandats.",
+          "tab": "international",
+          "tag": "Suivi",
+          "title": "Gambie : Adama Barrow réélu pour un troisième mandat avec 39 % des voix",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/06/gambie-au-pouvoir-depuis-10-ans-le-president-barrow-rempile-pour-cinq-ans-KPYTIOOJRNHLPDER3CDHBGW3KQ/"
+        },
+        {
+          "publishedAt": "2026-12-07T01:27:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "Le CTP, de centre gauche, obtient 40,3 % des voix et 25 sièges sur 50, à un siège de la majorité absolue, devant l'UBP nationaliste du Premier ministre sortant (31,6 %). Une rencontre est prévue le 10 décembre à New York entre Antonio Guterres et les dirigeants des deux parties de l'île.",
+          "tab": "international",
+          "title": "Chypre du Nord : le parti favorable à la réunification remporte les législatives",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/07/chypre-du-nord-lopposition-pro-reunification-en-tete-des-legislatives-HYDHK4RW3VEL3E7E76DQ7RXNQI/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/Ze_20261206-165955.png",
+          "publishedAt": "2026-12-06T17:01:00+00:00",
+          "source": "The Kyiv Independent",
+          "summary": "Le président ukrainien est arrivé samedi au Royaume-Uni, où il doit voir des pilotes ukrainiens en formation et évoque d'importantes décisions communes avec Londres. Le cinquième sommet parlementaire de la Plateforme de Crimée se tient ce lundi à Londres.",
+          "tab": "international",
+          "title": "Zelensky en visite surprise au Royaume-Uni avant le sommet de la Plateforme de Crimée",
+          "url": "https://kyivindependent.com/zelensky-arrives-in-uk-for-surprise-visit-teases-important-joint-decisions-with-london/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2293369236_20261201-151716.jpg",
+          "publishedAt": "2026-12-06T14:32:00+00:00",
+          "source": "The Kyiv Independent, Meduza",
+          "summary": "Vladimir Poutine a décliné l'invitation américaine au sommet des 14 et 15 décembre et sera représenté par Sergueï Lavrov. Volodymyr Zelensky regrette que Kiev n'ait pas été convié et redit être prêt à un cessez-le-feu sur la ligne de front actuelle.",
+          "tab": "international",
+          "title": "G20 de Miami : Poutine envoie Lavrov, l'Ukraine pas invitée",
+          "url": "https://kyivindependent.com/putin-is-showing-who-sets-the-agenda-zelensky-responds-to-g20-meeting-snub-2/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-1230636830_20261206-182022_20261206-182121.jpg",
+          "publishedAt": "2026-12-06T18:22:17+00:00",
+          "source": "The Kyiv Independent",
+          "summary": "Un Boeing 757 exploité par le département américain de la Justice a atterri samedi soir à l'aéroport de Vnoukovo en provenance de Riga, avant de repartir un peu plus d'une heure plus tard, selon des données de suivi de vol citées par Reuters. Aucune visite officielle n'avait été annoncée.",
+          "tab": "international",
+          "title": "Un avion du gouvernement américain fait une brève escale à Moscou",
+          "url": "https://kyivindependent.com/us-government-plane-lands-in-moscow-with-no-visit-publicly-announced-flight-tracking-data-shows/"
+        },
+        {
+          "publishedAt": "2026-12-06T11:37:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "Nafiz Sobahe, à la tête des Brigades Ezzedine Al-Qassam depuis mai, a été tué dans un appartement de la ville de Gaza. L'hôpital Al-Chifa fait état de six morts dont deux enfants. Selon l'AFP, plus de 1 650 Palestiniens ont été tués depuis l'entrée en vigueur de la trêve.",
+          "tab": "guerres",
+          "title": "Gaza : le chef de la branche armée du Hamas tué dans une frappe israélienne",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/06/gaza-un-chef-militaire-du-hamas-et-cinq-personnes-tues-par-une-frappe-israelienne-CVUVLXC3X5CHNCYOUTTNZIK3NU/"
+        },
+        {
+          "publishedAt": "2026-12-06T11:27:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "Des partisans du Hezbollah manifestent depuis plusieurs jours contre le renvoi devant la justice d'une affaire de saisie d'explosifs appartenant au mouvement ; plus de 80 membres des forces de sécurité ont été blessés. Le gouvernement veut le désarmement du Hezbollah, qui s'y refuse.",
+          "tab": "guerres",
+          "title": "Liban : le président Aoun met en garde après des heurts entre partisans du Hezbollah et forces de l'ordre",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/06/le-president-libanais-avertit-des-consequences-dune-escalade-apres-les-manifestations-du-hezbollah-LRQVUS3UOZHDFLI67C4OW5NA7Q/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/09/GettyImages-2267260719_20260910-032202.jpg",
+          "publishedAt": "2026-12-06T09:54:15+00:00",
+          "source": "The Kyiv Independent",
+          "summary": "John Ratcliffe estime que Vladimir Poutine pourrait envisager des négociations si l'offensive d'hiver échoue à faire plier l'Ukraine. Il décrit une guerre en quasi impasse stratégique et juge que le Kremlin reçoit une évaluation trop optimiste de la situation.",
+          "tab": "guerres",
+          "title": "Ukraine : le directeur de la CIA évoque une impasse stratégique pour la Russie",
+          "url": "https://kyivindependent.com/putin-could-turn-to-diplomacy-if-russias-winter-offensive-fails-cia-director-says/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/occhicone_KI_dec-2-2026-13_20261202-184620.jpg",
+          "publishedAt": "2026-12-06T21:03:00+00:00",
+          "source": "The Kyiv Independent",
+          "summary": "Mykhaïlo Drapatyi affirme que la défense aérienne intercepte environ 80 % des drones à réaction de type Shahed, contre 95 % à presque 100 % pour les modèles classiques. Il signale une pénurie de missiles air-air pour les F-16 et les MiG.",
+          "tab": "guerres",
+          "title": "Ukraine : 80 % des drones russes à réaction désormais abattus, selon le commandant en chef",
+          "url": "https://kyivindependent.com/ukraine-now-shooting-down-80-of-russias-jet-powered-drones-drapatyi-says/"
+        },
+        {
+          "publishedAt": "2026-12-06T13:17:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "L'épidémie déclarée mi-mai en Ituri a fait plus de 6 000 morts pour plus de 12 000 cas confirmés. Dans l'est du pays, les massacres des ADF et les combats entre l'armée et la milice CRP compliquent la riposte ; deux chauffeurs transportant du matériel ont été tués samedi.",
+          "tab": "guerres",
+          "title": "RDC : les violences armées rendent la lutte contre Ebola presque impossible, alerte l'OMS",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/06/rdc-lescalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola-JJHIVG3YLJCK3AB4CXUB4IUPZM/"
+        },
+        {
+          "publishedAt": "2026-12-04T17:37:00+01:00",
+          "source": "ABC Bourse",
+          "summary": "La Réserve fédérale américaine annonce sa décision mercredi 9 décembre à 20 h ; les investisseurs anticipent une hausse de 0,25 point et scruteront le ton de son président Kevin Warsh. Les banques centrales d'Australie, de Nouvelle-Zélande, du Canada et de Suisse se prononcent aussi cette semaine. Le CAC 40 a gagné 2,9 % la semaine dernière.",
+          "tab": "economie",
+          "title": "Banques centrales : semaine chargée, la Fed attendue mercredi",
+          "url": "https://www.abcbourse.com/marches/agenda-du-7-au-11-decembre-la-fed-a-l-honneur-parmi-un-concert-de-banques-centr_707177"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/11/GettyImages-2294896178_20261116-163715_20261116-164305.jpg",
+          "publishedAt": "2026-12-06T15:09:09+00:00",
+          "source": "The Kyiv Independent",
+          "summary": "Cette tranche relève du programme de 8,1 milliards de dollars sur quatre ans approuvé en février 2026, dont environ 2,2 milliards ont déjà été versés. Le conseil d'administration du FMI doit encore valider ; le besoin de financement de l'Ukraine est estimé entre 30 et 35 milliards de dollars en 2027.",
+          "tab": "economie",
+          "title": "Ukraine : accord avec le FMI sur une tranche de 1,6 milliard de dollars",
+          "url": "https://kyivindependent.com/ukraine-reaches-deal-on-1-6-billion-imf-tranche-as-negotiations-conclude/"
+        },
+        {
+          "image": "https://static.blast-info.fr/stories/2026/open_graph-proces-pour-corruption-de-bollore-un-colon-au-tribunal-_kke6pOZT8mulRna4EbTjw.jpg",
+          "publishedAt": "2026-12-06T16:00:00+00:00",
+          "source": "Blast, AFP via Blick",
+          "summary": "Le procès dans l'affaire des ports africains se tient du 7 au 17 décembre au tribunal judiciaire de Paris. Vincent Bolloré est poursuivi pour corruption d'agent public étranger au Togo entre 2009 et 2011, aux côtés de l'ancien directeur général du groupe Gilles Alix. Blast, média indépendant engagé à gauche, a consacré une enquête au dossier.",
+          "tab": "economie",
+          "title": "Vincent Bolloré jugé pour corruption à Paris à partir de ce lundi",
+          "url": "https://www.blast-info.fr/articles/2026/proces-pour-corruption-de-bollore-un-colon-au-tribunal-_kke6pOZT8mulRna4EbTjw"
+        },
+        {
+          "image": "https://i.iranintl.com/images/rdk9umy0/production/a08e0107de9acfd166b5cf795fceb2cd96bd5deb-800x533.jpg?rect=0,57,800,420&w=1200&h=630&q=66&fit=max&auto=format",
+          "publishedAt": "2026-12-06T07:38:34+00:00",
+          "source": "Iran International (média d'opposition)",
+          "summary": "Selon John Ratcliffe, l'Iran devrait perdre la totalité de ses recettes pétrolières d'ici fin décembre, une première en 47 ans, sous l'effet du blocus naval américain en place depuis juillet. Le rial a franchi la barre des 3 millions pour un dollar. Source : Iran International, média d'opposition basé à l'étranger.",
+          "tab": "economie",
+          "title": "Iran : le directeur de la CIA prédit la fin des revenus pétroliers d'ici la fin de l'année",
+          "url": "https://www.iranintl.com/en/202612067219"
+        },
+        {
+          "publishedAt": "2026-12-06T06:00:00+00:00",
+          "source": "Reporterre",
+          "summary": "Au Porge, village ravagé par le feu cet été, habitants et forestiers se réunissent en ateliers pour réfléchir à ce qu'il faut replanter, sans attendre les pouvoirs publics. Le consensus reste difficile à trouver, mais des pistes émergent.",
+          "tab": "ecologie",
+          "title": "Gironde : après les incendies, habitants et forestiers débattent de l'avenir de la forêt",
+          "url": "https://reporterre.net/Mais-que-veux-tu-planter-ici-apres-les-incendies-forestiers-et-habitants-debattent-de-l"
+        },
+        {
+          "image": "https://images.euronews.com/articles/stories/10/02/01/71/1200x675_cmsv2_49dcc1b4-32d6-56de-840f-f9eb7924dbb6-10020171.jpg",
+          "publishedAt": "2026-12-04T10:07:00+01:00",
+          "source": "Euronews",
+          "summary": "Selon le centre de réflexion Ember, les renouvelables ont fourni environ 34 % de l'électricité mondiale en 2025, contre 33 % pour le charbon, une première depuis plus d'un siècle. Elles ont représenté environ 86 % des nouvelles capacités installées.",
+          "tab": "ecologie",
+          "title": "Électricité : les renouvelables ont dépassé le charbon dans le monde en 2025",
+          "url": "https://fr.euronews.com/2026/12/04/les-renouvelables-depassent-le-charbon-et-progressent-malgre-la-hausse-des-fossiles"
+        },
+        {
+          "image": "https://images.euronews.com/articles/stories/09/97/18/77/1200x675_cmsv2_7c24d8ac-bf45-551a-a1b0-52af0597925a-9971877.jpg",
+          "publishedAt": "2026-12-05T07:00:00+01:00",
+          "source": "Euronews",
+          "summary": "Publiée dans la revue Joule, une étude du centre de recherche de Jülich estime que 1,1 à 2,5 milliards d'euros par an, soit environ 2 % de plus que les dépenses actuelles, suffiraient à limiter les pannes en cascade sur un réseau européen dominé par l'éolien et le solaire.",
+          "tab": "ecologie",
+          "title": "Réseaux électriques : une étude chiffre la parade aux risques de black-out liés aux renouvelables",
+          "url": "https://fr.euronews.com/2026/12/05/transition-energetique-europeenne-plus-de-blackouts-une-solution-a-25-milliards"
+        },
+        {
+          "image": "https://i.iranintl.com/images/rdk9umy0/production/0fab1910cd633128bde80bbfcd6d36c9b1dd56b9-720x480.jpg?rect=0,51,720,378&w=1200&h=630&q=66&fit=max&auto=format",
+          "publishedAt": "2026-12-06T10:49:16+00:00",
+          "source": "Iran International (média d'opposition)",
+          "summary": "Des chiffres publiés par des médias iraniens attribuent ce dépérissement à la sécheresse, aux pénuries d'eau et à la pollution de l'air. Information rapportée par Iran International, média d'opposition basé à l'étranger.",
+          "tab": "ecologie",
+          "title": "Téhéran : plus de 75 000 arbres des parcs forestiers à abattre après des années de sécheresse",
+          "url": "https://www.iranintl.com/en/202612060641"
+        },
+        {
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY4OONl7PoCaw_4ZU7ft1xIr3ZQ4e1Xzbw4vigJ9jlY_IVIuqX1R4E2WCwnJdSuL6x4v8rfx9r3OQ7AqXJB1cpPd3LyoGhv2eNbO7oDkgTfUbLtO7DKKloy42hRX36XOIrRfcpfOor86dKMbLA9XL8Hiu4RjBPeMS4dQJ22Db78KSZqy9xOe8eOtINGw4/s1600/fbi-ai.png",
+          "publishedAt": "2026-12-05T12:00:00+00:00",
+          "source": "The Hacker News",
+          "summary": "Des attaquants utilisent depuis au moins octobre des outils d'IA autonomes, pilotés par des humains, contre des administrations, des forces de l'ordre et des infrastructures critiques. La CISA cite notamment ARTEX, retiré de GitHub mais dont 7 596 consoles exposées sont apparues après ce retrait.",
+          "tab": "tech",
+          "title": "Le FBI alerte sur des cyberattaques menées avec des agents IA autonomes",
+          "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+        },
+        {
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png",
+          "publishedAt": "2026-12-05T12:00:00+00:00",
+          "source": "The Hacker News",
+          "summary": "La CISA a ajouté à son catalogue des vulnérabilités activement exploitées deux failles de PingIDM (CVSS 9,3) et une d'Azure API Management (CVSS 9,8), cette dernière touchant le niveau classique. Les agences fédérales américaines ont jusqu'à ce 7 décembre pour corriger.",
+          "tab": "tech",
+          "title": "Failles critiques exploitées dans PingIDM et Azure API Management",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2025/12/Francetravail.webp",
+          "publishedAt": "2026-12-04T13:30:00+01:00",
+          "source": "Next",
+          "summary": "Le gouvernement a précisé la répartition des 200 millions d'euros de France 2030 annoncés en avril : 130 millions pour l'IA appliquée à la cyberdéfense et 70 millions pour les technologies souveraines, dont la cryptographie post-quantique et la sécurité des télécoms. Deux appels à projets suivront d'ici début 2027.",
+          "tab": "tech",
+          "title": "Cybersécurité de l'État : 130 millions pour l'IA et 70 millions pour le post-quantique",
+          "url": "https://next.ink/brief-article/cybersecurite-sept-mois-apres-lannonce-letat-precise-la-repartition-des-200-millions/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2024/05/Sans-titre-1-1024x529.jpg",
+          "publishedAt": "2026-12-04T16:11:00+01:00",
+          "source": "Next",
+          "summary": "Les Spaces, en bêta depuis le 1er décembre, permettent de réserver des contenus à un groupe choisi. Plus de 1 300 hébergeurs les ont activés en 24 heures, mais les contenus restent lisibles par l'hébergeur et les applications admises.",
+          "tab": "tech",
+          "title": "Bluesky : le protocole AT lance des espaces privés, sans chiffrement",
+          "url": "https://next.ink/272308/bluesky-co-le-protocole-at-a-maintenant-ses-spaces-prives/"
+        },
+        {
+          "publishedAt": "2026-12-07T06:55:00+01:00",
+          "source": "The MIT Press Reader",
+          "summary": "Il apparaît dans R.U.R., pièce de Karel Čapek écrite en 1920, et vient du tchèque robota, qui désigne le travail forcé. C'est son frère, le peintre Josef Čapek, qui lui avait suggéré ce terme pour nommer les travailleurs artificiels de la pièce.",
+          "tab": "savoir",
+          "title": "Le mot « robot » est né dans une pièce de théâtre tchèque",
+          "url": "https://thereader.mitpress.mit.edu/origin-word-robot-rur"
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "items": [
