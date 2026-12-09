@@ -1,8 +1,324 @@
 {
-  "lastRun": "2026-12-05T06:54:59+01:00",
+  "lastRun": "2026-12-06T06:55:00+01:00",
   "nextRun": "demain vers 6 h 45",
   "note": "Mediapart, L'Humanité, So Foot et Alternatives Économiques ne sont pas lisibles par la veille automatique : leurs sujets peuvent apparaître via d'autres médias.",
   "days": [
+    {
+      "date": "2026-12-06",
+      "items": [
+        {
+          "image": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/zekken_nrg_valorant_09d1a35a5c.jpg",
+          "publishedAt": "2026-12-05T00:51:00+00:00",
+          "source": "Strafe Esports",
+          "summary": "NRG a officialisé vendredi l'arrivée de zekken, passé par MIBR après une saison 2026 sans Masters ni Champions. Il rejoint Ethan, mada, skuba et eeiu, sous la direction de l'entraîneur bonkar. Le joueur avait remporté le Masters Madrid 2024 avec Sentinels.",
+          "tab": "esport",
+          "title": "Valorant : NRG recrute zekken et boucle son effectif 2027",
+          "url": "https://www.strafe.com/news/read/nrg-signs-zekken-and-finalizes-valorant-roster-for-2027/"
+        },
+        {
+          "image": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/LEC_2027_Transfer_Market_Rostermania_8ae1a941eb.jpg",
+          "publishedAt": "2026-12-04T12:36:00+00:00",
+          "source": "Strafe Esports",
+          "summary": "La saison démarre le 15 janvier avec Vitality contre GIANTX et Movistar KOI contre Karmine Corp ; G2, tenant du titre, entre en lice le 16 face à Team Heretics. Tous les matchs de saison régulière se jouent en Bo3, avec une dernière journée en déplacement les 20 et 21 février, hors de Berlin. Les six premiers disputent ensuite des playoffs en double élimination du 27 février au 14 mars.",
+          "tab": "esport",
+          "title": "LEC 2027 : Riot dévoile le calendrier du Winter Split",
+          "url": "https://www.strafe.com/news/read/riot-reveals-schedule-for-the-first-three-weeks-of-the-2027-lec-winter-split/"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/estevao-6897295f1b0ff.jpg",
+          "publishedAt": "2026-12-05T15:29:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Caicedo, Emegha et Estêvão ont marqué pour Chelsea samedi lors de la 14e journée. Bradley Barcola a été exclu en début de seconde période pour une faute sur Chavarria. Chelsea remonte dans le top 6, Liverpool perd du terrain sur la tête.",
+          "tab": "football",
+          "title": "Premier League : Chelsea écrase Liverpool 3-0, Barcola expulsé",
+          "url": "https://www.footmercato.net/a2091837502313891901-premier-league-chelsea-humilie-liverpool-a-11-contre-10-apres-lexpulsion-de-bradley-barcola"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/igor-thiago.jpg",
+          "publishedAt": "2026-12-05T22:56:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Haaland avait ouvert le score sur penalty juste avant la pause, son 12e but en championnat, avant l'égalisation d'Igor Thiago à la 88e minute. City reste deuxième à trois points d'Arsenal, qui reçoit Tottenham dimanche à 17 h 30. Manchester United a de son côté battu Coventry 3-1.",
+          "tab": "football",
+          "title": "Premier League : Manchester City tenu en échec 1-1 à Brentford",
+          "url": "https://www.footmercato.net/a3304432966905506741-premier-league-manchester-city-se-fait-surprendre-sur-la-pelouse-de-brentford"
+        },
+        {
+          "publishedAt": "2026-12-05T23:17:00+01:00",
+          "source": "AFP via DH",
+          "summary": "Le Havre, lanterne rouge, a signé sa première victoire de la saison à Lens (1-0). Monaco s'est imposé 2-1 contre Angers grâce à un doublé d'Abline, tandis que le Paris FC (0-0 contre Le Mans) et Lille (1-1 contre Auxerre) ont calé. Le PSG compte 32 points, devant le Paris FC (24) et Monaco (23).",
+          "tab": "football",
+          "title": "Ligue 1 : Lens battu par Le Havre, Monaco remonte sur le podium",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/05/ligue-1-le-paris-fc-et-lille-patinent-monaco-remonte-ZYOQ524FMVCG7BXMU43ZSSXSGI/"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine496370-1920x1080.jpg",
+          "publishedAt": "2026-12-05T23:02:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Gavi, Anthony Gordon et Raphinha, auteur d'un doublé, ont marqué au Camp Nou. Le Barça reste en tête avec provisoirement neuf points d'avance sur le Real Madrid et enchaîne une huitième victoire de suite toutes compétitions confondues.",
+          "tab": "football",
+          "title": "Liga : sans Lamine Yamal, le Barça domine le Celta 4-1",
+          "url": "https://www.footmercato.net/a5903633570505757996-liga-meme-sans-lamine-yamal-le-fc-barcelone-surclasse-le-celta-de-vigo"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/pio-esposito-2627-1-1920x1080.jpg",
+          "publishedAt": "2026-12-05T19:58:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Frosinone menait de trois buts à la pause. Entré en jeu, Pio Esposito a réduit l'écart à la 73e minute, Luis Henrique a marqué à la 90e et Esposito a égalisé de la tête dans le temps additionnel.",
+          "tab": "football",
+          "title": "Serie A : mené 4-1, l'Inter arrache le nul 4-4 à Frosinone",
+          "url": "https://www.footmercato.net/a3962295835079080492-serie-a-luis-henrique-et-pio-esposito-portent-linter-milan-dans-une-folle-remontada-contre-frosinone"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotoseight367939.jpg",
+          "publishedAt": "2026-12-05T23:38:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Pour leur dernier match de l'année, joué en amical samedi à Sochaux, les Bleues se sont imposées grâce à un doublé de Liana Joseph et à des buts de Clara Mateo et Vicki Becho.",
+          "tab": "football",
+          "title": "Équipe de France féminine : large victoire 4-0 contre le Maroc",
+          "url": "https://www.footmercato.net/a3110955690155098552-amicaux-f-les-bleues-deroulent-face-au-maroc-pour-leur-derniere-de-lannee"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-05/Jean%20Luc%20melenchon.jpg?itok=52HQsqqm",
+          "publishedAt": "2026-12-05T08:20:00+01:00",
+          "source": "LCP",
+          "summary": "Le candidat de LFI tenait samedi son troisième grand rassemblement de l'automne dans la ville dont Édouard Philippe est maire. Selon LCP, LFI désigne désormais l'extrême droite et David Lisnard, passé devant Édouard Philippe dans les sondages, comme ses principaux adversaires.",
+          "tab": "presidentielle",
+          "title": "Mélenchon en meeting au Havre, sur les terres d'Édouard Philippe",
+          "url": "https://lcp.fr/actualites/en-meeting-au-havre-jean-luc-melenchon-defie-edouard-philippe-mais-lfi-a-deja-un-autre"
+        },
+        {
+          "image": "https://www.shango.media/wp-content/uploads/2026/12/france-info-f09f94b5-jean-luc-melenchon-au-havre-raphael-glucksmann-a-paris-un-week-end-de-duel-a-distance-pour-la-gauche.jpg",
+          "publishedAt": "2026-12-05T07:00:00+01:00",
+          "source": "Shango Media (d'après franceinfo)",
+          "summary": "Raphaël Glucksmann, désigné par la primaire socialiste, réunit ses soutiens dans le nord de Paris dans une salle d'environ 8 000 places ; son programme ne sera présenté qu'en janvier. Le communiste Fabien Roussel lance aussi sa campagne à Avion, près de Lens.",
+          "tab": "presidentielle",
+          "title": "Glucksmann et Roussel tiennent dimanche leur premier meeting de campagne",
+          "url": "https://www.shango.media/france-info-jean-luc-melenchon-au-havre-raphael-glucksmann-a-paris-un-week-end-de-duel-a-distance-pour-la-gauche-12119893"
+        },
+        {
+          "image": "https://img.youtube.com/vi/OsLPz2YjNSU/maxresdefault.jpg",
+          "publishedAt": "2026-12-05T12:46:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Par 192 voix contre 151, les sénateurs ont adopté un amendement LR qui retire environ 10 millions à l'Ofpra et 69 millions à l'accueil des demandeurs d'asile. Le gouvernement prévoyait déjà une baisse de 16,8 millions du budget de l'Ofpra. La gauche, le RDSE, les Indépendants et les sénateurs Renaissance ont voté contre.",
+          "tab": "lois",
+          "title": "Budget 2027 : le Sénat ajoute 79 millions d'euros de coupes sur l'asile",
+          "url": "https://www.publicsenat.fr/actualites/parlementaire/immigration-le-senat-alourdit-les-coupes-dans-le-budget-de-lofpra-charge-dexaminer-les-demandes-dasile"
+        },
+        {
+          "image": "https://img.youtube.com/vi/q3RUlHXgvrY/maxresdefault.jpg",
+          "publishedAt": "2026-12-05T01:19:00+01:00",
+          "source": "Public Sénat",
+          "summary": "À l'unanimité, les sénateurs ont réintroduit cette dotation annuelle versée aux régions depuis 2023, que le gouvernement avait supprimée. En cas de recours au 49.3, l'exécutif décidera s'il conserve la mesure dans le texte final.",
+          "tab": "lois",
+          "title": "Agriculture : le Sénat rétablit 100 millions d'euros pour l'installation des jeunes agriculteurs",
+          "url": "https://www.publicsenat.fr/actualites/parlementaire/agriculture-le-senat-retablit-a-lunanimite-une-subvention-de-100-millions-aux-regions-supprimee-par-le-gouvernement"
+        },
+        {
+          "image": "https://img.youtube.com/vi/ljwDsBPng1s/maxresdefault.jpg",
+          "publishedAt": "2026-12-04T16:42:00+01:00",
+          "source": "Public Sénat",
+          "summary": "L'amendement accélère le passage du 5e au 8e échelon, soit environ 400 euros brut par mois pour plus de 44 000 enseignants, pour un coût de 22 millions d'euros en 2027 pris sur le Pacte enseignant. Les amendements de gauche prévoyant 150 euros pour tous ont été rejetés.",
+          "tab": "lois",
+          "title": "Budget 2027 : le Sénat vote une hausse de salaire pour les enseignants en milieu de carrière",
+          "url": "https://www.publicsenat.fr/actualites/education/les-enseignants-francais-sont-devenus-les-smicards-de-lecole-europeenne-les-senateurs-votent-une-revalorisation-des-enseignants-dans-le-budget-2027"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/Screenshot%202026-12-04%20123438.png?itok=E56Kwt9o",
+          "publishedAt": "2026-12-04T13:30:00+01:00",
+          "source": "LCP",
+          "summary": "Le ministre des Comptes publics estime qu'une loi spéciale pourrait durer jusqu'à l'automne 2027 et alourdir le déficit d'au moins 15 milliards selon l'IGF. Sébastien Lecornu privilégie le 49.3 ; il tient une conférence de presse lundi, avant le retour du budget de la Sécurité sociale à l'Assemblée mardi.",
+          "tab": "lois",
+          "title": "Sans budget, près de 30 milliards d'euros d'engagements gelés, prévient David Amiel",
+          "url": "https://lcp.fr/actualites/ce-serait-une-catastrophe-ce-qui-pourrait-etre-bloque-jusqu-a-l-automne-2027-en-cas-d"
+        },
+        {
+          "publishedAt": "2026-12-06T02:57:00+01:00",
+          "source": "AFP via DH",
+          "summary": "L'opposante, prix Nobel de la paix 2025, se rendait samedi à Guanare pour une cérémonie religieuse ; des véhicules de presse ont été endommagés, sans blessé signalé. La présidente par intérim Delcy Rodriguez a condamné les violences et appelé au calme, sans fixer de date d'élection.",
+          "tab": "international",
+          "title": "Venezuela : le convoi de María Corina Machado attaqué à coups de pierres",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/06/venezuela-le-convoi-de-lopposante-machado-caillasse-rodriguez-appelle-au-calme-MWQV3XPLJRHR3HJKPLBZWFDKFE/"
+        },
+        {
+          "publishedAt": "2026-12-05T21:27:00+01:00",
+          "source": "AFP via DH",
+          "summary": "Plus de 1,1 million d'électeurs étaient appelés à voter samedi, en un seul tour. Le sortant Adama Barrow, qui brigue un troisième mandat, affronte notamment Ousainou Darboe et Talib Ahmed Bensouda ; les premiers résultats provisoires sont attendus à partir de dimanche.",
+          "tab": "international",
+          "title": "Gambie : dépouillement en cours après une présidentielle calme",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/05/gambie-debut-du-vote-pour-la-presidentielle-trois-candidats-dont-le-sortant-juges-favoris-SGP5JRRI3RFCTNRQOCRQ4QSE4Y/"
+        },
+        {
+          "publishedAt": "2026-12-05T12:47:00+01:00",
+          "source": "AFP via DH",
+          "summary": "L'ambassadeur américain à l'ONU prendra ses fonctions le 1er janvier. Le poste était vacant depuis le départ de Karoline Leavitt en août, et la Maison Blanche ne tenait plus de point presse régulier depuis.",
+          "tab": "international",
+          "title": "États-Unis : Mike Waltz nommé porte-parole de la Maison Blanche",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/05/mike-waltz-lambassadeur-des-etats-unis-a-lonu-nomme-nouveau-porte-parole-de-la-maison-blanche-WQB56YMLSNCVRMF2T7X5L2WZCQ/"
+        },
+        {
+          "publishedAt": "2026-12-05T15:57:00+01:00",
+          "source": "AFP via DH",
+          "summary": "En déplacement à Narva, le ministre des Affaires étrangères a annoncé une division par deux des visas touristiques délivrés aux Russes en 2027 par rapport à 2025. Les diplomates russes devront aussi obtenir une autorisation préalable pour circuler dans l'espace Schengen.",
+          "tab": "international",
+          "title": "En Estonie, Jean-Noël Barrot annonce deux fois moins de visas touristiques pour les Russes",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/05/en-estonie-le-chef-de-la-diplomatie-francaise-durcit-le-ton-face-a-moscou-TYQ5DLHF6VEVBJLT2YOVCR7XCA/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2305351267_20261201-151855.jpg",
+          "publishedAt": "2026-12-04T23:38:00+00:00",
+          "source": "The Kyiv Independent",
+          "summary": "L'UE, l'Otan, les conseillers à la sécurité du groupe E5, l'équipe ukrainienne et les émissaires américains Kushner et Witkoff ont tenu une réunion virtuelle consacrée aux garanties de sécurité. Aucune date n'est fixée pour la prochaine négociation avec la Russie, que Bruxelles appelle à s'engager sans délai.",
+          "tab": "international",
+          "title": "Ukraine : Européens, Ukrainiens et Américains accordent leurs positions avant de nouveaux pourparlers",
+          "url": "https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/"
+        },
+        {
+          "publishedAt": "2026-12-05T23:44:00+01:00",
+          "source": "Belga et AFP via DH",
+          "summary": "Au moins cinq personnes ont été blessées samedi, dont une fillette de 2 ans et son petit frère. Selon Zelensky, la Russie a lancé 123 drones et 25 missiles depuis vendredi soir ; les frappes ont fait au moins huit morts, dont quatre à Zaporijjia.",
+          "tab": "guerres",
+          "title": "Zaporijjia : un drone russe frappe près d'un sapin de Noël, deux enfants blessés",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/05/invasion-de-lukraine-une-frappe-russe-pres-dun-grand-sapin-de-noel-blesse-au-moins-5-personnes-dont-2-enfants-7ALDZKFPMJAAPGBPXZP3U45EYE/"
+        },
+        {
+          "publishedAt": "2026-12-05T22:04:00+01:00",
+          "source": "Belga via DH",
+          "summary": "Des séparatistes ont attaqué la mine d'or et de cuivre exploitée par le canadien Barrick et pris des otages. Un Australien, deux Sud-Africains et cinq Pakistanais ont été tués, ainsi qu'un soldat ; sept assaillants ont été abattus et plus de 1 000 ouvriers évacués.",
+          "tab": "guerres",
+          "title": "Pakistan : huit civils tués dans l'attaque d'une mine au Baloutchistan",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/05/trois-ressortissants-etrangers-parmi-huit-civils-tues-dans-une-attaque-au-pakistan-D77ZLBX6NZFANPU7N7PEYCUTVQ/"
+        },
+        {
+          "image": "https://i.iranintl.com/images/rdk9umy0/production/eb679b3e496287247dbfeda5b550d780a667dc10-1200x800.jpg?rect=0,85,1200,630&w=1200&h=630&q=66&fit=max&auto=format",
+          "publishedAt": "2026-12-05T11:12:00+00:00",
+          "source": "Iran International",
+          "summary": "Il a comparé la position de l'Iran à une bataille perdue par l'armée du Prophète pour avoir abandonné une position. Selon le commandement central américain, plus de 4 000 navires ont franchi le détroit sous protection américaine. Iran International est un média d'opposition basé à l'étranger.",
+          "tab": "guerres",
+          "title": "Ormuz : le négociateur en chef iranien refuse de relâcher l'emprise sur le détroit",
+          "url": "https://www.iranintl.com/en/202612055987"
+        },
+        {
+          "publishedAt": "2026-12-05T21:24:00+01:00",
+          "source": "Belga via DH",
+          "summary": "Le constructeur s'engage à investir plus de 7 milliards d'euros dans ses sites allemands. En échange, les salariés travailleront 2,5 heures de plus par semaine sans compensation et verront leurs primes réduites, jusqu'à fin 2031. L'accord doit encore être formellement approuvé.",
+          "tab": "economie",
+          "title": "Mercedes-Benz : accord avec IG Metall pour éviter les fermetures d'usines en Allemagne",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/05/accord-entre-direction-et-syndicats-de-mercedes-benz-pour-eviter-des-fermetures-dusines-7TVRWTMKOBDHTLMKCQZPVVVVYM/"
+        },
+        {
+          "image": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_00956940_000027-1200x630.jpg",
+          "publishedAt": "2026-12-05T11:59:00+01:00",
+          "source": "Public Sénat",
+          "summary": "L'activité de la plateforme de la Marne a chuté de 63 % après l'entrée en vigueur de la taxe en mars : le fret hebdomadaire est passé de 1 000 à 200 tonnes. La taxe rapporte environ 2,3 millions d'euros par mois à l'État, loin des 400 millions par an espérés. Les 79 salariés restants doivent être reclassés par le département.",
+          "tab": "economie",
+          "title": "L'aéroport de Vatry fermera d'ici 2029 après la taxe sur les petits colis",
+          "url": "https://www.publicsenat.fr/actualites/politique/contre-productive-et-suicidaire-pour-vatry-la-taxe-sur-les-petits-colis-precipite-le-declin-de-laeroport-jusqua-sa-fermeture"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2263254208_20261204-212012_20261204-212236.jpg",
+          "publishedAt": "2026-12-04T21:22:00+00:00",
+          "source": "The Kyiv Independent",
+          "summary": "La solde minimale des militaires passerait de 30 000 à 40 000 hryvnias par mois au 1er janvier, à condition d'ajouter plus de 100 milliards de hryvnias (environ 2,2 milliards de dollars) au budget 2027. Le projet de budget prévoit déjà un déficit de près de 1 700 milliards de hryvnias.",
+          "tab": "economie",
+          "title": "Ukraine : Zelensky promet une hausse de la solde minimale à 40 000 hryvnias",
+          "url": "https://kyivindependent.com/zelensky-announces-new-year-pay-raise-for-soldiers-if-government-can-secure-over-2-billion/"
+        },
+        {
+          "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/Moon-1.jpg",
+          "publishedAt": "2026-12-04T13:57:52+00:00",
+          "source": "404 Media",
+          "summary": "L'organe de contrôle du Congrès américain reprend une estimation de Deloitte, entre 343 et 566 milliards de dollars sur 2026-2050, centrée notamment sur l'hélium 3. Il souligne qu'aucune technologie d'extraction lunaire n'a encore été démontrée en conditions réelles.",
+          "tab": "economie",
+          "title": "Exploitation minière de la Lune : un marché de plus de 300 milliards de dollars d'ici 2050, selon le GAO",
+          "url": "https://www.404media.co/the-u-s-government-wants-to-mine-the-moon-and-make-300-billion/"
+        },
+        {
+          "publishedAt": "2026-12-05T06:10:00+00:00",
+          "source": "Reporterre",
+          "summary": "Les captures de bulots reculent sous l'effet du réchauffement de la mer. À Granville, la baisse des quotas ne suffisant plus, un plan de sortie de la pêcherie a été décidé.",
+          "tab": "ecologie",
+          "title": "Réchauffement : le bulot s'effondre dans la Manche",
+          "url": "https://reporterre.net/Star-des-plateaux-de-fruits-de-mer-le-bulot-s-effondre-en-France"
+        },
+        {
+          "publishedAt": "2026-12-05T06:00:00+00:00",
+          "source": "Reporterre",
+          "summary": "Ouverte le 6 novembre entre Castres et Toulouse, l'autoroute est très peu empruntée selon un reportage de Reporterre. Élus, riverains et agriculteurs critiquent un péage jugé trop cher et des itinéraires gratuits dégradés.",
+          "tab": "ecologie",
+          "title": "Autoroute A69 : un mois après l'ouverture, une route peu fréquentée",
+          "url": "https://reporterre.net/Hors-de-prix-et-deconnectee-de-la-realite-les-debuts-calamiteux-de-l-autoroute-A69"
+        },
+        {
+          "image": "https://r2.vert.eco/2026/12/04150243/image-42c26cde-a248-8012-969a-dfeee5f6eeb9.jpg",
+          "publishedAt": "2026-12-05T07:00:00+01:00",
+          "source": "Vert",
+          "summary": "Le projet prévoit 116 enneigeurs et 9,1 km de canalisations, pour près de 100 000 m3 d'eau supplémentaires par an. Le commissaire enquêteur avait rendu un avis défavorable en août 2025 en raison des risques pour l'eau potable de la vallée.",
+          "tab": "ecologie",
+          "title": "Serre-Chevalier poursuit l'installation de canons à neige malgré un avis défavorable",
+          "url": "https://vert.eco/climat/cest-la-course-a-lor-blanc-dans-les-hautes-alpes-serre-chevalier-poursuit-linstallation-de-canons-a-neige-malgre-un-avis-defavorable/"
+        },
+        {
+          "publishedAt": "2026-12-06T02:04:00+01:00",
+          "source": "Belga et AFP via DH",
+          "summary": "De fortes pluies ont frappé San Vicente, dans la province côtière de Manabí, touchant une centaine de maisons ; plusieurs personnes sont portées disparues. Les intempéries avaient déjà fait 38 morts dans le pays depuis fin août.",
+          "tab": "ecologie",
+          "title": "Équateur : au moins trois morts dans des inondations liées à El Niño",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/06/climat-equateur-au-moins-trois-morts-dans-des-inondations-liees-a-el-nino-WB3IOMA52ZEWPKNSP5UILD57ME/"
+        },
+        {
+          "publishedAt": "2026-12-06T03:34:00+01:00",
+          "source": "Belga via DH",
+          "summary": "Les deux entreprises affirment avoir chacune identifié des failles dans des protocoles qui sécurisent internet aujourd'hui, sans menace immédiate pour le public, et les avoir signalées au gouvernement américain. Selon le New York Times, la NSA leur a demandé de suspendre ces recherches.",
+          "tab": "tech",
+          "tag": "Suivi",
+          "title": "Anthropic et OpenAI disent avoir trouvé des faiblesses dans la cryptographie actuelle",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/06/anthropic-et-openai-ont-decouvert-des-faiblesses-dans-la-cryptographie-QANMHGFV7ZEVPEAKDWBPKWGIRE/"
+        },
+        {
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgczSftYv401DpiIjdny_9cqjVpNHCO7HH9vfHvW8EJTDYJOSYeYT7qgIZaDTF0HsTdPnNo5CLYtChhjXREwmuSMxGXuvjCW9VvLzqKU22X0Oqt-R9usAVbcE7Y-qTHpzB5YRW-auOj_o_1rwl0HnSSGDQ7YBDUmGaMHBKKXNR2X39EaPBDF1Feq_TknWU/s1600/chrome-tls.jpg",
+          "publishedAt": "2026-12-05T00:00:00+00:00",
+          "source": "The Hacker News",
+          "summary": "À partir du 15 mars 2027, les sites dont la chaîne de certificats contient une clé d'autorité ECDSA P-256 afficheront un avertissement plein écran. Google invoque l'urgence accrue de la transition post-quantique ; environ 27,5 % des nouveaux certificats TLS de novembre sont concernés.",
+          "tab": "tech",
+          "title": "Chrome cessera de faire confiance aux autorités de certification en P-256 en mars 2027",
+          "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+        },
+        {
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZQqU6b1iqH4-VsBg1RwK7oAiQBbY9bg-TBfZK5xFCoEUTtqwgYYjvaCtKNs6gysNk3vwi_-G7mzsNXWhlaaN331jcfPby9oHoTpFThFyk31cgbxd9EQ47L6LdIzZgEBmVOXSr4T_szYFQiBKK4lw-Yvo0UnT62kwwhyXwNeT4hYyPDrBCkeplDkK2exgL/s1600/uk-ransomware.png",
+          "publishedAt": "2026-12-04T00:00:00+00:00",
+          "source": "The Hacker News",
+          "summary": "Le futur plan national cyber interdira aux entités publiques et aux infrastructures critiques de payer une rançon. Les entreprises moyennes et grandes devront signaler une attaque sous 72 heures ; 90 millions de livres sont prévus pour aider les PME.",
+          "tab": "tech",
+          "title": "Royaume-Uni : les hôpitaux et écoles n'auront plus le droit de payer les rançongiciels",
+          "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
+        },
+        {
+          "publishedAt": "2026-12-05T12:57:00+01:00",
+          "source": "AFP via DH",
+          "summary": "Au Forum de Doha, Blaise Metreweli a appelé à donner aux évaluateurs indépendants un accès aux modèles avant leur lancement et à garder des humains aux commandes. Elle a aussi annoncé que le Royaume-Uni ferait de l'IA une priorité de sa présidence du G20 en 2027.",
+          "tab": "tech",
+          "title": "IA : la cheffe du MI6 réclame des règles mondiales",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/05/la-cheffe-du-mi6-appelle-a-laction-face-au-danger-reel-de-lia-FC7DFBL72BGAFP22W73ZF644YE/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2025/07/Secu-faille4-1024x496.webp",
+          "publishedAt": "2026-12-04T16:49:00+01:00",
+          "source": "Next",
+          "summary": "Chez Kubii, revendeur français de Raspberry Pi, noms, adresses, historiques de commandes et mots de passe chiffrés ont fuité, sans données bancaires. DoorDash dit avoir été visé en novembre par des attaquants utilisant des outils d'IA automatisés, exposant les coordonnées de clients nord-américains et océaniens.",
+          "tab": "tech",
+          "title": "Kubii et DoorDash victimes de fuites de données",
+          "url": "https://next.ink/272319/kubii-et-doordash-victimes-de-fuites-de-donnees/"
+        },
+        {
+          "publishedAt": "2026-12-06T06:55:00+01:00",
+          "source": "Space.com",
+          "summary": "Les scientifiques le mesurent en envoyant des lasers sur des réflecteurs déposés à sa surface. Ce recul s'explique par les marées : en contrepartie, la rotation de la Terre ralentit légèrement et les journées s'allongent très lentement.",
+          "tab": "savoir",
+          "title": "La Lune s'éloigne de la Terre d'environ 3,8 cm par an",
+          "url": "https://www.space.com/astronomy/moon/the-moon-is-getting-slightly-farther-away-from-the-earth-each-year-a-physicist-explains-why"
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "items": [
