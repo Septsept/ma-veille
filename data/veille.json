@@ -1,8 +1,450 @@
 {
-  "lastRun": "2026-12-04T06:53:32+01:00",
+  "lastRun": "2026-12-05T06:54:59+01:00",
   "nextRun": "demain vers 6 h 45",
   "note": "Mediapart, L'Humanité, So Foot et Alternatives Économiques ne sont pas lisibles par la veille automatique : leurs sujets peuvent apparaître via d'autres médias.",
   "days": [
+    {
+      "date": "2026-12-05",
+      "items": [
+        {
+          "image": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/loud_valorant_2027_b4292435a3.jpg",
+          "publishedAt": "2026-12-04T22:47:00+00:00",
+          "source": "Strafe Esports",
+          "summary": "L'équipe brésilienne recrute cortezia, venu de Sentinels, ainsi qu'artzin et basic, en provenance de FURIA, et conserve tkzin et DaviH. Elle remplace erde et lukxo, partis chez Leviatán, et doit débuter à la Red Bull Home Ground du 10 au 13 décembre.",
+          "tab": "esport",
+          "title": "Valorant : LOUD, double championne du monde, présente son effectif 2027",
+          "url": "https://www.strafe.com/news/read/two-time-world-champions-loud-unveil-new-valorant-roster-for-2027/"
+        },
+        {
+          "image": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/cloud9_a438d92ed4.jpg",
+          "publishedAt": "2026-12-04T21:01:00+00:00",
+          "source": "Strafe Esports",
+          "summary": "Écartée des équipes partenaires de Riot pour 2027 et 2028, puis éliminée le 3 décembre des qualifications pour le Kickoff Americas, l'organisation se retire après plus de six ans. Son PDG Jack Etienne juge une équipe non partenaire impossible à financer ; les joueurs sont libres.",
+          "tab": "esport",
+          "title": "Valorant : Cloud9 quitte la scène compétitive pour raisons financières",
+          "url": "https://www.strafe.com/news/read/cloud9-exit-competitive-valorant-citing-financial-challenges/"
+        },
+        {
+          "image": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/HYUNMIN_valorant_208ca91ab0.jpg",
+          "publishedAt": "2026-12-04T19:12:00+00:00",
+          "source": "Strafe Esports",
+          "summary": "Seuls leaf et trent sont conservés. kiNgg et Sato, vainqueurs du Masters London 2026 avec Leviatán, et HYUNMIN, passé par DRX, les rejoignent, tandis que valyn part chez Fnatic et jawgemo chez Vitality.",
+          "tab": "esport",
+          "title": "Valorant : G2 reconstruit son équipe autour de HYUNMIN, kiNgg et Sato",
+          "url": "https://www.strafe.com/news/read/g2-unveil-rebuilt-valorant-roster-with-hyunmin-kingg-and-sato/"
+        },
+        {
+          "image": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/Viper_at_Worlds_2026_b61cf9068f.jpg",
+          "publishedAt": "2026-12-04T12:00:00+00:00",
+          "source": "Strafe Esports",
+          "summary": "Double champion du monde (2021 avec EDG, 2026 avec Bilibili Gaming), le tireur rentre en Corée pour raisons familiales. DRX aligne un effectif entièrement renouvelé avec Haetae, Lucid, Scout, Viper et Duro, entraîné par Helper.",
+          "tab": "esport",
+          "title": "LCK 2027 : Viper, champion du monde avec BLG, rejoint Kiwoom DRX",
+          "url": "https://www.strafe.com/news/read/world-champion-viper-headlines-new-drx-2027-lol-roster/"
+        },
+        {
+          "image": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/lpl_2027_format_a0899b3c22.jpg",
+          "publishedAt": "2026-12-04T13:39:00+00:00",
+          "source": "Strafe Esports",
+          "summary": "La saison chinoise s'ouvrira par une LPL League Cup en quatre divisions basées à Pékin, Shanghai, Suzhou et Xi'an, dont les deux premiers de chaque groupe iront en quarts. En milieu de saison, les deux derniers du Spring Split affronteront deux équipes amateurs pour deux places au Summer Split.",
+          "tab": "esport",
+          "title": "LPL 2027 : divisions régionales et accès ouvert aux équipes amateurs",
+          "url": "https://www.strafe.com/news/read/lpl-unveils-new-2027-format-with-regional-divisions-and-amateur-teams/"
+        },
+        {
+          "image": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/barca_esports_valorant_2026_d3afbde78c.jpg",
+          "publishedAt": "2026-12-04T21:21:00+00:00",
+          "source": "Strafe Esports",
+          "summary": "La section esport du FC Barcelone a battu F9 EICAR 3-0 en finale des qualifications européennes et disputera en janvier à Berlin son premier événement de premier niveau. Riot verse 100 000 dollars à chaque équipe qualifiée du circuit ouvert.",
+          "tab": "esport",
+          "title": "Valorant : Barça Esports qualifié pour le Kickoff EMEA 2027",
+          "url": "https://www.strafe.com/news/read/barca-esports-make-history-by-qualifying-for-vct-emea-kickoff-2027/"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsworldseven322668.jpg",
+          "publishedAt": "2026-12-04T22:38:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Un but contre son camp de Mark McKenzie (15e) puis Ferran Torres (30e) offrent au PSG un dixième succès de rang en championnat lors de la 13e journée. Les Parisiens comptent provisoirement neuf points d'avance sur le Paris FC.",
+          "tab": "football",
+          "title": "Ligue 1 : le PSG gagne 2-0 à Toulouse et compte neuf points d'avance",
+          "url": "https://www.footmercato.net/a130457582405737937-ligue-1-tombeur-de-toulouse-le-psg-senvole-au-classement"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/michael-olise-lennart-karl-2627.jpg",
+          "publishedAt": "2026-12-04T22:24:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Michael Olise a marqué dès la 11e minute et permis au Bayern Munich de renouer avec la victoire après deux matchs nuls consécutifs. Le club bavarois reprend la tête du championnat.",
+          "tab": "football",
+          "title": "Bundesliga : Olise relance le Bayern face à Paderborn (1-0)",
+          "url": "https://www.footmercato.net/a3980617411549128781-bundesliga-le-bayern-munich-retrouve-la-victoire-contre-paderborn-grace-a-olise"
+        },
+        {
+          "publishedAt": "2026-12-04T23:36:00+01:00",
+          "source": "DH (Belga)",
+          "summary": "Tommaso Pobega a inscrit l'unique but de la rencontre juste avant la pause, à la 44e minute, vendredi soir.",
+          "tab": "football",
+          "title": "Serie A : Bologne bat l'AS Rome 1-0",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/04/les-belges-a-letranger-le-psg-soffre-un-10e-succes-de-rang-arthur-theate-et-bologne-battent-las-rome-DANO4CEBGZDJPMSIGPA4D2HNBE/"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo767375-1920x1080.jpg",
+          "publishedAt": "2026-12-04T21:00:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Seuls Disney+ et beIN Sports ont répondu à l'appel d'offres, et leurs offres n'ont pas convaincu. La Ligue espère 350 à 400 millions d'euros par saison et s'est donné jusqu'à lundi pour trancher.",
+          "tab": "football",
+          "title": "Droits TV : la LFP reporte l'attribution de la Ligue 1 pour 2027-2032",
+          "url": "https://www.footmercato.net/a8822062262326410899-droits-tv-ligue-1-la-lfp-reporte-sa-decision-pour-lattribution-de-la-ligue-1-pour-2027-2032"
+        },
+        {
+          "publishedAt": "2026-12-04T20:55:00+01:00",
+          "source": "DH (Belga)",
+          "summary": "Définitivement blanchi en 2025 avec Sepp Blatter, l'ancien président de l'UEFA assigne la FIFA devant le tribunal de Marseille mardi. Il demande réparation pour son exclusion de la course à la présidence de 2015, en salaires perdus et frais de justice.",
+          "tab": "football",
+          "title": "Michel Platini réclame plus de 50 millions d'euros à la FIFA",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/04/michel-platini-reclame-plus-de-50-millions-deuros-a-la-fifa-a-titre-de-dedommagements-6MYNWMXUYNCH3COJRXGCF2EXJI/"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/Miniature%20YouTube%20du%20podcast%20LCP%20%281%29.jpg?itok=9alY7qeN",
+          "publishedAt": "2026-12-04T16:43:00+01:00",
+          "source": "LCP",
+          "summary": "Depuis l'été, le service de vigilance contre les ingérences numériques étrangères a repéré un peu plus de 150 opérations, la Russie étant désignée comme l'acteur le plus agressif. La campagne Matriochka a notamment ciblé Raphaël Glucksmann et Édouard Philippe.",
+          "tab": "presidentielle",
+          "title": "Ingérences : Viginum a détecté plus de 150 opérations visant des candidats",
+          "url": "https://lcp.fr/actualites/ingerences-etrangeres-a-cinq-mois-de-la-presidentielle-la-france-a-deja-detecte-plus-de"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/bmftv%20debat%20ia.jpg?itok=EGxPOj2r",
+          "publishedAt": "2026-12-04T21:11:00+01:00",
+          "source": "LCP",
+          "summary": "Marine Le Pen, Édouard Philippe, Raphaël Glucksmann, Gabriel Attal et Bruno Retailleau ont débattu près de deux heures. Retailleau propose de supprimer environ 300 000 postes de fonctionnaires, Glucksmann d'élargir le financement de la protection sociale à l'IA et aux robots, Attal refuse toute surtaxe sur l'IA.",
+          "tab": "presidentielle",
+          "title": "Débat BFMTV sur l'IA : cinq candidats exposent leurs propositions",
+          "url": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir"
+        },
+        {
+          "publishedAt": "2026-12-04T19:00:00+01:00",
+          "source": "DH (AFP)",
+          "summary": "L'ancien associé de Frédéric Chatillon, lui aussi entendu en garde à vue, a été mis en examen vendredi et placé sous contrôle judiciaire. L'enquête ouverte en 2024 porte sur des prêts et des prestations d'imprimeurs possiblement surfacturées lors des campagnes de 2022 et 2024.",
+          "tab": "presidentielle",
+          "title": "Financement des campagnes du RN : Axel Loustau mis en examen",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/04/enquete-sur-les-campagnes-electorales-du-rn-loustau-poursuivi-chatillon-aussi-presente-a-la-justice-X6CJHWJVF5DOXIPFVBLAMHESBE/"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2024-06/Marine%20Le%20Pen.jpg?itok=RlHiEAq5",
+          "publishedAt": "2026-12-03T12:03:00+01:00",
+          "source": "LCP",
+          "summary": "Devant l'Association de la presse diplomatique, la candidate du RN a indiqué qu'elle dénoncerait cette reconnaissance si elle était élue, tant que le Hamas garde la main. La France a reconnu l'État de Palestine le 22 septembre 2025 à l'ONU.",
+          "tab": "presidentielle",
+          "title": "Marine Le Pen promet de revenir sur la reconnaissance de l'État de Palestine",
+          "url": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d"
+        },
+        {
+          "image": "https://img.youtube.com/vi/ECcJ0RkUtp8/maxresdefault.jpg",
+          "publishedAt": "2026-12-03T18:00:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Le président du Sénat plaide pour une primaire et met en garde contre un duel Le Pen-Mélenchon si plusieurs candidats restent en lice. Attal et Retailleau acceptent le principe d'une primaire, Philippe la refuse, Lisnard pose ses conditions.",
+          "tab": "presidentielle",
+          "title": "Droite et centre : Gérard Larcher veut un candidat unique en février",
+          "url": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-et-du-centre-si-en-fevrier-nous-avons-plus-dun-candidat-alors-on-pourrait-voir-sinstaller-le-duel-entre-madame-le-pen-et-monsieur-melenchon"
+        },
+        {
+          "image": "https://r2.vert.eco/2026/12/04100447/image-42c26cde-a248-807b-a52c-c821308bb44c.png",
+          "publishedAt": "2026-12-04T11:15:00+01:00",
+          "source": "Vert",
+          "summary": "Inscrit dans la Constitution depuis 2005 via la Charte de l'environnement, il serait remplacé par un principe de réparation chez Marine Le Pen, de responsabilité chez David Lisnard, et simplement supprimé chez Bruno Retailleau.",
+          "tab": "presidentielle",
+          "title": "Principe de précaution : Le Pen, Lisnard et Retailleau veulent le retirer",
+          "url": "https://vert.eco/politique/marine-le-pen-david-lisnard-et-bruno-retailleau-ces-candidats-a-la-presidentielle-qui-veulent-en-finir-avec-le-principe-de-precaution/"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2024-10/Design%20sans%20titre%20%285%29.jpg?itok=1jtJV77e",
+          "publishedAt": "2026-12-04T12:00:00+01:00",
+          "source": "LCP",
+          "summary": "Députés et sénateurs se sont entendus sur un texte qui rend imprescriptibles les viols commis sur des mineurs, généralise le contrôle d'honorabilité et crée une ordonnance de sûreté de l'enfant. LFI annonce qu'elle ne le votera pas.",
+          "tab": "lois",
+          "title": "Protection de l'enfance : accord en CMP, vote final à l'Assemblée le 9 décembre",
+          "url": "https://lcp.fr/actualites/protection-de-l-enfance-vers-l-adoption-definitive-du-projet-de-loi-apres-l-accord-entre"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/steevy%20gustave%203%20dec%202026.jpg?itok=AnJLOggV",
+          "publishedAt": "2026-12-03T18:00:00+01:00",
+          "source": "LCP",
+          "summary": "Porté par l'écologiste Steevy Gustave, il crée un comité chargé d'évaluer le préjudice et un autre sur la dette imposée à Haïti en 1825. Adopté en première lecture sans voix contre (134 pour, 49 abstentions), il part au Sénat.",
+          "tab": "lois",
+          "title": "Esclavage : l'Assemblée adopte un texte sur les conditions d'une réparation",
+          "url": "https://lcp.fr/actualites/esclavage-l-assemblee-nationale-vote-a-l-unanimite-un-texte-visant-a-examiner-les"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/danielle%20simonnet%203%20d%C3%A9cembre%202026.jpg?itok=e41niq7-",
+          "publishedAt": "2026-12-03T17:00:00+01:00",
+          "source": "LCP",
+          "summary": "Une proposition de résolution de Danielle Simonnet, sans valeur contraignante, a été adoptée à l'unanimité avec le soutien du gouvernement. Elle invite l'exécutif à inscrire ce cancer aux tableaux des maladies professionnelles, notamment au regard du travail de nuit.",
+          "tab": "lois",
+          "title": "Cancer du sein : les députés demandent sa reconnaissance comme maladie professionnelle",
+          "url": "https://lcp.fr/actualites/cancer-du-sein-les-deputes-demandent-au-gouvernement-de-l-inscrire-parmi-les-maladies"
+        },
+        {
+          "image": "https://img.youtube.com/vi/qRQLZrJpnX8/maxresdefault.jpg",
+          "publishedAt": "2026-12-04T14:00:00+01:00",
+          "source": "Public Sénat",
+          "summary": "La majorité de droite et du centre, soutenue par le RN, ramène les crédits de l'AME de 1,2 milliard à 800 millions d'euros et étend l'accord préalable de l'Assurance maladie pour les soins programmés. La gauche s'y est opposée.",
+          "tab": "lois",
+          "title": "Budget 2027 : le Sénat réduit de 400 millions d'euros l'aide médicale d'État",
+          "url": "https://www.publicsenat.fr/actualites/sante/budget-la-majorite-senatoriale-vote-une-coupe-de-400-millions-deuros-dans-laide-medicale-detat-devenue-totem-politique"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/musee%20orsay.jpg?itok=RFc1Q90a",
+          "publishedAt": "2026-12-04T15:00:00+01:00",
+          "source": "LCP",
+          "summary": "Le texte étend la répression à toutes les œuvres et objets de collection et relève les peines maximales à cinq ans de prison et 375 000 euros d'amende. Modifié par les députés, il retourne au Sénat en deuxième lecture.",
+          "tab": "lois",
+          "title": "Fraudes artistiques : l'Assemblée réforme la loi Bardoux de 1895",
+          "url": "https://lcp.fr/actualites/des-faux-corot-aux-arnaques-a-l-ia-l-assemblee-nationale-s-attaque-a-une-loi-vieille-de"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-1248380976_20261205-031747.jpg",
+          "publishedAt": "2026-12-05T05:17:00+02:00",
+          "source": "Kyiv Independent",
+          "summary": "L'ancien conseiller à la sécurité nationale de Donald Trump a été condamné pour avoir mal géré des informations classifiées, envoyées à des proches dans des notes ayant servi à ses mémoires. Il devra aussi payer 2,25 millions de dollars d'amende et perd sa pension fédérale.",
+          "tab": "international",
+          "title": "États-Unis : John Bolton condamné à six mois de prison",
+          "url": "https://kyivindependent.com/former-us-national-security-advisor-john-bolton-sentenced-to-6-months-in-prison/"
+        },
+        {
+          "publishedAt": "2026-12-04T18:00:00+01:00",
+          "source": "DH (AFP)",
+          "summary": "Ses exigences pour former un gouvernement ont poussé six élus de sa formation à poursuivre seuls les négociations avec Gadi Eisenkot, chef du bloc du changement. Bennett assure rester en politique.",
+          "tab": "international",
+          "title": "Israël : Naftali Bennett lâché par six députés de son parti",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/04/en-israel-le-coup-de-poker-de-naftali-bennett-tourne-court-UI3O5CTVVFAD7H5PVBFVAZ6TSA/"
+        },
+        {
+          "publishedAt": "2026-12-05T01:24:00+01:00",
+          "source": "DH (Belga)",
+          "summary": "Les cinq partenaires du gouvernement fédéral ne s'accordent pas sur la mise en oeuvre d'un effort budgétaire supplémentaire de 10 milliards d'euros. Une réunion des présidents de parti est prévue lundi à 14 h.",
+          "tab": "international",
+          "title": "Belgique : Bart De Wever convoque sa coalition lundi sur le budget",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/05/crise-gouvernementale-le-premier-ministre-convie-les-partenaires-de-coalition-lundi-a-14h00-5676BDRC3VERJLTXPFGKGDQWWA/"
+        },
+        {
+          "image": "https://i.iranintl.com/images/rdk9umy0/production/c1652f46c15c46abf9758c318eaead3addffb3f5-2550x1700.jpg?rect=0,181,2550,1339&w=1200&h=630&q=66&fit=max&auto=format",
+          "publishedAt": "2026-12-04T16:00:00+01:00",
+          "source": "Iran International (média d'opposition en exil)",
+          "summary": "Téhéran a organisé vendredi le 18e sommet de l'Organisation de coopération économique, le premier sur son sol depuis 17 ans. Seuls deux des neuf autres membres ont envoyé leur plus haut dirigeant.",
+          "tab": "international",
+          "title": "L'Iran accueille le sommet de l'ECO, boudé par la plupart des dirigeants",
+          "url": "https://www.iranintl.com/en/202612048393"
+        },
+        {
+          "publishedAt": "2026-12-04T21:34:00+01:00",
+          "source": "DH (Belga)",
+          "summary": "Réunis à New York pour la première conférence d'examen du traité, les États parties ont créé un mécanisme mettant en relation victimes et donateurs, géré par le Bureau des affaires de désarmement de l'ONU. Aucune des neuf puissances nucléaires, dont la France, n'est partie au traité.",
+          "tab": "international",
+          "title": "Traité d'interdiction des armes nucléaires : un mécanisme d'aide aux victimes des essais",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/04/un-mecanisme-daide-aux-victimes-des-essais-nucleaires-adopte-a-lonu-TIOAEWEQ5ZGATFKA4VPH4BQDOM/"
+        },
+        {
+          "publishedAt": "2026-12-04T12:00:00+01:00",
+          "source": "DH (AFP)",
+          "summary": "Témoignant pour la première fois à son procès en destitution devant le Sénat, la vice-présidente nie toute faute grave. L'accusation ne retient plus que l'enrichissement inexpliqué, évalué à au moins 817 millions de pesos.",
+          "tab": "international",
+          "title": "Philippines : Sara Duterte dénonce une manoeuvre pour l'écarter de 2028",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/04/pour-sara-duterte-la-manoeuvre-de-destitution-vise-a-leliminer-de-la-presidentielle-NG6O4BWMEZHNDOEKLX5BIRL3ZE/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/10/GettyImages-2298551915_20261008-164917.jpg",
+          "publishedAt": "2026-12-04T21:37:00+02:00",
+          "source": "Kyiv Independent (média ukrainien)",
+          "summary": "Une vague de missiles a visé la capitale vendredi soir, faisant au moins 2 morts et 17 blessés selon le média ukrainien Kyiv Independent. Deux heures plus tôt, un drone avait déjà blessé quatre personnes dans le centre.",
+          "tab": "guerres",
+          "title": "Kiev : des missiles balistiques russes frappent des habitations",
+          "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/"
+        },
+        {
+          "image": "https://meduza.io/imgly/share/1796375091/en/news/2026/12/04/five-killed-in-fire-at-russia-s-largest-nuclear-weapons-center",
+          "publishedAt": "2026-12-04T12:04:00+03:00",
+          "source": "Meduza (média russe indépendant en exil)",
+          "summary": "Le feu a touché un site de production non nucléaire du RFNC-VNIIEF, principal centre russe d'armes nucléaires. Les autorités affirment que la radioactivité est normale ; le même matin, plus de 80 drones ukrainiens avaient visé la région, sans lien établi.",
+          "tab": "guerres",
+          "title": "Russie : cinq morts dans un incendie au centre nucléaire de Sarov",
+          "url": "https://meduza.io/en/news/2026/12/04/five-killed-in-fire-at-russia-s-largest-nuclear-weapons-center"
+        },
+        {
+          "image": "https://i.iranintl.com/images/rdk9umy0/production/0e4c483110568cb601b26b8ba1114ea5435f0d3b-1200x857.jpg?rect=0,114,1200,630&w=1200&h=630&q=66&fit=max&auto=format",
+          "publishedAt": "2026-12-05T01:00:00+01:00",
+          "source": "Iran International (média d'opposition en exil)",
+          "summary": "L'avion de chasse est tombé près du détroit d'Ormuz et son pilote a été récupéré sain et sauf. L'armée américaine cherche à savoir s'il a été abattu par un tir hostile.",
+          "tab": "guerres",
+          "title": "Ormuz : un F-16 américain s'écrase, le pilote secouru",
+          "url": "https://www.iranintl.com/en/202612056578"
+        },
+        {
+          "publishedAt": "2026-12-05T03:04:00+01:00",
+          "source": "DH (Belga)",
+          "summary": "La coalition menée par l'Arabie saoudite dit avoir intercepté un missile balistique visant la région de Riyad, au lendemain d'une première frappe sur le centre-ville. Le gouvernement yéménite revendique 16 frappes aériennes contre les Houthis vendredi.",
+          "tab": "guerres",
+          "tag": "Suivi",
+          "title": "Yémen : nouveau missile houthi vers Riyad, frappes sur Sanaa et Taëz",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/05/conflit-au-yemen-riyad-et-sanaa-a-nouveau-cibles-par-des-attaques-EZV3N45QJZA7TNY7VSGDYU2VW4/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2285416466_20261204-085019.jpg",
+          "publishedAt": "2026-12-04T10:00:00+02:00",
+          "source": "Kyiv Independent (média ukrainien)",
+          "summary": "Prélevée sur le prêt européen de 90 milliards, la somme doit financer drones, munitions et systèmes européens dont le SAMP/T NG, capable d'intercepter des missiles balistiques. L'Allemagne annonce de son côté de nouveaux missiles IRIS-T.",
+          "tab": "guerres",
+          "title": "L'UE verse 1,79 milliard d'euros à l'Ukraine pour sa défense aérienne",
+          "url": "https://kyivindependent.com/eu-announces-1-8-billion-euros-to-shield-ukraines-skies-with-samp-t-missiles/"
+        },
+        {
+          "image": "https://meduza.io/imgly/share/1796333027/en/news/2026/12/04/russian-foreign-minister-ruled-out-talks-with-macron-and-burnham-citing-a-fake-transcript-of-the-two-plotting-to-blockade-kaliningrad-and-crimea",
+          "publishedAt": "2026-12-03T21:23:00+03:00",
+          "source": "Meduza (média russe indépendant en exil)",
+          "summary": "Le ministre russe s'appuie sur une prétendue transcription évoquant un blocus de Kaliningrad et de la Crimée, que la France et le Royaume-Uni qualifient de faux. Des sources de Meduza en attribuent l'idée à une agence liée au Kremlin.",
+          "tab": "guerres",
+          "title": "Faux échange Macron-Burnham : Lavrov exclut tout dialogue avec Paris et Londres",
+          "url": "https://meduza.io/en/news/2026/12/04/russian-foreign-minister-ruled-out-talks-with-macron-and-burnham-citing-a-fake-transcript-of-the-two-plotting-to-blockade-kaliningrad-and-crimea"
+        },
+        {
+          "image": "https://nglobenews.com/story-media/us-stocks-close-dec4-ai-selloff-wipes-week-gains-2026-12-04.jpg",
+          "publishedAt": "2026-12-04T22:30:00+01:00",
+          "source": "N Globe News",
+          "summary": "Le Nasdaq a reculé de 2,37 % à 24 186,78 points, le S&P 500 de 1,47 % et le Dow Jones de 0,77 % vendredi. Nvidia, qui va manquer la date limite de dépôt de son rapport trimestriel, a perdu environ 270 milliards de dollars de capitalisation, tandis que le WSJ fait état de revenus d'OpenAI inférieurs à ses objectifs internes.",
+          "tab": "economie",
+          "title": "Wall Street chute, Nvidia perd 7,81 %",
+          "url": "https://nglobenews.com/en/article/us-stocks-close-dec4-ai-selloff-wipes-week-gains-2026-12-04"
+        },
+        {
+          "image": "https://eurasiabusinessnews.com/wp-content/uploads/2026/12/image-5.png",
+          "publishedAt": "2026-12-04T15:30:00+01:00",
+          "source": "Eurasia Business News",
+          "summary": "Le département du Travail fait état d'une baisse de 6 000 postes, contre une hausse de 85 000 attendue, avec un chômage à 4,0 %. Septembre et octobre ont été révisés de 78 000 emplois à la baisse et le taux à 10 ans est retombé à 5,04 %.",
+          "tab": "economie",
+          "title": "États-Unis : 6 000 emplois détruits en novembre",
+          "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/"
+        },
+        {
+          "publishedAt": "2026-12-05T03:24:00+01:00",
+          "source": "DH (Belga)",
+          "summary": "L'enquête interne liée à un scandale de contrebande de puces vers la Chine pousse le groupe à reporter son rapport trimestriel ; ses états financiers ne sont pas remis en cause. Jensen Huang sera de nouveau entendu à huis clos le 10 décembre par la commission du renseignement de la Chambre.",
+          "tab": "economie",
+          "tag": "Suivi",
+          "title": "Nvidia reconnaît des faiblesses importantes dans ses contrôles financiers",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/05/nvidia-faiblesses-dans-les-procedures-de-controle-de-nvidia-huang-a-nouveau-entendu-a-huis-clos-BQYOPCYZKJAKBPCMHDFR6WPVQU/"
+        },
+        {
+          "publishedAt": "2026-12-04T23:57:00+01:00",
+          "source": "DH (AFP)",
+          "summary": "Les États membres se sont accordés sur un budget d'environ 10 millions de francs suisses. L'Arabie saoudite, l'Inde et la Russie veulent repousser les rapports à 2029, quand de nombreux pays les souhaitent dès 2028 pour la COP33 ; la question sera rediscutée en mars à Singapour.",
+          "tab": "ecologie",
+          "title": "GIEC : un budget voté, mais toujours pas de calendrier pour les prochains rapports",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/04/climat-un-budget-pour-le-giec-mais-toujours-pas-daccord-sur-le-calendrier-des-prochains-rapports-EXU5QAGK2BA65MXO6RBG3X3BUU/"
+        },
+        {
+          "publishedAt": "2026-12-04T20:00:00+01:00",
+          "source": "DH (AFP)",
+          "summary": "Le Comité des ministres refuse de clore l'affaire des Aînées pour le climat, la Suisse n'ayant pas appliqué l'arrêt de la CEDH de 2024 sur son inaction climatique. Berne doit clarifier ses intentions, avec un nouvel examen au plus tard en décembre 2027.",
+          "tab": "ecologie",
+          "title": "Climat : le Conseil de l'Europe épingle de nouveau la Suisse",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/04/la-suisse-a-nouveau-epinglee-pour-inaction-climatique-34YKU5E2SZDORA5AZC2LZWKUB4/"
+        },
+        {
+          "publishedAt": "2026-12-03T14:59:22+00:00",
+          "source": "Reporterre",
+          "summary": "Une enquête du Monde avec Data for Good, Hubblo et Investigate Europe a évalué 343 centres de données en service et 82 en projet. Si tous les projets voient le jour, leur consommation d'eau équivaudrait à celle de 8,8 millions d'habitants.",
+          "tab": "ecologie",
+          "title": "Data centers : des besoins en eau comparables à ceux de 8,8 millions de Français",
+          "url": "https://reporterre.net/Les-centres-de-donnees-pourraient-accaparer-autant-d-eau-que-8-8-millions-de-Francais"
+        },
+        {
+          "publishedAt": "2026-12-04T18:24:48+00:00",
+          "source": "Reporterre",
+          "summary": "Selon une enquête de Reporterre, le promoteur Azur Datacenter prévoit quinze générateurs à gaz, pour une consommation comparable à celle de la ville de Lille. La quasi-totalité des projets similaires recourent désormais au gaz pour accélérer leur mise en service.",
+          "tab": "ecologie",
+          "title": "Béthune : un projet de data center alimenté au gaz fossile",
+          "url": "https://reporterre.net/Du-gaz-pour-faire-tourner-l-IA-L-industrie-des-data-centers-relance-l-industrie-des"
+        },
+        {
+          "image": "https://r2.vert.eco/2026/12/04094250/image-42c26cde-a248-8043-879b-c29df4e81218.png",
+          "publishedAt": "2026-12-04T10:52:00+01:00",
+          "source": "Vert",
+          "summary": "La Liste rouge de l'UICN fait passer l'espèce de en danger à vulnérable. Sa population adulte aurait triplé en une cinquantaine d'années, d'environ 15 000 à 45 000 individus, grâce aux interdictions de chasse à la baleine.",
+          "tab": "ecologie",
+          "title": "Le rorqual boréal n'est plus classé en danger d'extinction",
+          "url": "https://vert.eco/biodiversite/longtemps-en-danger-dextinction-le-rorqual-boreal-refait-surface/"
+        },
+        {
+          "publishedAt": "2026-12-04T18:52:51+00:00",
+          "source": "Reporterre",
+          "summary": "Auteur de Comment saboter un pipeline, il a été interpellé jeudi soir dans le 11e arrondissement, la veille d'une conférence à la Sorbonne, puis renvoyé en Suède vendredi. Ses soutiens dénoncent un précédent pour les libertés publiques, selon Reporterre.",
+          "tab": "ecologie",
+          "title": "L'universitaire suédois Andreas Malm arrêté à Paris puis expulsé",
+          "url": "https://reporterre.net/Ecologie-radicale-Palestine-qui-est-Andreas-Malm-l-intellectuel-suedois-expulse-de-France"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2024/02/freeboxultra_1280-1024x496.webp",
+          "publishedAt": "2026-12-04T16:58:00+00:00",
+          "source": "Next",
+          "summary": "La nouvelle politique de confidentialité invoque l'intérêt légitime pour entraîner des modèles et prévoit l'accès de prestataires tiers. Free assure ne pas utiliser le contenu des appels ni des SMS privés.",
+          "tab": "tech",
+          "title": "Free ouvre ses données clients à l'entraînement d'IA",
+          "url": "https://next.ink/272314/donnees-personnelles-free-met-a-jour-ses-conditions-relatives-a-lentrainement-dia/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2025/08/Meta-2-1024x496.webp",
+          "publishedAt": "2026-12-04T07:45:02+00:00",
+          "source": "Next",
+          "summary": "Dans ses conclusions préliminaires, la Commission estime que Meta sous-évalue le risque des publicités frauduleuses sur Facebook et Instagram. L'amende peut atteindre 6 % du chiffre d'affaires mondial ; Meta conteste.",
+          "tab": "tech",
+          "title": "DSA : Bruxelles reproche à Meta de laisser passer des pubs frauduleuses",
+          "url": "https://next.ink/272134/bruxelles-reproche-a-meta-de-laisser-passer-trop-de-pubs-frauduleuses/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2026/12/tesla-fsd-1024x535.jpg",
+          "publishedAt": "2026-12-04T15:42:52+00:00",
+          "source": "Next",
+          "summary": "Le comité technique européen des véhicules à moteur se prononce le 15 décembre. Avec la France et l'Allemagne, 14 États représentant 62,4 % de la population soutiennent le système : il en manque un pour la majorité qualifiée.",
+          "tab": "tech",
+          "title": "Conduite assistée de Tesla : la France votera pour son autorisation dans l'UE",
+          "url": "https://next.ink/272345/la-france-votera-en-faveur-de-la-conduite-assistee-de-tesla/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2024/08/Ia-ouverte-1024x496.webp",
+          "publishedAt": "2026-12-04T10:01:54+00:00",
+          "source": "Next",
+          "summary": "Premier modèle ouvert de la famille Qwen4, il compte 35 milliards de paramètres dont environ 3 milliards actifs par token, accepte un million de tokens de contexte et est distribué sous licence Apache 2.0.",
+          "tab": "tech",
+          "title": "Alibaba publie Qwen4-35B-A3B en poids ouverts",
+          "url": "https://next.ink/272175/qwen4-35b-a3b-35-milliards-de-parametres-et-une-architecture-hybride-a-poids-ouverts/"
+        },
+        {
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPXboQzgJndDBASR9_y_dpp9gVyWZ4H8SymCSkjDVfuS0Oflz5YRkEjrqNewUTt6_K6qNlrFrxxhosUaMCwz_s2wEp4VViPAyyPpi5mjYouV_0YaHGBwRGux7RtUn5hnflQ3hkDKOCZn4odU6fWKdtgFh1PRLi2dgMSwLuOpx4NcJwQZQzZQ3wsQ1Uxwk/s1600/mcp-ai.png",
+          "publishedAt": "2026-12-03T10:00:00+00:00",
+          "source": "The Hacker News",
+          "summary": "Apiiro a repéré 36 dépôts imitant des outils de trading crypto, qui installent un voleur de données et un pirate de presse-papiers sous Windows dès que l'agent (Claude, Cursor, Cline) lance le serveur. Près de 50 000 dollars ont transité vers les adresses des attaquants.",
+          "tab": "tech",
+          "title": "De faux serveurs MCP sur GitHub piègent les utilisateurs d'agents IA",
+          "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
+        },
+        {
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyzkqit10wnjIYN9r2jj3RvuNP8d3isRXMgr9nPD-ZHV4W_5vCTzlNQkaQsAhR06lHw_YlmKeO0KqY0oGn7DHRFMRo-6CHfN5W__7a-SvOr-c5lvNoRphlpAEyIgqcy3Ba29CZbhwMa5KtaMEDqhd0KmKqb_yITC88XTz5cXPoA8c-l07zKmZ1HXw2_ds/s1600/linux-hack.jpg",
+          "publishedAt": "2026-12-03T09:00:00+00:00",
+          "source": "The Hacker News",
+          "summary": "La vulnérabilité CVE-2026-139281, notée 9,1 sur 10 par Red Hat, touche le suivi de connexions Netfilter depuis 2006. Des correctifs sont publiés pour les branches stables ; Debian et Ubuntu n'avaient pas encore livré de mise à jour.",
+          "tab": "tech",
+          "title": "Linux : une faille vieille de 21 ans permet de contourner les pare-feu en IPv6",
+          "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+        },
+        {
+          "publishedAt": "2026-12-05T06:45:00+01:00",
+          "source": "McGill Office for Science and Society",
+          "summary": "Elles contiennent du potassium, dont une infime part (environ 0,012 % des atomes) est du potassium 40, un isotope radioactif. Une banane délivre une dose environ mille fois plus faible qu'une radio du thorax, et l'organisme élimine l'excès de potassium : aucun risque.",
+          "tab": "savoir",
+          "title": "Les bananes sont légèrement radioactives",
+          "url": "https://www.mcgill.ca/oss/article/you-asked/it-true-banana-radioactive"
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "items": [
