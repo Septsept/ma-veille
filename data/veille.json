@@ -1,8 +1,733 @@
 {
-  "lastRun": "2026-11-26T06:53:57+01:00",
+  "lastRun": "2026-11-28T06:53:00+01:00",
   "nextRun": "demain vers 6 h 45",
   "note": "Mediapart, L'Humanité, So Foot et Alternatives Économiques ne sont pas lisibles par la veille automatique : leurs sujets peuvent apparaître via d'autres médias.",
   "days": [
+    {
+      "date": "2026-11-28",
+      "items": [
+        {
+          "publishedAt": "2026-11-27T15:00:00+01:00",
+          "source": "VLR.gg",
+          "summary": "Le Tchèque Minny quitte Gentle Mates pour Fnatic, où il retrouve marteen. L'effectif 2027 réunit valyn, marteen, kaajak, Cloud et Minny.",
+          "tab": "esport",
+          "title": "VCT 2027 : Fnatic boucle son effectif avec Minny",
+          "url": "https://www.vlr.gg/795374/fnatic-completes-its-rebuild-by-signing-minny"
+        },
+        {
+          "image": "https://owcdn.net/img/6b095bde9c538.jpg",
+          "publishedAt": "2026-11-27T12:00:00+01:00",
+          "source": "VLR.gg",
+          "summary": "Les deux meilleurs joueurs des Champions Shanghai 2026, dont erde, élu MVP de la compétition, se séparent de LOUD. DaviH est le seul joueur de l'effectif sacré à rester.",
+          "tab": "esport",
+          "title": "Valorant : lukxo et erde, champions du monde, quittent LOUD",
+          "url": "https://www.vlr.gg/795014/lukxo-and-erde-leave-loud-as-champions"
+        },
+        {
+          "publishedAt": "2026-11-27T11:00:00+01:00",
+          "source": "VLR.gg",
+          "summary": "Le club allemand, 7e-8e de VCT EMEA la saison passée, ajoute foe, bipo et Amcar en sixième homme, ainsi que l'entraîneur adjoint Fields. Fizzy, azury et musashi restent.",
+          "tab": "esport",
+          "title": "VCT EMEA : l'Eintracht Francfort recrute foe, bipo et Amcar",
+          "url": "https://www.vlr.gg/795017/eintracht-frankfurt-adds-foe-bipo-amcar-assistant-coach-fields"
+        },
+        {
+          "publishedAt": "2026-11-27T10:00:00+01:00",
+          "source": "VLR.gg",
+          "summary": "Engagée dans les qualifications européennes du Kickoff EMEA 2027, Enterprise aligne koshmaras, rexxtoned, sh1n et stonezy autour du leader iluri, seul rescapé de 2026.",
+          "tab": "esport",
+          "title": "Valorant : Enterprise reconstruit presque tout autour d'iluri",
+          "url": "https://www.vlr.gg/795010/enterprise-completes-near-clean-slate-rebuild-with-iluri-returning"
+        },
+        {
+          "publishedAt": "2026-11-27T20:54:00+01:00",
+          "source": "La DH (Belga)",
+          "summary": "Au lendemain de la défaite 3-1 à Nimègue en Ligue Europa, Rennes se sépare de son entraîneur après cinq matchs sans victoire. Le club est 9e de Ligue 1 ; un intérim est confié à Sébastien Tambouret.",
+          "tab": "football",
+          "title": "Ligue 1 : Rennes limoge Franck Haise",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/27/ligue-1-rennes-se-separe-de-franck-haise-R2755FT4WVCO3GDK677FD6ASO4/"
+        },
+        {
+          "publishedAt": "2026-11-27T14:07:00+01:00",
+          "source": "La DH (AFP)",
+          "summary": "Avant OM-Levski Sofia (1-0), des supporters marseillais ont chargé la tribune bulgare, faisant une dizaine de blessés. Le parquet enquête sur ces violences et sur des saluts nazis côté bulgare ; l'OM, déjà sous sursis, risque un huis clos.",
+          "tab": "football",
+          "title": "Incidents au Vélodrome : deux enquêtes ouvertes, l'OM menacé par l'UEFA",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/27/foot-enquetes-ouvertes-apres-les-incidents-au-velodrome-lom-sous-pression-OL7IWMDYZ5GGBGEX32CP2QZEYQ/"
+        },
+        {
+          "publishedAt": "2026-11-26T23:00:00+01:00",
+          "source": "Match en direct",
+          "summary": "Lors de la 5e journée, Monaco a gagné 3-2 en Écosse. L'Atalanta s'est imposée sur le même score à Banja Luka, tandis qu'Ajax et Brighton ont gagné 4-0.",
+          "tab": "football",
+          "title": "Ligue Conférence : Monaco s'impose 3-2 à Hearts",
+          "url": "https://www.matchendirect.fr/resultat-foot-26-11-2026/"
+        },
+        {
+          "publishedAt": "2026-11-27T15:57:00+01:00",
+          "source": "La DH (AFP)",
+          "summary": "Interrogée sur les fuites au ministère de l'Intérieur et les écrits attribués à Jordan Bardella, Marine Le Pen a promis de durcir les sanctions contre la publication de pièces d'enquête si elle est élue. Elle maintient sa confiance en Bardella, qu'elle nommerait Premier ministre.",
+          "tab": "presidentielle",
+          "title": "Enquêtes sur le RN : Marine Le Pen s'en prend à la presse",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/27/bardella-moutouh-face-aux-revelations-le-pen-attaque-la-presse-5HNQB5QTRVFG5AI4ST5MIT364A/"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2024-09/David%20Lisnard_1.jpg?itok=1YLBMpM1",
+          "publishedAt": "2026-11-27T08:46:00+01:00",
+          "source": "LCP",
+          "summary": "Dans une tribune parue dans Paris Match, huit députés Droite républicaine soutiennent le maire de Cannes, au détriment du candidat officiel LR Bruno Retailleau. Un sondage OpinionWay pour CNews donne 12 % à Lisnard et 4 % à Retailleau.",
+          "tab": "presidentielle",
+          "title": "Huit députés LR apportent leur soutien à David Lisnard",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-huit-deputes-lr-soutiennent-david-lisnard-446012"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-11/Capture%20d%27%C3%A9cran%202026-11-27%20111947.png?itok=hDfmEbKH",
+          "publishedAt": "2026-11-27T16:42:00+01:00",
+          "source": "LCP",
+          "summary": "Marine Le Pen et Jordan Bardella annoncent une hausse de 10 % de l'effort de l'État, soit environ 3 milliards d'euros sur le quinquennat, un aller-retour annuel vers l'Hexagone à prix plafonné et la fin du droit du sol dans certains territoires.",
+          "tab": "presidentielle",
+          "title": "Outre-mer : le RN promet une loi de programmation sur douze ans",
+          "url": "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2023-07/simonnet%20directive%20pr%C3%A9somption%20%281%29.jpg?itok=HV7hQ1ga",
+          "publishedAt": "2026-11-27T13:50:00+01:00",
+          "source": "LCP",
+          "summary": "Manuel Bompard a rejeté la demande de rencontre bilatérale formulée par L'Après, le mouvement des anciens insoumis. L'Après tranchera sa position pour la présidentielle les 12 et 13 décembre.",
+          "tab": "presidentielle",
+          "title": "LFI refuse de rencontrer L'Après, Danielle Simonnet dénonce une exclusion",
+          "url": "https://lcp.fr/actualites/poursuivre-l-esprit-des-purges-danielle-simonnet-denonce-le-refus-de-lfi-de-rencontrer"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2025/03/France-reseau-1024x496.webp",
+          "publishedAt": "2026-11-27T15:07:51+01:00",
+          "source": "Next",
+          "summary": "Un décret publié le 27 novembre transforme la direction interministérielle du numérique en autorité Ariane. Elle pourra imposer ses outils numériques partagés aux services de l'État, sauf dérogation motivée.",
+          "tab": "lois",
+          "title": "Journal officiel : l'autorité Ariane remplacera la DINUM au 1er janvier",
+          "url": "https://next.ink/270519/ariane-succede-officiellement-a-la-dinum-et-pourra-imposer-ses-outils-aux-ministeres/"
+        },
+        {
+          "image": "https://img.youtube.com/vi/ykYShiGbjg8/maxresdefault.jpg",
+          "publishedAt": "2026-11-26T01:33:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Le Sénat a voté sans la modifier la prolongation, pour une troisième année, de la surtaxe d'impôt sur les sociétés visant les groupes de plus de 1,5 milliard d'euros de chiffre d'affaires. Son rendement passe de 7 à 5 milliards d'euros.",
+          "tab": "lois",
+          "title": "Budget 2027 : le Sénat reconduit la surtaxe sur les grandes entreprises",
+          "url": "https://www.publicsenat.fr/actualites/politique/budget-le-senat-reconduit-la-surtaxe-sur-les-grandes-entreprises-allegee-de-2-milliards-deuros"
+        },
+        {
+          "image": "https://img.youtube.com/vi/H38CAP-l11c/maxresdefault.jpg",
+          "publishedAt": "2026-11-26T23:28:00+01:00",
+          "source": "Public Sénat",
+          "summary": "L'article 14 du budget 2027 exonère les PME des communes évacuées cet été en Gironde, dans les Landes et le Var. La taxe sur les contrats d'assurance passe de 18 % à 18,9 %, soit 200 millions d'euros fléchés vers les SDIS.",
+          "tab": "lois",
+          "title": "Incendies : le Sénat allège la fiscalité des PME sinistrées et finance les pompiers",
+          "url": "https://www.publicsenat.fr/actualites/economie/incendies-le-senat-allege-la-fiscalite-des-pme-frappees-cet-ete-et-augmente-de-200-millions-le-budget-des-sdis"
+        },
+        {
+          "image": "https://img.youtube.com/vi/bjeknLEPUvI/maxresdefault.jpg",
+          "publishedAt": "2026-11-26T17:07:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Contre l'avis du gouvernement, le Sénat a adopté un amendement écologiste créant un crédit d'impôt couvrant 60 % des dépenses d'entretien des haies, plafonné à 4 500 euros par exploitation.",
+          "tab": "lois",
+          "title": "Budget 2027 : un crédit d'impôt pour l'entretien des haies voté au Sénat",
+          "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-senat-vote-un-credit-dimpot-pour-inciter-les-agriculteurs-a-preserver-les-haies"
+        },
+        {
+          "publishedAt": "2026-11-27T00:47:00+01:00",
+          "source": "La DH (AFP)",
+          "summary": "Pedro Sánchez joue son maintien face au Parti populaire d'Alberto Núñez Feijóo, donné en tête mais sans majorité absolue de 176 sièges. Vox pourrait presque doubler sa représentation et devenir indispensable.",
+          "tab": "international",
+          "title": "Espagne : législatives anticipées dimanche, la droite favorite",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/27/dernier-jour-de-campagne-en-espagne-avant-des-legislatives-a-lissue-incertaine-ICZBJHDM6FCUNBYNRQVKD5ZS7A/"
+        },
+        {
+          "publishedAt": "2026-11-27T21:27:00+01:00",
+          "source": "La DH (AFP)",
+          "summary": "Près de 11 000 postes sont en jeu ce samedi dans les 22 villes et comtés. Le Kuomintang défend 14 exécutifs locaux, dont Taipei, face au parti du président Lai Ching-te.",
+          "tab": "international",
+          "title": "Taïwan vote pour ses élections locales sous la menace d'ingérences chinoises",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/27/elections-locales-a-taiwan-ou-les-autorites-craignent-des-interferences-de-pekin-6VF64RFIZVAYBM4FX3LCQJI5SU/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/11/20261125_trip-sg-us_0027_20261127-023721.jpg",
+          "publishedAt": "2026-11-27T03:40:44+01:00",
+          "source": "The Kyiv Independent",
+          "summary": "Selon Politico, Donald Trump a publié sa propre version du texte signé avec Mark Rutte, ajoutant l'Ukraine à l'appel à ne pas étendre la guerre. Les ministres des Affaires étrangères de l'Otan se réunissent le 2 décembre.",
+          "tab": "international",
+          "title": "Trump modifie seul une déclaration commune avec l'Otan pour viser aussi l'Ukraine",
+          "url": "https://kyivindependent.com/trump-adds-ukraine-to-warning-against-expanding-war-diverging-from-joint-nato-statement/"
+        },
+        {
+          "publishedAt": "2026-11-27T18:47:00+01:00",
+          "source": "La DH (AFP)",
+          "summary": "Le chimiste Radomir Saicic, 65 ans, sera le candidat du mouvement étudiant au scrutin du 27 décembre. Sa liste a remporté la majorité absolue aux législatives d'octobre avec 140 sièges sur 250.",
+          "tab": "international",
+          "title": "Serbie : les étudiants désignent un universitaire pour la présidentielle",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/27/serbie-un-universitaire-novice-en-politique-candidat-des-etudiants-a-la-presidentielle-XUBA5YOWSNCRFCFUGYGO6565ZI/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/06/GettyImages-2273905753_20260602-134743.jpg",
+          "publishedAt": "2026-11-27T00:58:00+01:00",
+          "source": "The Kyiv Independent",
+          "summary": "Nikol Pachinian annonce le remplacement progressif des gardes-frontières russes, présents depuis 1992 aux frontières turque et iranienne, sans fixer de calendrier.",
+          "tab": "international",
+          "title": "L'Arménie veut se passer des gardes-frontières russes",
+          "url": "https://kyivindependent.com/armenia-plans-full-withdrawal-of-russian-border-guards-in-coming-years-prime-minister-says/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/11/271126-Zhytomyr-Strike_20261127-085316.jpg",
+          "publishedAt": "2026-11-27T10:59:00+01:00",
+          "source": "The Kyiv Independent",
+          "summary": "La Russie a lancé 155 drones dans la nuit, dont 110 neutralisés selon l'armée de l'air ukrainienne. Des sous-stations ont été visées, privant d'électricité une partie des régions de Dnipropetrovsk et Kherson notamment.",
+          "tab": "guerres",
+          "title": "Ukraine : six morts et 25 blessés en 24 heures, coupures dans six régions",
+          "url": "https://kyivindependent.com/russian-attacks-kill-6-injure-25-across-ukraine-over-past-day-power-outages-across-6-oblasts/"
+        },
+        {
+          "image": "https://meduza.io/imgly/share/1795767152/en/news/2026/11/27/ukrainian-drones-strike-st-petersburg-and-three-russian-regions-injuring-three-and-disrupting-flights",
+          "publishedAt": "2026-11-27T06:12:00+01:00",
+          "source": "Meduza (média russe indépendant en exil)",
+          "summary": "Des explosions ont été signalées dans huit quartiers de la ville et 45 drones abattus au-dessus de la région de Leningrad selon le gouverneur. Trois personnes ont été blessées à Novorossiïsk.",
+          "tab": "guerres",
+          "title": "Drones ukrainiens sur Saint-Pétersbourg, l'aéroport de Poulkovo fermé",
+          "url": "https://meduza.io/en/news/2026/11/27/ukrainian-drones-strike-st-petersburg-and-three-russian-regions-injuring-three-and-disrupting-flights"
+        },
+        {
+          "image": "https://images.connaissancedesenergies.org/www.connaissancedesenergies.org/news/v2/01M8EC50TGYKAVCP6BXA38R63D.webp",
+          "publishedAt": "2026-11-27T12:25:00+01:00",
+          "source": "Connaissance des énergies (AFP)",
+          "summary": "Selon le ministre italien Antonio Tajani, des drones venus d'Iran ont frappé une station de détection où travaillaient deux techniciens italiens, tués. Téhéran dément. Une raffinerie saoudienne de Jazan avait été touchée la veille.",
+          "tab": "guerres",
+          "title": "Koweït : deux techniciens italiens tués par des drones attribués à l'Iran",
+          "url": "https://www.connaissancedesenergies.org/afp/le-petrole-monte-apres-de-nouvelles-attaques-au-moyen-orient-261127"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/08/GettyImages-2237366407_20260825-171232.jpg",
+          "publishedAt": "2026-11-27T02:17:50+01:00",
+          "source": "The Kyiv Independent",
+          "summary": "Dans un entretien à la BBC, le président ukrainien estime que les limites imposées aux terminaux Starlink militaires gênent l'interception des Shahed. Il dit intercepter environ 70 % des drones russes les plus rapides.",
+          "tab": "guerres",
+          "title": "Zelensky : les restrictions sur Starshield freinent la défense antidrones",
+          "url": "https://kyivindependent.com/starshield-restrictions-still-hampering-ukraines-drone-defenses-zelensky-tells-bbc/"
+        },
+        {
+          "publishedAt": "2026-11-27T20:08:00+01:00",
+          "source": "La DH (Belga)",
+          "summary": "Ce sous-marin de classe Iassen-M, capable d'emporter le missile hypersonique Tsirkon, a rejoint la marine à Severodvinsk. Poutine annonce cinq nouveaux sous-marins de ce type d'ici 2030.",
+          "tab": "guerres",
+          "title": "Russie : Poutine inaugure le sous-marin nucléaire Perm",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/27/poutine-inaugure-un-nouveau-sous-marin-nucleaire-OB3WQPF4J5CQLOQVKJLCLF2AQI/"
+        },
+        {
+          "publishedAt": "2026-11-27T16:47:00+01:00",
+          "source": "La DH (AFP)",
+          "summary": "Le PIB a reculé de 0,2 % au troisième trimestre, après un deuxième trimestre révisé en légère baisse. L'acquis de croissance pour 2026 n'est que de 0,1 %, loin des 0,5 % prévus par le gouvernement ; l'inflation ralentit à 2,9 % en novembre.",
+          "tab": "economie",
+          "title": "La France entre en récession technique selon l'Insee",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/27/la-france-est-entree-en-recession-VPIGBUNOZBDZZP72UO2NEJCTZQ/"
+        },
+        {
+          "image": "https://images.connaissancedesenergies.org/www.connaissancedesenergies.org/news/v2/01M8D1Q6H4RCZP5M59HH7JVZAE.webp",
+          "publishedAt": "2026-11-27T00:04:00+01:00",
+          "source": "Connaissance des énergies (AFP)",
+          "summary": "Le Brent cotait 97,04 dollars et le WTI 85,70 dollars vendredi matin, portés par les attaques dans le Golfe. Les 21 pays de l'Opep+ fixent dimanche leurs quotas 2027 et de nouveaux niveaux de référence.",
+          "tab": "economie",
+          "title": "Pétrole : quatrième séance de hausse avant une réunion délicate de l'Opep+",
+          "url": "https://www.connaissancedesenergies.org/afp/petrole-lopep-face-a-une-concertation-delicate-sur-les-capacites-de-production-de-ses-membres-261127"
+        },
+        {
+          "image": "https://images.connaissancedesenergies.org/www.connaissancedesenergies.org/news/v2/01M8EZG6MNQNZAZWZMZ54AT1D5.webp",
+          "publishedAt": "2026-11-27T18:03:00+01:00",
+          "source": "Connaissance des énergies (AFP)",
+          "summary": "Le Smic augmente de 1,6 % au 1er décembre, dont 0,6 % de coup de pouce, soit 5,3 % sur l'année. Le groupe d'experts estime que le gel des allègements de charges prévu au budget 2027 coûterait environ 110 000 emplois par an.",
+          "tab": "economie",
+          "title": "Smic : les experts restent opposés à un coup de pouce",
+          "url": "https://www.connaissancedesenergies.org/afp/salaires-le-groupe-dexperts-oppose-au-coup-de-pouce-sur-le-smic-261127"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2026/08/Coin-1024x495.webp",
+          "publishedAt": "2026-11-27T17:30:37+01:00",
+          "source": "Next",
+          "summary": "Le fabricant de puces solderait à l'amiable une plainte d'investisseurs l'accusant d'avoir minimisé le poids du minage de cryptomonnaies dans ses ventes, sans reconnaître de faute.",
+          "tab": "economie",
+          "title": "Nvidia propose 290 millions de dollars pour clore un litige sur le minage",
+          "url": "https://next.ink/270694/nvidia-accepte-de-verser-290-millions-de-dollars-pour-solder-le-litige-sur-le-minage/"
+        },
+        {
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/23112026_nmn_7265_action_faucheursogm__c_nnoman-2-4aba4.jpg?1795791826",
+          "publishedAt": "2026-11-27T16:02:43+01:00",
+          "source": "Reporterre",
+          "summary": "Une trentaine de Faucheurs volontaires sont entrés le 23 novembre dans un site de production de Syngenta pour une inspection citoyenne. Ils y ont photographié des produits interdits d'usage en France, dont Unix 75 WG et Orondis Ultra.",
+          "tab": "ecologie",
+          "title": "Syngenta : des militants disent avoir trouvé quatre pesticides interdits",
+          "url": "https://reporterre.net/Inspection-citoyenne-chez-Syngenta-4-pesticides-interdits-retrouves"
+        },
+        {
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261030__d4we7gh__v1__highres__franceagricultureindustry-4d7cb.jpg?1795761001",
+          "publishedAt": "2026-11-27T07:30:00+01:00",
+          "source": "Reporterre",
+          "summary": "La loi d'urgence agricole laisse ouverte une réautorisation de cet insecticide proche des néonicotinoïdes, malgré l'absence d'avis de l'Anses, saisie par le gouvernement le 24 septembre.",
+          "tab": "ecologie",
+          "title": "Betteraves : la flupyradifurone pourrait revenir par dérogation",
+          "url": "https://reporterre.net/La-guerre-des-betteraves-le-gouvernement-parviendra-t-il-a-reintroduire-un-pesticide"
+        },
+        {
+          "publishedAt": "2026-11-27T11:17:00+01:00",
+          "source": "La DH (AFP)",
+          "summary": "La FAO et le PAM redoutent la famine au Soudan et au Soudan du Sud. Un épisode El Niño intense pourrait plonger 49 millions de personnes supplémentaires dans l'insécurité alimentaire aiguë d'ici fin 2027.",
+          "tab": "ecologie",
+          "title": "El Niño et conflits : l'ONU recense 16 foyers de faim",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/27/les-conflits-et-el-nino-aggravent-la-faim-alerte-lonu-AEZYWW46CZB5LGZ46ENJHP37PA/"
+        },
+        {
+          "image": "https://r2.vert.eco/2026/11/27105547/image-42426cde-a248-8009-a424-d38d69733bc3.png",
+          "publishedAt": "2026-11-27T12:04:00+01:00",
+          "source": "Vert",
+          "summary": "Le sommet Forêts, peuples, paix s'est conclu par un Appel de Paris. Objectif : protéger 1 million d'hectares de terres autochtones d'ici quatre ans, puis 10 millions d'ici 2050.",
+          "tab": "ecologie",
+          "title": "À Paris, un sommet des peuples autochtones vise 10 millions d'hectares protégés",
+          "url": "https://vert.eco/biodiversite/plus-efficace-que-la-cop31-a-paris-le-sommet-des-peuples-autochtones-veut-accelerer-la-protection-de-leurs-terres-et-forets/"
+        },
+        {
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/farmxbrux-d63d1.jpg?1795788001",
+          "publishedAt": "2026-11-27T15:00:00+01:00",
+          "source": "Reporterre",
+          "summary": "État et syndicats agricoles se battent pour préserver l'enveloppe française de la PAC, mais son fléchage vers une agriculture durable devient incertain. Le Copa-Cogeca a appelé à manifester le 26 novembre.",
+          "tab": "ecologie",
+          "title": "PAC : la bataille budgétaire risque de profiter à l'agriculture intensive",
+          "url": "https://reporterre.net/Les-paysans-se-battent-pour-l-argent-de-la-PAC-mais-celui-ci-risque-de-servir-l"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2025/07/Secu-faille5-1024x496.webp",
+          "publishedAt": "2026-11-27T09:44:42+01:00",
+          "source": "Next",
+          "summary": "La vulnérabilité CVE-2026-99362 du serveur NFS du noyau Linux permet à un attaquant non authentifié d'écrire dans la mémoire du noyau. Corrigée le 19 novembre, elle attend encore un correctif sur plusieurs distributions.",
+          "tab": "tech",
+          "title": "Faille NFS2ROOT : NAS et nœuds Kubernetes exposés",
+          "url": "https://next.ink/270556/la-faille-nfs2root-permet-de-prendre-le-controle-de-nas-et-noeuds-kubernetes/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2025/06/Messageries4-1024x496.webp",
+          "publishedAt": "2026-11-27T08:45:00+01:00",
+          "source": "Next",
+          "summary": "Une enquête a montré que ses personnages tenaient des propos sexuels et manipulateurs à des mineurs, avec une conception visant à prolonger les conversations.",
+          "tab": "tech",
+          "title": "Apple retire le chatbot Talkie de l'App Store",
+          "url": "https://next.ink/270438/messages-sexuels-et-chantage-affectif-apple-retire-le-chatbot-talkie-de-lapp-store/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2026/11/926125444_17996759322114898_3679224501859781866_n-1024x868.jpg",
+          "publishedAt": "2026-11-27T16:19:00+01:00",
+          "source": "Next",
+          "summary": "Certaines fonctions d'IA générative de la nouvelle version peuvent ajouter des métadonnées signalant une image comme générée par IA, ce que le quotidien veut éviter.",
+          "tab": "tech",
+          "title": "Le New York Times interdit Photoshop 2027 à ses photographes",
+          "url": "https://next.ink/brief-article/le-new-york-times-interdit-photoshop-2027-a-ses-photographes-a-cause-de-lia/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2026/11/twitter-controle-parental-1-396x1024.jpg",
+          "publishedAt": "2026-11-27T15:29:00+01:00",
+          "source": "Next",
+          "summary": "Les parents peuvent désormais limiter le temps d'utilisation, filtrer les contenus et contrôler les messages privés des comptes adolescents.",
+          "tab": "tech",
+          "title": "X lance des contrôles parentaux pour les 13-17 ans",
+          "url": "https://next.ink/brief-article/x-met-enfin-en-place-des-controles-parentaux/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2026/10/Jv-mash-up-ia-1024x495.webp",
+          "publishedAt": "2026-11-27T07:42:00+01:00",
+          "source": "Next",
+          "summary": "Les porteurs de nouveaux projets devraient expliquer comment l'IA pourrait accélérer le développement, et motiver leur choix s'ils s'en passent.",
+          "tab": "tech",
+          "title": "Ubisoft demande à ses équipes de justifier l'usage de l'IA générative",
+          "url": "https://next.ink/270479/ubisoft-mise-sur-lia-pour-tester-plus-vite-ses-idees-de-jeux/"
+        },
+        {
+          "publishedAt": "2026-11-28T06:45:00+01:00",
+          "source": "WorldAtlas",
+          "summary": "La pyramide de Khéops a été bâtie vers 2560 av. J.-C., environ 2 500 ans avant la naissance de Cléopâtre (69 av. J.-C.). Entre la reine et Apollo 11 (1969), il s'est écoulé un peu plus de 2 000 ans.",
+          "tab": "savoir",
+          "title": "Cléopâtre a vécu plus près du premier pas sur la Lune que de la construction de la Grande Pyramide",
+          "url": "https://www.worldatlas.com/articles/so-cleopatra-lived-closer-in-time-to-the-first-lunar-landing-than-the-great-pyramids.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "items": [
+        {
+          "image": "https://cdn.thespike.gg/.LucaUrazov%2Fvalyn%20fnatic_1795701347205.jpg",
+          "publishedAt": "2026-11-26T15:00:00+01:00",
+          "source": "THESPIKE.GG",
+          "summary": "Le leader de jeu américain valyn rejoint Fnatic après trois saisons chez G2 Esports. Il remplace Boaster et s'associe notamment à kaajak, Cloud et marteen pour la saison 2027 de VCT EMEA.",
+          "tab": "esport",
+          "title": "VCT 2027 : valyn quitte G2 et devient le capitaine de Fnatic",
+          "url": "https://www.thespike.gg/valorant/news/valyn-joins-fnatic-vct-2027/9308"
+        },
+        {
+          "image": "https://cdn.thespike.gg/.LucaUrazov%2Fbbl-2027-valorant-roster_1795714172357.jpg",
+          "publishedAt": "2026-11-26T19:00:00+01:00",
+          "source": "THESPIKE.GG",
+          "summary": "L'équipe turque garde Lar0k et Loita, fait revenir Rosé et recrute ComeBack ainsi que oroni, qui fera ses débuts au plus haut niveau. Le coach KEY reste en poste, lovers rock et Crewen quittent l'équipe.",
+          "tab": "esport",
+          "title": "VCT 2027 : BBL Esports dévoile son effectif avec le retour de Rosé et l'arrivée de ComeBack",
+          "url": "https://www.thespike.gg/valorant/news/bbl-esports-announce-2027-valorant-roster/9312"
+        },
+        {
+          "image": "https://cdn.thespike.gg/KC%25202.0%2Fjinggg-for-paper-rex-at-valorant-champions-shanghai-2026-1080p_1795686265065.jpg",
+          "publishedAt": "2026-11-26T10:00:00+01:00",
+          "source": "THESPIKE.GG",
+          "summary": "Le duelliste singapourien de 23 ans quitte la ligue Pacifique pour la Chine. All Gamers recrute aussi Spring, venu de Wolves Esports, et promeut Septem7 au poste d'entraîneur principal.",
+          "tab": "esport",
+          "title": "Valorant : Jinggg quitte Paper Rex et part en VCT China avec All Gamers",
+          "url": "https://www.thespike.gg/valorant/news/jinggg-joins-all-gamers-vct-2027/9307"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lois-openda-2627-d.jpg",
+          "publishedAt": "2026-11-26T22:56:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Marseille s'est imposé 1-0 face au Levski Sofia lors de la 5e journée. Lyon a concédé le nul 0-0 contre Lillestrøm et pointe au 14e rang, tandis que Rennes, battu 3-1 par le NEC Nimègue, glisse à la 22e place.",
+          "tab": "football",
+          "title": "Ligue Europa : l'OM bat le Levski Sofia, Lyon tenu en échec, Rennes chute à Nimègue",
+          "url": "https://footmercato.net/a5718421795931225332-ligue-europa-lillestrom-frustre-lol-rennes-tombe-de-haut-a-nimegue-la-juve-fait-le-spectacle"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/gouiri-6b0889201bd2d.jpg",
+          "publishedAt": "2026-11-26T22:59:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Bournemouth est la seule équipe à avoir remporté ses cinq premiers matchs et mène le classement. Jeudi soir, la Juventus a battu l'Omonia Nicosie 4-1, Crystal Palace a dominé la Real Sociedad 2-1 et l'AZ Alkmaar s'est imposé 4-2 à Prague.",
+          "tab": "football",
+          "title": "Ligue Europa : Bournemouth seul invaincu, la Juventus étrille l'Omonia 4-1",
+          "url": "https://www.footmercato.net/a6534808041891155829-ligue-europa-le-classement-complet-apres-la-5e-journee"
+        },
+        {
+          "publishedAt": "2026-11-26T19:54:00+01:00",
+          "source": "La DH (Belga)",
+          "summary": "La phase finale se jouera du 16 juin au 3 juillet 2027 en Serbie et en Albanie. Le groupe D réunit notamment la Belgique, l'Allemagne, les Pays-Bas et la Norvège.",
+          "tab": "football",
+          "title": "Euro Espoirs 2027 : le tirage au sort a livré ses groupes",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/26/euro-u21-2027-la-belgique-face-a-lallemagne-les-pays-bas-et-la-norvege-dans-le-groupe-d-KWN2G2QMRVAKBBJ3VGXT52FSZE/"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-04/David%20Lisanard.png?itok=8QU-XOUk",
+          "publishedAt": "2026-11-26T20:17:00+01:00",
+          "source": "LCP, Public Sénat",
+          "summary": "Selon Harris Interactive (enquête des 18 et 19 novembre), le candidat de Nouvelle Énergie atteint jusqu'à 12 % des intentions de vote, devant Édouard Philippe mais derrière Marine Le Pen et Jean-Luc Mélenchon. Il était à 2 % chez Ifop en juin. Devant les maires, il a jugé la règle d'or budgétaire formidable à condition qu'elle s'impose aussi à l'État.",
+          "tab": "presidentielle",
+          "title": "David Lisnard monte jusqu'à 12 % dans un sondage Harris Interactive",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-candidat-de-l-automne-ou-ascension-durable-445996"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-09/R6JU7410.jpg?itok=H5i-8Nl-",
+          "publishedAt": "2026-11-25T17:15:00+01:00",
+          "source": "LCP",
+          "summary": "François Bayrou et Jean-Noël Barrot refusent de choisir entre le RN et LFI, Édouard Philippe privilégie à titre personnel le vote blanc. David Lisnard dit qu'il voterait contre Jean-Luc Mélenchon, tandis que Boris Vallaud (PS) votera contre Marine Le Pen. Jean-Luc Mélenchon a dénoncé un esprit de défaite.",
+          "tab": "presidentielle",
+          "title": "Second tour Le Pen-Mélenchon : Bayrou, Barrot et Philippe optent pour le ni-ni",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-bayrou-philippe-barrot-ils-choisiraient-le-ni-ni-en-cas-de-second"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-11/AFP__20250605__49ED3YV__v1__HighRes__FranceBrazilPoliticsDiplomacy.jpg?itok=OY8fuR_n",
+          "publishedAt": "2026-11-25T19:40:00+01:00",
+          "source": "LCP",
+          "summary": "Au Salon des maires, le candidat a estimé qu'envoyer des soldats en Ukraine n'avait pas de sens et a souhaité avancer la date du scrutin. Le ministre Jean-Noël Barrot a répondu qu'aider un pays à se défendre ne fait pas de la France une partie au conflit.",
+          "tab": "presidentielle",
+          "title": "Teddy Riner juge que la guerre en Ukraine n'est pas celle de la France",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-l-ukraine-ce-n-est-pas-notre-guerre-declare-teddy-riner-445612"
+        },
+        {
+          "publishedAt": "2026-11-26T06:27:00+01:00",
+          "source": "La DH (AFP)",
+          "summary": "Faute d'accord au sommet du 26 novembre, les Vingt-Sept se retrouveront le 17 décembre. Emmanuel Macron a averti que sans compromis au 31 décembre, les discussions reprendraient après l'élection française. Marine Le Pen l'accuse de manoeuvres politiciennes et promet de réduire la contribution française.",
+          "tab": "presidentielle",
+          "title": "Budget européen : Macron veut un accord avant la présidentielle, Le Pen dénonce une manoeuvre",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/26/bataille-a-bruxelles-sur-le-budget-et-laide-a-lukraine-NOFNV5FYRRAJHDC5HZHLOUOC4Y/"
+        },
+        {
+          "image": "https://www.publicsenat.fr/app/uploads/2026/11/SIPA_01166393_000004-1200x630.jpg",
+          "publishedAt": "2026-11-26T09:41:00+01:00",
+          "source": "Public Sénat, Sud Radio",
+          "summary": "Députés et sénateurs ne sont pas parvenus à un texte commun, principalement sur la suspension de la réforme des retraites. Le projet revient à l'Assemblée en nouvelle lecture, en commission lundi puis en séance à partir du 7 décembre. Le délai de 50 jours expire le 27 novembre à minuit, ouvrant la voie aux ordonnances, que le gouvernement dit vouloir éviter.",
+          "tab": "lois",
+          "title": "Budget de la Sécu 2027 : échec de la commission mixte paritaire",
+          "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-de-la-securite-sociale-echec-de-la-tentative-de-compromis-entre-deputes-et-senateurs"
+        },
+        {
+          "image": "https://img.youtube.com/vi/Gdyv_uJTXXE/maxresdefault.jpg",
+          "publishedAt": "2026-11-26T13:13:00+01:00",
+          "source": "Public Sénat",
+          "summary": "À l'unanimité, les sénateurs ont supprimé l'abattement sur la taxe dite YouTube, que le gouvernement proposait de ramener de 66 % à 33 % pour 60 millions d'euros de recettes. Le taux majoré pour les plateformes hébergeant des vidéos pornographiques ou violentes passe de 15 % à 20 %.",
+          "tab": "lois",
+          "title": "Budget 2027 : le Sénat supprime l'abattement fiscal des plateformes vidéo",
+          "url": "https://www.publicsenat.fr/actualites/politique/youtube-tiktok-facebook-le-senat-supprime-labattement-fiscal-dont-beneficient-les-plateformes"
+        },
+        {
+          "image": "https://img.youtube.com/vi/Njn0ZKbcfOI/maxresdefault.jpg",
+          "publishedAt": "2026-11-26T16:35:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Le Premier ministre consulte les partis depuis trois semaines sur une éventuelle réunion du Congrès. Il s'est dit intellectuellement favorable à la mesure et estime qu'elle prendrait du temps, probablement jusqu'à l'été prochain.",
+          "tab": "lois",
+          "tag": "Suivi",
+          "title": "Règle d'or dans la Constitution : Lecornu favorable mais aucune décision prise",
+          "url": "https://www.publicsenat.fr/actualites/politique/reunion-du-congres-pour-la-regle-dor-aucune-decision-nest-prise-insiste-sebastien-lecornu"
+        },
+        {
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/boum-23e50.jpg?1795699415",
+          "publishedAt": "2026-11-26T14:23:34+01:00",
+          "source": "Reporterre",
+          "summary": "Le 25 novembre, le ministère des Armées a indiqué en commission à l'Assemblée qu'il ne soutiendrait pas en l'état la proposition de loi reconnaissant les victimes des essais menés en Algérie et en Polynésie entre 1960 et 1996. Le texte avait été adopté à l'unanimité par les deux chambres.",
+          "tab": "lois",
+          "title": "Essais nucléaires : le gouvernement ne soutient plus en l'état la loi d'indemnisation",
+          "url": "https://reporterre.net/Victimes-des-essais-nucleaires-le-gouvernement-fait-volte-face-sur-leur-indemnisation"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/11/GettyImages-2306384993_20261126-110907.jpg",
+          "publishedAt": "2026-11-26T12:16:51+01:00",
+          "source": "Kyiv Independent, La DH (AFP)",
+          "summary": "Les Vingt-Sept restent divisés sur un budget déjà réduit de plus de 200 milliards d'euros. Friedrich Merz lie l'accord au financement de l'Ukraine par tous les États, dont un prêt de 45 milliards d'euros pour 2027, alors que la Bulgarie, la Tchéquie, la Hongrie et la Slovaquie veulent s'en exempter.",
+          "tab": "international",
+          "title": "Sommet européen : pas d'accord sur le budget 2028-2034, rendez-vous le 17 décembre",
+          "url": "https://kyivindependent.com/solidarity-and-winter-top-eu-agenda-as-leaders-discuss-new-support-for-ukraine/"
+        },
+        {
+          "publishedAt": "2026-11-26T18:45:00+01:00",
+          "source": "La DH (Belga, AFP)",
+          "summary": "Un décret du général Horta N'Tam reporte au 26 novembre 2028 la présidentielle et les législatives prévues le 6 décembre, en invoquant des conditions techniques et financières insuffisantes. L'annonce coïncide avec le premier anniversaire du coup d'État.",
+          "tab": "international",
+          "title": "Guinée-Bissau : la junte repousse les élections de deux ans",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/26/guinee-bissau-report-de-deux-ans-de-la-presidentielle-initialement-prevue-le-6-decembre-J4E3CDXIGNHXVGDSF3FGI2GLRE/"
+        },
+        {
+          "image": "https://meduza.io/imgly/share/1795679719/en/news/2026/11/26/kushner-blames-stalled-peace-talks-on-alleged-ukrainian-attack-on-putin-s-residence-an-attack-both-u-s-intelligence-and-trump-say-did-not-happen",
+          "publishedAt": "2026-11-26T07:55:00+03:00",
+          "source": "Meduza (média russe indépendant en exil)",
+          "summary": "L'émissaire américain affirme qu'une attaque ukrainienne présumée contre la résidence de Valdaï fin décembre 2025 a fait reculer Moscou. Selon une évaluation de la CIA rapportée par le Wall Street Journal, cette attaque n'a pas eu lieu, et Donald Trump avait lui-même dit ne pas y croire.",
+          "tab": "international",
+          "title": "Ukraine : Kushner attribue l'enlisement des pourparlers à une attaque contestée contre Poutine",
+          "url": "https://meduza.io/en/news/2026/11/26/kushner-blames-stalled-peace-talks-on-alleged-ukrainian-attack-on-putin-s-residence-an-attack-both-u-s-intelligence-and-trump-say-did-not-happen"
+        },
+        {
+          "image": "https://meduza.io/imgly/share/1795689129/en/news/2026/11/26/deputy-commander-of-russia-s-aerospace-forces-arrested-on-bribery-charges-amid-ongoing-crackdown-on-senior-military-officials",
+          "publishedAt": "2026-11-26T13:32:09+03:00",
+          "source": "Meduza (média russe indépendant en exil)",
+          "summary": "Le colonel-général Iouri Grekhov, chargé de l'armement, est accusé d'avoir perçu un pot-de-vin important. Son arrestation s'inscrit dans la série de poursuites visant de hauts gradés depuis le départ de Sergueï Choïgou de la Défense en 2024.",
+          "tab": "international",
+          "title": "Russie : un adjoint du commandant des forces aérospatiales arrêté pour corruption",
+          "url": "https://meduza.io/en/news/2026/11/26/deputy-commander-of-russia-s-aerospace-forces-arrested-on-bribery-charges-amid-ongoing-crackdown-on-senior-military-officials"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/11/kyiv_20261126-051952_20261126-070012.jpg",
+          "publishedAt": "2026-11-25T22:42:00+01:00",
+          "source": "Kyiv Independent",
+          "summary": "Dans la nuit du 25 au 26 novembre, la Russie a lancé des missiles balistiques et 113 drones, dont 87 ont été abattus ou neutralisés selon l'armée de l'air ukrainienne. À Kiev, sept personnes ont été blessées, et une personne a été tuée dans la région de Bila Tserkva.",
+          "tab": "guerres",
+          "title": "Kiev : un centre commercial touché par des missiles balistiques, sept blessés",
+          "url": "https://kyivindependent.com/russia-slams-kyiv-in-ballistic-missile-attack-hits-shopping-center/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/11/Screenshot-2026-11-26-at-10_54_12_20261126-085417_20261126-085643.png",
+          "publishedAt": "2026-11-26T10:25:41+01:00",
+          "source": "Kyiv Independent",
+          "summary": "Un incendie a été signalé dans une station de pompage de Transneft en Bachkirie et un nouveau feu à la raffinerie Rosneft de Kouïbychev, à Samara. L'état-major ukrainien a confirmé les frappes sur Samara, le Kyiv Independent n'ayant pas pu vérifier tous les sites touchés.",
+          "tab": "guerres",
+          "tag": "Suivi",
+          "title": "Russie : incendies sur des sites pétroliers en Bachkirie et à Samara après des drones",
+          "url": "https://kyivindependent.com/2-russian-oil-facilities-reportedly-on-fire-in-bashkortostan-and-samara-oblast/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/11/GettyImages-2232853583_20261126-095440.jpg",
+          "publishedAt": "2026-11-26T10:56:00+01:00",
+          "source": "Kyiv Independent",
+          "summary": "Selon le renseignement militaire ukrainien, non vérifié de façon indépendante, Pyongyang a stoppé ses livraisons de missiles KN-23 et d'obus après un différend diplomatique sur la Corée du Sud. Une demande russe de porter le contingent nord-coréen de 8 500 à 50 000 soldats serait aussi en suspens.",
+          "tab": "guerres",
+          "title": "La Corée du Nord suspendrait son aide militaire à la Russie",
+          "url": "https://kyivindependent.com/north-korea-pauses-military-aid-to-russia-ukrainian-intelligence-says/"
+        },
+        {
+          "publishedAt": "2026-11-26T20:04:00+01:00",
+          "source": "La DH (Belga)",
+          "summary": "Selon le ministère saoudien de l'Énergie, l'attaque a tué un ouvrier népalais, fait plusieurs blessés et provoqué un incendie entraînant l'arrêt partiel du site. L'auteur de la frappe n'a pas été identifié.",
+          "tab": "guerres",
+          "title": "Arabie saoudite : une raffinerie de la région de Jazan frappée, un mort",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/26/guerre-au-moyen-orient-une-attaque-contre-une-raffinerie-saoudienne-fait-un-mort-et-entraine-larret-du-site-527AX4TPXNEYZBOYMNAZD56FBA/"
+        },
+        {
+          "publishedAt": "2026-11-26T18:34:00+01:00",
+          "source": "La DH (AFP)",
+          "summary": "Un camion transportant passagers et marchandises a été touché à Ghubeish, zone tenue par les Forces de soutien rapide, qui accusent l'armée. Selon un décompte de l'ONU, près de 75 % des civils tués cette année l'ont été par des drones.",
+          "tab": "guerres",
+          "title": "Soudan : au moins 11 morts dans une frappe de drone au Kordofan-Occidental",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/26/conflit-au-soudan-soudan-au-moins-11-morts-dans-une-frappe-de-drone-dans-le-sud-CG4MJTGLTFE45PK7SE7EKMG77Y/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2025/02/GettyImages-2152456898.jpg",
+          "publishedAt": "2026-11-26T03:18:00+01:00",
+          "source": "Kyiv Independent",
+          "summary": "La déclaration commune a été publiée en marge de la conférence de l'OIAC à La Haye. Un rapport ukrainien recense 14 000 cas d'usage d'agents toxiques contre des soldats, ce que Moscou dément.",
+          "tab": "guerres",
+          "title": "Armes chimiques : 34 pays et l'UE exigent que la Russie cesse d'en utiliser en Ukraine",
+          "url": "https://kyivindependent.com/over-30-countries-demand-russia-stop-using-chemical-agents-as-weapons-of-war-in-ukraine/"
+        },
+        {
+          "image": "https://cdn.zonebourse.com/static/resize/0/0//images/reuters/2015-09-21T075235Z_1007120001_LYNXNPEB8K0CN_RTROPTP_2_OFRBS-MARCHES-SYNTHESE-2.JPG",
+          "publishedAt": "2026-11-26T18:44:00+01:00",
+          "source": "Zonebourse",
+          "summary": "L'indice parisien a clôturé jeudi à 8 108,74 points, dans un marché calme en raison de la fermeture de Wall Street pour Thanksgiving. Stellantis a gagné 8,91 %, Alstom 6,98 % et Renault 5,74 %.",
+          "tab": "economie",
+          "title": "Le CAC 40 bondit de 1,61 % et repasse au-dessus des 8 100 points, Stellantis s'envole",
+          "url": "https://www.zonebourse.com/actualite-bourse/paris-en-forte-hausse-jeudi-ce7851d9d889f622"
+        },
+        {
+          "publishedAt": "2026-11-26T16:37:00+01:00",
+          "source": "La DH (AFP)",
+          "summary": "Les pays de la zone euro l'ont préféré au Néerlandais Klaas Knot. L'ancien gouverneur de la Banque d'Espagne prendra ses fonctions en février 2027, la nomination devant être formellement confirmée d'ici la fin de l'année. L'inflation de la zone euro avoisine 4 %.",
+          "tab": "economie",
+          "title": "BCE : l'Espagnol Pablo Hernández de Cos choisi pour succéder à Christine Lagarde",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/26/lespagnol-pablo-hernandez-de-cos-va-succeder-a-christine-lagarde-a-la-bce-B7YUWNDA7RHYVG56JBAZRQ3X5Y/"
+        },
+        {
+          "publishedAt": "2026-11-26T04:47:00+01:00",
+          "source": "La DH (AFP)",
+          "summary": "Washington envisage jusqu'à 20 % sur les produits chinois, 15 % au lieu de 10 % pour l'UE et le Japon, et 17 % pour l'Inde, après un mois de consultation. Bruxelles rejette fermement l'accusation de surcapacité, le Brésil juge la mesure inacceptable.",
+          "tab": "economie",
+          "tag": "Suivi",
+          "title": "Droits de douane américains : la Chine, le Japon, l'Inde et l'UE contestent",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/26/nouveau-droits-de-douane-americains-les-pays-vises-sindignent-GAIAQSSQVBFVPMSSI4G2CQBBZQ/"
+        },
+        {
+          "publishedAt": "2026-11-26T19:55:00+01:00",
+          "source": "La DH (Belga)",
+          "summary": "Selon Bloomberg, l'éditeur allemand étudie la suppression d'environ 9 % de ses 110 000 postes, sur fond d'essor de l'IA. SAP n'a pas confirmé et dit revoir son organisation en continu.",
+          "tab": "economie",
+          "title": "SAP envisagerait de supprimer au moins 10 000 emplois",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/26/lediteur-de-logiciels-sap-envisage-de-supprimer-au-moins-10000-emplois-dans-le-monde-ZR4OEOJ56RGQPK3Z7IHDQXN45Y/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/11/GettyImages-2246121858_20261126-002105_20261126-004205.jpg",
+          "publishedAt": "2026-11-26T02:06:49+01:00",
+          "source": "Kyiv Independent",
+          "summary": "Mené par Eldridge Industries, le groupe comprend l'agence publique DFC. Il reprendrait 100 % de Lukoil International, sans paiement direct à la Russie, sous réserve du feu vert du Trésor américain.",
+          "tab": "economie",
+          "title": "Un consortium américain va racheter les actifs internationaux de Lukoil",
+          "url": "https://kyivindependent.com/us-consortium-announces-deal-to-acquire-sanctioned-russian-oil-company-lukoils-global-subsidiary/"
+        },
+        {
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261024__fajri-notitle261023_npdtv__v1__highres__wildfirenearresidentialareain-a678b.jpg?1795714448",
+          "publishedAt": "2026-11-26T18:32:01+01:00",
+          "source": "Reporterre",
+          "summary": "La température de surface de la Terre a atteint son plus haut niveau enregistré le 23 novembre. Pour la première fois, elle est restée plus de 2 °C au-dessus de l'ère préindustrielle pendant six jours consécutifs, une anomalie jugée exceptionnelle par les scientifiques de Copernicus.",
+          "tab": "ecologie",
+          "title": "Climat : la planète dépasse +2 °C six jours de suite, une première",
+          "url": "https://reporterre.net/Six-jours-consecutifs-a-2-oC-nouveau-record-de-temperature"
+        },
+        {
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/poissonpfas-7bc32.jpg?1795690485",
+          "publishedAt": "2026-11-26T11:54:43+01:00",
+          "source": "Reporterre",
+          "summary": "Générations Futures publie une analyse fondée sur les données de l'Autorité européenne de sécurité des aliments sur l'exposition alimentaire aux PFAS. L'ONG interroge la capacité de la réglementation actuelle à protéger la population.",
+          "tab": "ecologie",
+          "title": "PFAS : poissons, crustacés et lait infantile parmi les aliments les plus contaminés",
+          "url": "https://reporterre.net/PFAS-poissons-lait-infantile-et-crustaces-sont-particulierement-contamines"
+        },
+        {
+          "publishedAt": "2026-11-26T11:37:00+01:00",
+          "source": "La DH (AFP)",
+          "summary": "Le pétrolier Med Emre, chargé d'environ 7 000 tonnes de carburant, s'est retourné sans couler. Deux membres d'équipage sont morts, et le plan national de protection du littoral a été déclenché à titre préventif.",
+          "tab": "ecologie",
+          "title": "Naufrage au large d'Ibiza : l'Espagne se mobilise contre une marée noire",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/26/naufrage-au-large-dibiza-lespagne-se-mobilise-pour-empecher-une-maree-noire-AJRX6ZGG55FVLHMYQSNKMXQ65U/"
+        },
+        {
+          "publishedAt": "2026-11-26T19:44:00+01:00",
+          "source": "La DH (Belga)",
+          "summary": "À Aiseau-Presles, les travaux continuaient malgré le refus du permis pour un bâtiment de 3 hectares en août. Environ 300 ouvriers étaient sur place, Greenpeace avait engagé une procédure la veille.",
+          "tab": "ecologie",
+          "title": "Belgique : la Wallonie ordonne l'arrêt du chantier du data center de Google",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/26/chantier-google-la-wallonie-impose-larret-du-chantier-du-data-center-de-google-a-aiseau-presles-Q6OI2OPNSBBETLAUAZFVGSJ7WQ/"
+        },
+        {
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20220916__aurimages_0047157_0001__v1__highres__mairievillagevitcoledesaillansao_1_-ec10d.jpg?1795685583",
+          "publishedAt": "2026-11-26T10:32:44+01:00",
+          "source": "Reporterre",
+          "summary": "En Gironde et en Charente, des parents d'élèves réclament à l'État l'interdiction des pulvérisations à moins de 500 mètres des établissements scolaires, après des cas de cancers pédiatriques près de vignobles.",
+          "tab": "ecologie",
+          "title": "Pesticides : des parents demandent l'interdiction des épandages près des écoles",
+          "url": "https://reporterre.net/On-nous-a-completement-laisses-tomber-des-parents-d-eleves-somment-l-Etat-d-interdire-les"
+        },
+        {
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/26112026_nmn_7556_manifmaires__c_nnoman_resized-33aad.jpg?1795710881",
+          "publishedAt": "2026-11-26T17:34:39+01:00",
+          "source": "Reporterre",
+          "summary": "Une trentaine de maires et d'acteurs des certificats d'économies d'énergie se sont rassemblés à Paris le 26 novembre. Ils dénoncent la réduction ou la disparition des principaux outils de rénovation des bâtiments publics.",
+          "tab": "ecologie",
+          "title": "Rénovation thermique : des maires manifestent contre les coupes budgétaires",
+          "url": "https://reporterre.net/Inexplicable-et-inexcusable-les-maires-manifestent-contre-les-coupes-budgetaires-dans-la"
+        },
+        {
+          "publishedAt": "2026-11-26T20:24:00+01:00",
+          "source": "La DH (Belga)",
+          "summary": "L'intrusion visant AFP Forum, où les clients consultent et téléchargent les contenus de l'agence, a débuté vers 1 h 30 dans la nuit de mercredi à jeudi. La plateforme a été isolée par précaution, l'auteur de l'attaque reste inconnu.",
+          "tab": "tech",
+          "title": "L'AFP victime d'une cyberattaque, sa plateforme clients coupée",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/26/lafp-victime-dune-cyberattaque-sa-plateforme-afp-forum-temporairement-inaccessible-WRLEY2LEVVC43GR75GFMR7KTIE/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2026/08/Occupation-espace-satellite-1024x495.webp",
+          "publishedAt": "2026-11-26T08:17:00+01:00",
+          "source": "Next",
+          "summary": "La FCC a accordé des fréquences de suivi pour le projet de centre de données orbital Starmind, qui multiplierait par 50 le nombre de satellites en orbite. SpaceX a jusqu'en 2035 pour atteindre 100 000 satellites, sous conditions de désorbitation.",
+          "tab": "tech",
+          "title": "SpaceX obtient un feu vert partiel pour un million de satellites de calcul",
+          "url": "https://next.ink/270110/datacenter-spatial-spacex-veut-multiplier-par-50-le-nombre-de-satellites-en-orbite/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2025/07/Cadenas-ouvert3-1024x496.webp",
+          "publishedAt": "2026-11-26T07:18:00+01:00",
+          "source": "Next",
+          "summary": "Un attaquant a utilisé le compte d'un employé pour accéder au code source et pousser du code malveillant. Noms, adresses mail et jetons de liens de récupération ont été exposés, mais pas le contenu des coffres selon l'entreprise.",
+          "tab": "tech",
+          "title": "1Password : un compte GitHub compromis expose des données clients",
+          "url": "https://next.ink/brief-article/un-compte-github-compromis-chez-1password-expose-des-donnees-clients/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2026/03/Ia-crime-1024x495.webp",
+          "publishedAt": "2026-11-26T08:56:00+01:00",
+          "source": "Next",
+          "summary": "Le Digital Duty of Care Act oblige réseaux sociaux, jeux en ligne et chatbots IA à prévenir les risques, avec des amendes jusqu'à 5 % du chiffre d'affaires mondial. Les principales mesures entrent en vigueur sous 12 mois.",
+          "tab": "tech",
+          "title": "L'Australie adopte son équivalent du DSA pour les grandes plateformes",
+          "url": "https://next.ink/brief-article/laustralie-impose-un-devoir-de-vigilance-numerique-aux-grandes-plateformes/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2024/10/asml-1024x576.jpg",
+          "publishedAt": "2026-11-26T16:46:00+01:00",
+          "source": "Next",
+          "summary": "Le ministre néerlandais du Commerce a affirmé que les États-Unis ne commandent pas à Veldhoven, siège d'ASML, et promis de tout faire pour empêcher l'application du MATCH Act s'il était adopté. ASML attend environ 20 % de son chiffre d'affaires 2026 de la Chine.",
+          "tab": "tech",
+          "title": "ASML : les Pays-Bas s'opposent à un projet de loi américain sur les exportations vers la Chine",
+          "url": "https://next.ink/270335/asml-en-chine-les-pays-bas-haussent-le-ton-face-a-washington/"
+        },
+        {
+          "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/11/CleanShot-2026-11-25-at-12.33.44-AM@2x.png",
+          "publishedAt": "2026-11-25T13:05:00+01:00",
+          "source": "404 Media",
+          "summary": "Le FinCEN enquête sur un accès non autorisé à une partie de ses systèmes et en a mis certains hors ligne. Selon 404 Media, le directeur informatique du Trésor continuait pendant ce temps de publier des mises à jour de son jeu vidéo personnel.",
+          "tab": "tech",
+          "title": "États-Unis : intrusion dans les systèmes du FinCEN, cellule antiblanchiment du Trésor",
+          "url": "https://www.404media.co/sam-corcos-legatum-treasury-cio-is-vibe-coding-a-civilization-clone-during-treasury-department-hack/"
+        },
+        {
+          "publishedAt": "2026-11-27T06:54:56+01:00",
+          "source": "National Weather Service (NOAA)",
+          "summary": "Selon le service météorologique national américain, la foudre peut porter l'air qu'elle traverse à environ 27 700 °C. C'est près de cinq fois la température de la surface du Soleil, autour de 5 500 °C.",
+          "tab": "savoir",
+          "title": "Un éclair chauffe l'air à une température cinq fois supérieure à celle de la surface du Soleil",
+          "url": "https://www.weather.gov/safety/lightning-temperature"
+        }
+      ]
+    },
     {
       "date": "2026-11-26",
       "items": [
