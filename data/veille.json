@@ -1,8 +1,343 @@
 {
-  "lastRun": "2026-12-08T07:05:00+01:00",
+  "lastRun": "2026-12-09T07:10:00+01:00",
   "nextRun": "demain vers 6 h 45",
-  "note": "Mediapart, L'Humanité, So Foot et Alternatives Économiques ne sont pas lisibles par la veille automatique : leurs sujets peuvent apparaître via d'autres médias.",
+  "note": "Aujourd'hui, les articles de Reporterre (pages détaillées), France 24 et franceinfo n'ont pas pu être lus par la veille automatique ; les articles de Reporterre sont résumés depuis leur flux, sans image. Mediapart, L'Humanité, So Foot et Alternatives Économiques ne sont pas lisibles par la veille automatique : leurs sujets peuvent apparaître via d'autres médias.",
   "days": [
+    {
+      "date": "2026-12-09",
+      "items": [
+        {
+          "image": "https://cms-media.roblox.com/assets/bd8b917b-ebab-4819-906f-070dbc812bdb.png",
+          "publishedAt": "2026-12-07T18:00:00+00:00",
+          "source": "Roblox Newsroom",
+          "summary": "Riot publie ce mercredi 9 décembre sur Roblox League of Legends: Wreck the Nexus et Teamfight Tactics: Spatula Smackdown, deux versions gratuites et accélérées de ses jeux, développées avec le studio Twin Atlas. Elles sont jouables sur mobile, PC et consoles.",
+          "tab": "esport",
+          "title": "Riot Games lance deux jeux League of Legends et TFT sur Roblox",
+          "url": "https://about.roblox.com/newsroom/2026/12/new-riot-games-titles-now-available-on-roblox"
+        },
+        {
+          "publishedAt": "2026-12-08T10:00:00+00:00",
+          "source": "VLR.gg",
+          "summary": "Après un bilan de 0-3 en phase suisse des qualifications européennes pour le Kickoff EMEA 2027, Aurora Gaming écarte B1SK et chiwa. Il ne reste dans l'effectif que Boo, Derke et trexx, avec hvoya comme entraîneur principal.",
+          "tab": "esport",
+          "title": "Valorant : éliminée des qualifications EMEA, Aurora met B1SK et chiwa sur le banc",
+          "url": "https://www.vlr.gg/798963/aurora-gaming-benches-b1sk-and-chiwa"
+        },
+        {
+          "publishedAt": "2026-12-08T09:00:00+00:00",
+          "source": "VLR.gg",
+          "summary": "Kiwoom DRX, absent des équipes partenaires du VCT Pacific, engage Jeon \"winter\" Hyeon-wu, né en 2009 et passé par ZETA DIVISION Academy. L'effectif compte désormais yong, winter, Flicker, XoNs, apeX et NGen.",
+          "tab": "esport",
+          "title": "Valorant : Kiwoom DRX recrute le jeune Coréen winter",
+          "url": "https://www.vlr.gg/798959/brace-yourselves-kiwoom-drx-signs-winter"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/barca-6b1876158a917.jpg",
+          "publishedAt": "2026-12-08T23:01:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Le FC Barcelone s'impose 2-1 face à Manchester City (Lopez, Raphinha ; Haaland) et devient leader de la phase de ligue. Le Bayern Munich s'incline 5-3 à domicile contre le Slavia Prague et tombe au 16e rang ; Naples bat Bruges 2-1 et Manchester United est tenu en échec 1-1 par Leipzig.",
+          "tab": "football",
+          "title": "Ligue des champions : le Barça bat Manchester City et prend la tête, le Bayern humilié 5-3 par le Slavia Prague",
+          "url": "https://www.footmercato.net/a7369255778454448366-ligue-des-champions-le-slavia-surprend-le-bayern-le-barca-vient-a-bout-de-manchester-city"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine514831-1920x1080.jpg",
+          "publishedAt": "2026-12-08T22:51:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Mené après un but de Leon Goretzka à la 35e minute, le Paris SG égalise de la tête par Willian Pacho à la 89e sur un centre de Vitinha. Les Parisiens reculent à la 3e place, à un point du Barça, Aston Villa reste 10e.",
+          "tab": "football",
+          "title": "Ligue des champions : le PSG arrache le nul 1-1 à Aston Villa en fin de match",
+          "url": "https://www.footmercato.net/a2900234197642308111-ligue-des-champions-le-psg-arrache-un-nul-miraculeux-face-a-aston-villa"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/yoro-6ab4e612410cc.jpg",
+          "publishedAt": "2026-12-08T18:46:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Touché derrière la cuisse dès la 3e minute contre Coventry, le défenseur français serait indisponible au moins six semaines selon Sky Sports. Il devrait manquer une dizaine de matchs, dont la réception d'Arsenal le 20 décembre.",
+          "tab": "football",
+          "title": "Manchester United : Leny Yoro absent au moins six semaines",
+          "url": "https://www.footmercato.net/a7722894772668482947-manchester-united-longue-absence-a-prevoir-pour-leny-yoro"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/roberto-martinez-cr7.jpg",
+          "publishedAt": "2026-12-08T15:31:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Selon AL24News, l'ancien sélectionneur de la Belgique et du Portugal aurait donné son accord de principe pour diriger les Fennecs. Brahim Hemdani assure l'intérim depuis le 5 septembre, après le départ de Vladimir Petkovic consécutif à l'élimination en huitièmes du Mondial 2026.",
+          "tab": "football",
+          "title": "Algérie : Roberto Martinez annoncé à la tête de la sélection par la presse algérienne",
+          "url": "https://www.footmercato.net/a61386497290256698-la-presse-algerienne-annonce-larrivee-de-roberto-martinez-a-la-tete-de-la-selection"
+        },
+        {
+          "image": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01301965_000054-e1796394458390-1200x630.jpg",
+          "publishedAt": "2026-12-08T05:00:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Dans le scénario où les deux se présentent, Marine Le Pen obtient 30,5 % des intentions de vote, devant Jean-Luc Mélenchon (19,5 %), David Lisnard (17,5 %) et Édouard Philippe (9 %). Enquête réalisée en ligne les 2 et 3 décembre auprès de 1 302 personnes.",
+          "tab": "presidentielle",
+          "tag": "Contexte",
+          "title": "Sondage Odoxa : Lisnard à 17,5 % au premier tour, Philippe décroche à 9 %",
+          "url": "https://www.publicsenat.fr/actualites/politique/sondage-la-fusee-lisnard-bouscule-le-jeu-a-droite-et-fait-chuter-edouard-philippe"
+        },
+        {
+          "image": "https://r2.vert.eco/2026/12/08164143/image-42f26cde-a248-804b-9fef-d2c2a69a4bc5.jpg",
+          "publishedAt": "2026-12-08T17:56:00+01:00",
+          "source": "Vert",
+          "summary": "Le programme de LFI prévoit 7,3 milliards d'euros supplémentaires par an et 47 000 emplois d'ici 2030, financés notamment par la réorientation des subventions néfastes à la biodiversité. Il vise 100 000 hectares de zones humides restaurés et 750 000 hectares de forêts renouvelés d'ici 2032.",
+          "tab": "presidentielle",
+          "title": "La France insoumise chiffre son plan de restauration de la nature à 10 milliards d'euros par an",
+          "url": "https://vert.eco/biodiversite/presidentielle-2027-la-france-insoumise-devoile-son-plan-de-restauration-de-la-nature-a-hauteur-de-10-milliards-deuros/"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-08/AFP__20260825__C6FG4ZH__v1__HighRes__France2027PoliticsElectionPlacePublique.jpg?itok=3jgLl8RR",
+          "publishedAt": "2026-12-07T11:26:00+01:00",
+          "source": "LCP",
+          "summary": "S'il est élu, Raphaël Glucksmann (PS et Place publique) veut instaurer la proportionnelle aux législatives avant de dissoudre l'Assemblée. Il propose aussi un vote de confiance obligatoire, une motion de censure constructive et davantage de référendums d'initiative citoyenne.",
+          "tab": "presidentielle",
+          "title": "Glucksmann promet la proportionnelle avant toute dissolution",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l"
+        },
+        {
+          "image": "https://www.boursorama.com/static/i/content/images/e/8/f/e8f04e50127b254b67f73dc22db6fbd0-1600x1067.jpg",
+          "publishedAt": "2026-12-08T21:32:00+01:00",
+          "source": "Reuters via Boursorama",
+          "summary": "Le Premier ministre a engagé sa responsabilité sur la première partie du projet de loi de financement de la Sécurité sociale 2027. Les pensions seront indexées sur l'inflation, en échange d'un abattement fiscal des retraités plafonné à 1 000 euros ; le RN, qui votera contre le budget, n'a pas tranché sur la censure.",
+          "tab": "lois",
+          "tag": "Suivi",
+          "title": "Budget de la Sécu : Lecornu engage le 49.3, le PS et LFI déposent des motions de censure",
+          "url": "https://www.boursorama.com/impots/actualites/lecornu-active-le-49-3-sur-le-budget-2027-de-la-secu-motions-de-censure-du-ps-et-de-lfi-565e592aa24d1e5bebde6f840872754b"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/vincent%20jeanbrun%20le%207%20decembre%202026.jpg?itok=2nTo9jyq",
+          "publishedAt": "2026-12-07T20:38:00+01:00",
+          "source": "LCP",
+          "summary": "Le ministre Vincent Jeanbrun propose de supprimer l'article qui donnait aux maires un droit de veto limité sur les attributions de logements sociaux. Il veut aussi un calendrier assoupli pour l'interdiction de louer les passoires classées F et G, que les députés avaient supprimée ; vote solennel prévu la semaine prochaine, Sénat en janvier.",
+          "tab": "lois",
+          "title": "Projet de loi logement : le gouvernement prêt à abandonner le veto des maires sur les logements sociaux",
+          "url": "https://lcp.fr/actualites/logements-sociaux-le-gouvernement-veut-sacrifier-le-droit-de-veto-des-maires-pour-faire"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-10/S%C3%A9bastien%20Lecornu%20lors%20des%20QAG%2C%20le%206%20octobre%202026.jpg?itok=SaHmhY_c",
+          "publishedAt": "2026-12-07T17:16:00+01:00",
+          "source": "LCP",
+          "summary": "Le gouvernement annonce 15 amendements au budget : 100 000 boursiers de plus dès l'an prochain (750 000 au total), 60 000 places supplémentaires dans le supérieur dont 30 000 en 2027 et 800 créations de postes de psychologues, infirmiers et assistants sociaux.",
+          "tab": "lois",
+          "title": "Budget 2027 : 100 000 boursiers et 60 000 places dans le supérieur via des amendements",
+          "url": "https://lcp.fr/actualites/100000-boursiers-de-plus-60000-places-supplementaires-dans-le-superieur-le-plan-de"
+        },
+        {
+          "image": "https://meduza.io/imgly/share/1796732330/en/news/2026/12/08/germany-s-far-right-afd-takes-power-in-a-state-for-the-first-time-in-postwar-history-as-ulrich-siegmund-is-elected-leader-of-saxony-anhalt",
+          "publishedAt": "2026-12-08T15:18:50+03:00",
+          "source": "Meduza",
+          "summary": "Ulrich Siegmund a été élu ministre-président de Saxe-Anhalt au second tour avec 44 voix, contre 41 au premier, où 42 étaient nécessaires. L'AfD disposant de 38 sièges, six élus d'autres partis ont voté pour lui malgré le cordon sanitaire.",
+          "tab": "international",
+          "title": "Allemagne : l'AfD prend pour la première fois la tête d'un Land avec Ulrich Siegmund",
+          "url": "https://meduza.io/en/news/2026/12/08/germany-s-far-right-afd-takes-power-in-a-state-for-the-first-time-in-postwar-history-as-ulrich-siegmund-is-elected-leader-of-saxony-anhalt"
+        },
+        {
+          "image": "https://meduza.io/imgly/share/1796718395/en/news/2026/12/08/trump-on-inviting-zelensky-to-the-g20-summit-if-he-ends-that-war-he-will-be-the-first-one-that-gets-invited",
+          "publishedAt": "2026-12-08T11:26:35+03:00",
+          "source": "Meduza",
+          "summary": "Donald Trump dit n'avoir jamais envisagé d'inviter le président ukrainien au sommet des 14 et 15 décembre, auquel Vladimir Poutine a été convié. La délégation russe serait conduite par Sergueï Lavrov ; l'Ukraine n'est pas membre du G20.",
+          "tab": "international",
+          "title": "G20 de Miami : Trump conditionne une invitation de Zelensky à la fin de la guerre",
+          "url": "https://meduza.io/en/news/2026/12/08/trump-on-inviting-zelensky-to-the-g20-summit-if-he-ends-that-war-he-will-be-the-first-one-that-gets-invited"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/HZA_0B6XkAABNcN_20261208-121644.jpeg",
+          "publishedAt": "2026-12-08T13:22:00+00:00",
+          "source": "The Kyiv Independent",
+          "summary": "Lors de la visite de Volodymyr Zelensky en Finlande, la coalition pour les abris de protection civile a annoncé 115 millions d'euros, dont 10 millions finlandais et 2 millions lituaniens. Le Premier ministre Petteri Orpo finalise un paquet militaire de 340 millions d'euros incluant de la défense aérienne.",
+          "tab": "international",
+          "title": "Helsinki : 115 millions d'euros promis pour les abris en Ukraine, la Finlande prépare 340 millions d'aide militaire",
+          "url": "https://kyivindependent.com/ukraine-secures-funding-for-shelters-air-defense-during-zelenskys-visit-to-finland/"
+        },
+        {
+          "image": "https://meduza.io/imgly/share/1796735524/en/news/2026/12/08/yerevan-schools-to-close-classes-taught-in-foreign-languages-including-russian",
+          "publishedAt": "2026-12-08T16:12:04+03:00",
+          "source": "Meduza",
+          "summary": "Le maire de la capitale, Tigran Avinyan, annonce leur remplacement par des classes d'adaptation en arménien, sans calendrier. En 2024, 19 écoles publiques et 3 écoles privées d'Erevan proposaient un enseignement en russe.",
+          "tab": "international",
+          "title": "Arménie : Erevan va fermer les classes enseignées en langues étrangères, dont le russe",
+          "url": "https://meduza.io/en/news/2026/12/08/yerevan-schools-to-close-classes-taught-in-foreign-languages-including-russian"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2023/12/GettyImages-1258770501.jpeg",
+          "publishedAt": "2026-12-08T22:16:00+00:00",
+          "source": "The Kyiv Independent",
+          "summary": "C'est la première participation suédoise à une opération Patriot internationale ; Stockholm prend le relais des Pays-Bas, présents depuis un an. Le déploiement intervient après des frappes de missiles russes dans l'est de la Pologne et des violations de l'espace aérien.",
+          "tab": "guerres",
+          "title": "La Suède déploie un système Patriot en Pologne pour protéger le hub logistique ukrainien de Rzeszow",
+          "url": "https://kyivindependent.com/sweden-deploys-patriot-system-to-poland-to-protect-ukrainian-logistics-hub/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-08_14-12-39_20261208-194716.jpg",
+          "publishedAt": "2026-12-08T19:53:00+00:00",
+          "source": "The Kyiv Independent",
+          "summary": "Des explosions et un vaste incendie ont été signalés dans ce dépôt du kraï de Krasnodar, d'une capacité annuelle de 5,2 millions de tonnes. Les autorités régionales font état de cinq blessés ; l'armée ukrainienne n'a pas commenté.",
+          "tab": "guerres",
+          "title": "Russie : un dépôt pétrolier de Rosneft en feu à Dinskaïa après une frappe attribuée à l'Ukraine",
+          "url": "https://kyivindependent.com/large-fire-reported-following-ukrainian-strike-on-oil-depot/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2305981856_20261208-181636.jpg",
+          "publishedAt": "2026-12-08T18:18:10+00:00",
+          "source": "The Kyiv Independent",
+          "summary": "Selon l'état-major, environ 240 responsables ont été évalués grâce à 10 000 questionnaires anonymes, et près de 50 commandants de brigade ou d'échelon supérieur ont été remplacés. Le commandant en chef Mykhaïlo Drapatyi a fait de cette réforme une priorité.",
+          "tab": "guerres",
+          "title": "Ukraine : une cinquantaine de commandants remplacés après un audit du commandement",
+          "url": "https://kyivindependent.com/ukraine-replaces-around-50-military-commanders-amid-leadership-audit-general-staff-says/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/PERENNIAL-HEAD-ON-HORISONTAL_00_00_10_04_Still010_20261208-155714.jpg",
+          "publishedAt": "2026-12-08T16:04:38+00:00",
+          "source": "The Kyiv Independent",
+          "summary": "Le ministère ukrainien de la Défense affirme qu'un intercepteur conçu par l'entreprise américano-ukrainienne Perennial Autonomy a détruit un Geran-5 en le frappant de face plutôt qu'en le poursuivant. Ni la date ni le lieu de l'interception n'ont été précisés.",
+          "tab": "guerres",
+          "title": "Un drone intercepteur guidé par IA abat de face un drone russe à réaction Geran-5",
+          "url": "https://kyivindependent.com/ai-guided-drone-takes-down-geran-5-head-on-ukraine-says/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/image_20261208-120406.png",
+          "publishedAt": "2026-12-08T12:47:00+00:00",
+          "source": "The Kyiv Independent",
+          "summary": "Un WC-135R Constant Phoenix de l'US Air Force, conçu pour détecter les particules radioactives, a atterri à RAF Mildenhall le 6 décembre. L'explosion au centre nucléaire russe de Sarov a fait cinq morts ; aucun lien officiel entre les deux n'est établi.",
+          "tab": "guerres",
+          "tag": "Suivi",
+          "title": "Explosion de Sarov : un avion américain de détection de radioactivité arrive au Royaume-Uni",
+          "url": "https://kyivindependent.com/us-radiation-detection-aircraft-arrives-in-uk-after-deadly-explosion-at-russian-nuclear-center/"
+        },
+        {
+          "image": "https://www.boursorama.com/static/i/content/images/e/2/3/e23b88cae44d1b1166186b16ebac82af-1200x800.jpg",
+          "publishedAt": "2026-12-08T18:17:00+01:00",
+          "source": "AFP via Boursorama",
+          "summary": "L'indice parisien termine à 8 310,46 points ; Stellantis perd 5,99 % tandis que M6 gagne 4,41 %. Les marchés attendent une hausse d'un quart de point des taux de la Fed ce mercredi, qui porterait la fourchette à 4 %-4,25 %.",
+          "tab": "economie",
+          "title": "Le CAC 40 recule de 0,43 % avant la Fed, Stellantis chute de près de 6 %",
+          "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-legere-baisse-avant-la-fed-09a45cc144b8402988d190cada844969"
+        },
+        {
+          "image": "https://meduza.io/imgly/share/1796724506/en/news/2026/12/08/russia-prepares-to-change-law-to-keep-central-bank-head-elvira-nabiullina-in-office-as-kremlin-fears-economy-can-t-be-saved-without-her",
+          "publishedAt": "2026-12-08T13:08:26+03:00",
+          "source": "Meduza",
+          "summary": "Selon Reuters, des amendements supprimeraient la limite de trois mandats pour permettre à la gouverneure, dont le mandat expire en juin 2027, de rester en poste. Le pouvoir craindrait qu'un départ aggrave les effets économiques de la guerre.",
+          "tab": "economie",
+          "title": "Russie : le Kremlin prépare une loi pour maintenir Elvira Nabioullina à la Banque centrale",
+          "url": "https://meduza.io/en/news/2026/12/08/russia-prepares-to-change-law-to-keep-central-bank-head-elvira-nabiullina-in-office-as-kremlin-fears-economy-can-t-be-saved-without-her"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/09/Piliuhina_28_08_2026_53_20260907-162251.jpg",
+          "publishedAt": "2026-12-08T16:00:30+00:00",
+          "source": "The Kyiv Independent",
+          "summary": "Le ministre de l'Agriculture Taras Vysotskyi estime que 30 millions de tonnes de grain pourraient rester invendues d'ici fin juin 2027, soit environ 5 milliards de dollars de recettes en devises perdues. La mer Noire assurait autrefois 90 % des exportations agricoles ukrainiennes.",
+          "tab": "economie",
+          "title": "Ukraine : l'économie pourrait reculer de 2 à 3 % en 2027 à cause du blocus de la mer Noire",
+          "url": "https://kyivindependent.com/ukraines-economy-could-shrink-by-3-next-year-as-russia-blocks-black-sea-food-exports-minister-says/"
+        },
+        {
+          "image": "https://meduza.io/imgly/share/1796720104/en/news/2026/12/08/putin-approves-sale-of-dutch-banking-giant-ing-s-russian-subsidiary",
+          "publishedAt": "2026-12-08T11:55:04+03:00",
+          "source": "Meduza",
+          "summary": "Un décret du 7 décembre permet à Global Development, société moscovite détenue par Andreï Mouraviev, d'acquérir 100 % d'ING Bank (Eurasia). La banque néerlandaise, qui avait renoncé à une précédente cession en avril, dit étudier ces informations.",
+          "tab": "economie",
+          "title": "Poutine autorise la vente de la filiale russe d'ING",
+          "url": "https://meduza.io/en/news/2026/12/08/putin-approves-sale-of-dutch-banking-giant-ing-s-russian-subsidiary"
+        },
+        {
+          "publishedAt": "2026-12-08T06:00:00+00:00",
+          "source": "Reporterre",
+          "summary": "Reporterre, média indépendant spécialisé en écologie, analyse les sites retenus pour les huit nouveaux réacteurs voulus par Emmanuel Macron et souligne leur vulnérabilité aux effets du dérèglement climatique.",
+          "tab": "ecologie",
+          "title": "Nucléaire : les huit EPR2 prévus sur des sites déjà exposés à la sécheresse et aux inondations",
+          "url": "https://reporterre.net/Un-choix-irraisonne-Macron-veut-creer-8-EPR2-sur-des-sites-deja-vulnerables-au-chaos"
+        },
+        {
+          "publishedAt": "2026-12-07T15:15:00+00:00",
+          "source": "Reporterre",
+          "summary": "Montréal a connu son mois de novembre le plus chaud jamais enregistré et la saison de neige démarre en retard dans la province.",
+          "tab": "ecologie",
+          "title": "Québec : après le mois de novembre le plus chaud à Montréal, la neige se fait attendre",
+          "url": "https://reporterre.net/Au-Quebec-un-hiver-sans-neige"
+        },
+        {
+          "publishedAt": "2026-12-07T06:00:00+00:00",
+          "source": "Reporterre",
+          "summary": "Les navires plus rapides, dont certains équipés de foils, blessent et tuent de plus en plus de grands cétacés, avec des mâchoires arrachées et des nageoires sectionnées.",
+          "tab": "ecologie",
+          "title": "Des bateaux toujours plus rapides mutilent un nombre croissant de grandes baleines",
+          "url": "https://reporterre.net/Machoire-arrachee-nageoires-sectionnees-les-baleines-mutilees-par-les-bateaux-toujours"
+        },
+        {
+          "publishedAt": "2026-12-07T14:04:00+00:00",
+          "source": "Reporterre",
+          "summary": "Un amendement sénatorial réduirait le budget de fonctionnement 2027 de l'agence chargée de l'agriculture biologique, qui couvre notamment les salaires de ses employés.",
+          "tab": "ecologie",
+          "title": "Budget 2027 : un amendement du Sénat menace le fonctionnement de l'Agence bio",
+          "url": "https://reporterre.net/L-Agence-bio-pourrait-ne-plus-etre-en-mesure-de-payer-ses-salaries"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2025/07/Cadenas-ouvert3-1024x496.webp",
+          "publishedAt": "2026-12-08T06:55:00+01:00",
+          "source": "Next",
+          "summary": "La vulnérabilité CVE-2026-125690 permet l'exécution de code à distance et touche les clients Windows, macOS, iOS et Android, hors TeamViewer DEX, Frontline et Engage. L'éditeur appelle à installer immédiatement la version publiée le 7 décembre.",
+          "tab": "tech",
+          "title": "TeamViewer corrige une faille critique notée 10 sur 10",
+          "url": "https://next.ink/brief-article/teamviewer-corrige-une-faille-tres-serieuse-et-appelle-a-une-mise-a-jour-immediate/"
+        },
+        {
+          "image": "https://blogs.microsoft.com/wp-content/uploads/2026/12/JHE00302-1796738030762-002-1024x683.jpg",
+          "publishedAt": "2026-12-08T12:00:00+00:00",
+          "source": "Microsoft",
+          "summary": "Brad Smith appelle à adopter au premier semestre 2027 une loi bipartisane encadrant les capacités d'IA les plus dangereuses, avec des évaluations publiques des modèles de pointe. Il propose aussi d'obliger les fournisseurs de cloud à identifier les clients qui accèdent aux modèles.",
+          "tab": "tech",
+          "title": "Microsoft demande au Congrès une loi sur la sécurité de l'IA d'ici mi-2027",
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+        },
+        {
+          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/yt_thumbnail_blur3.width-1300.png",
+          "publishedAt": "2026-12-08T17:00:00+00:00",
+          "source": "Google",
+          "summary": "Le nouveau modèle d'images permet de modifier un objet précis sans toucher au reste, de créer des styles à partir d'images de référence et de générer jusqu'à quatre images à la fois (dix pour les abonnés Pro et Ultra). Les images portent un filigrane SynthID.",
+          "tab": "tech",
+          "title": "Google lance Nano Banana 3 dans l'application Gemini",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2026/12/meta-muse-1024x535.jpg",
+          "publishedAt": "2026-12-07T15:54:00+01:00",
+          "source": "Next",
+          "summary": "Disponible sur mobile et sur le web, l'agent gratuit dans une certaine limite peut surveiller l'actualité, comparer des prix ou gérer courriels et agenda. En France, il se connecte notamment à Carrefour, Cdiscount, Fnac Darty et Leboncoin.",
+          "tab": "tech",
+          "title": "Meta lance son agent IA Muse dans l'Union européenne",
+          "url": "https://next.ink/272591/meta-lance-son-agent-ia-muse-en-europe/"
+        },
+        {
+          "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/02-1.jpg",
+          "paywall": true,
+          "publishedAt": "2026-12-07T15:51:01+00:00",
+          "source": "404 Media",
+          "summary": "Les fonctions Live Rewind et Siri Recap, qui transcrivent et résument les conversations, posent la question du consentement de toutes les personnes enregistrées. Le bureau du procureur de l'Illinois invite les consommateurs concernés à porter plainte.",
+          "tab": "tech",
+          "title": "États-Unis : la justice du New Hampshire examine les fonctions d'écoute de l'Apple Watch",
+          "url": "https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2025/08/Crazy-1024x496.webp",
+          "publishedAt": "2026-12-07T08:42:00+01:00",
+          "source": "Next",
+          "summary": "La Commission européenne examine les réponses des deux entreprises à ses demandes d'informations sur les attaques menées cet été par leurs agents IA et pourrait lancer des enquêtes formelles en décembre ou janvier. L'AI Act prévoit des amendes jusqu'à 15 millions d'euros ou 3 % du chiffre d'affaires mondial.",
+          "tab": "tech",
+          "title": "Agents IA offensifs : Bruxelles pourrait ouvrir des enquêtes sur OpenAI et Anthropic",
+          "url": "https://next.ink/brief-article/bruxelles-pourrait-enqueter-sur-openai-et-anthropic-apres-les-attaques-de-leurs-agents-ia/"
+        },
+        {
+          "publishedAt": "2026-12-09T06:45:00+01:00",
+          "source": "Live Science",
+          "summary": "Découverte le 18 février 1930 par Clyde Tombaugh, Pluton met environ 248 ans terrestres à boucler son orbite. Elle n'achèvera son premier tour complet depuis sa découverte qu'en mars 2178.",
+          "tab": "savoir",
+          "title": "Pluton n'a pas encore fait un tour complet du Soleil depuis sa découverte",
+          "url": "https://www.livescience.com/33390-pluto-first-complete-orbit.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "items": [
