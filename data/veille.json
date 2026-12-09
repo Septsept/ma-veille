@@ -1,8 +1,584 @@
 {
-  "lastRun": "2026-11-28T06:53:00+01:00",
+  "lastRun": "2026-11-30T06:55:16+01:00",
   "nextRun": "demain vers 6 h 45",
   "note": "Mediapart, L'Humanité, So Foot et Alternatives Économiques ne sont pas lisibles par la veille automatique : leurs sujets peuvent apparaître via d'autres médias.",
   "days": [
+    {
+      "date": "2026-11-30",
+      "items": [
+        {
+          "publishedAt": "2026-11-28T12:00:00+01:00",
+          "source": "VLR.gg",
+          "summary": "Dragon Ranger Gaming a signé Yunkun « lucas » Lu, passé par Titan Esports Club et par le circuit secondaire nord-américain. L'équipe, qui a obtenu une place de partenaire invité, commencera la saison 2027 au China Kickoff.",
+          "tab": "esport",
+          "title": "VCT China : Dragon Ranger Gaming recrute l'initiateur lucas",
+          "url": "https://www.vlr.gg/795485/dragon-ranger-gaming-picks-up-lucas"
+        },
+        {
+          "publishedAt": "2026-11-29T20:00:00+01:00",
+          "source": "Bleacher Report",
+          "summary": "Haaland puis Enzo ont donné l'avantage à City, Havertz et Timber ont répondu pour Arsenal, le second but étant validé après deux vérifications VAR. City a publié un communiqué critiquant l'arbitrage. Dans le derby de la Mersey, Everton et Liverpool ont fait 1-1.",
+          "tab": "football",
+          "title": "Premier League : Arsenal et Manchester City se quittent sur un 2-2 contesté",
+          "url": "https://bleacherreport.com/liveblogs/25538480-live-updates-scores-highlights-and-standings-premier-league-and-europes-top-leagues-1129"
+        },
+        {
+          "image": "https://photo.maxifoot.fr/lepaul-rennes-casseres-toulouse-3.jpg",
+          "publishedAt": "2026-11-29T19:40:00+01:00",
+          "source": "Maxifoot",
+          "summary": "En Liga, Barcelone a gagné 5-1 à La Corogne avec un triplé de Raphinha, au lendemain de la défaite du Real Madrid. En Ligue 1, Marseille s'est imposé 2-0 à Auxerre et Rennes, qui vient de limoger Franck Haise, a perdu 3-2 à Toulouse. En Serie A, la Roma a battu Monza 4-0.",
+          "tab": "football",
+          "title": "Le Barça écrase La Corogne 5-1, l'OM s'impose à Auxerre, Rennes s'enfonce",
+          "url": "https://www.maxifoot.fr/football/article-66714.htm"
+        },
+        {
+          "image": "https://www.kickfootball.fr/wp-content/uploads/2026/11/Mika-Godts-Ndjantou-PSG.png",
+          "publishedAt": "2026-11-29T11:54:00+01:00",
+          "source": "Kick Football, Match en direct",
+          "summary": "Le PSG s'est imposé 2-0 face à Lorient et totalise 29 points après 12 journées, devant le Paris FC (23), battu à Brest. Lens a gagné 5-2 à Angers, tandis que Lille s'est incliné 2-1 au Mans.",
+          "tab": "football",
+          "title": "Ligue 1 : le PSG bat Lorient et compte six points d'avance, Lens en démonstration à Angers",
+          "url": "https://www.kickfootball.fr/ligue-1/psg/ligue-1-le-psg-sechappe-en-tete-le-classement-apres-les-matchs-de-samedi-204324"
+        },
+        {
+          "publishedAt": "2026-11-28T23:00:00+01:00",
+          "source": "Match en direct",
+          "summary": "Paderborn a étrillé Schalke 04 8-1 samedi. Cologne a aussi largement dominé Elversberg (5-0), et Stuttgart a partagé les points avec l'Eintracht Francfort (2-2).",
+          "tab": "football",
+          "title": "Bundesliga : Paderborn inflige un 8-1 à Schalke 04",
+          "url": "https://www.matchendirect.fr/resultat-foot-28-11-2026/"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-08/AFP__20260823__HL_AGESQUIERE_3260856__v1__HighRes__FranceAmfisLfiFranceInsoumiseAugu.jpg?itok=neRbRx7e",
+          "publishedAt": "2026-11-29T08:05:00+01:00",
+          "source": "LCP",
+          "summary": "Les réunions de Jean-Luc Mélenchon attirent plus de monde que prévu, environ 25 000 personnes à Saint-Denis selon LFI, ce qui fait grimper les frais. Le mouvement fait état d'une inflation de 45 à 60 % sur certaines prestations et demande une révision du plafond de dépenses du premier tour, fixé à 16,851 millions d'euros.",
+          "tab": "presidentielle",
+          "title": "LFI face au coût de ses meetings géants",
+          "url": "https://lcp.fr/actualites/salles-pleines-et-inflation-les-insoumis-face-aux-consequences-financieres-de-la"
+        },
+        {
+          "image": "https://proxymedia.woopic.com/api/v1/images/2275%2Factu%2Farticles6medias%2F76e%2F72c%2F762b6f6f2a7659aaf30efa05da%2FABACA_1024656_003-980x450.jpg?format=1200x630&facedetect=1&quality=85",
+          "publishedAt": "2026-11-29T13:40:00+01:00",
+          "source": "L'Express via 6Médias (Orange Actu)",
+          "summary": "Le cofondateur de L'Après plaide pour une union de la gauche, estimant qu'aucun président ne pourrait gouverner sans alliance aux législatives qui suivraient. Un sondage Ipsos pour Le Parisien place Marine Le Pen à 31-32 %, Édouard Philippe à 13-14,5 % et Jean-Luc Mélenchon à 13-13,5 %.",
+          "tab": "presidentielle",
+          "title": "Alexis Corbière appelle à reconstituer un Nouveau Front populaire pour 2027",
+          "url": "https://actu.orange.fr/politique/presidentielle-2027-alexis-corbiere-appelle-a-refaire-un-nouveau-front-populaire-2027-l-express-via-6medias-CNT000002u6W5x.html"
+        },
+        {
+          "image": "https://img.youtube.com/vi/N76eSX2cbyA/maxresdefault.jpg",
+          "publishedAt": "2026-11-29T18:23:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Le Sénat a adopté dimanche la première partie du budget, profondément remaniée après son rejet à l'Assemblée. Le ministre David Amiel table désormais sur un déficit public de 5,1 % du PIB. Les socialistes, qui ont voté contre, doivent rencontrer Sébastien Lecornu ce lundi.",
+          "tab": "lois",
+          "title": "Budget 2027 : le Sénat adopte la partie recettes du projet de loi de finances",
+          "url": "https://www.publicsenat.fr/actualites/politique/budget-le-senat-adopte-la-partie-recettes-du-projet-de-loi-de-finances"
+        },
+        {
+          "image": "https://img.youtube.com/vi/iF-P1J9mDzM/maxresdefault.jpg",
+          "publishedAt": "2026-11-29T17:46:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Lors d'une seconde délibération, le Sénat est revenu sur deux votes de la semaine : la demi-part fiscale à vie des parents ayant élevé seuls un enfant au moins cinq ans est rétablie, et la fiscalisation des indemnités journalières des affections de longue durée est supprimée.",
+          "tab": "lois",
+          "title": "Budget 2027 : le Sénat rétablit la demi-part des parents isolés et renonce à fiscaliser les indemnités des ALD",
+          "url": "https://www.publicsenat.fr/actualites/politique/le-senat-reintroduit-la-demi-part-fiscale-a-vie-pour-les-meres-celibataires"
+        },
+        {
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-29T225333Z_1724649660_RC2YXOAC6QYU_RTRMADP_3_SPAIN-ELECTION-1024x682.jpg",
+          "publishedAt": "2026-11-30T00:37:00+01:00",
+          "source": "PBS NewsHour, AFP via La DH",
+          "summary": "Avec 98 % des bulletins dépouillés, le PP d'Alberto Núñez Feijóo arrive en tête et, avec Vox, dépasse nettement les 176 sièges de la majorité absolue. Pedro Sánchez a concédé la défaite et félicité Feijóo. La participation, autour de 78 %, est la plus forte depuis quatre décennies selon l'AFP.",
+          "tab": "international",
+          "title": "Espagne : la droite et l'extrême droite remportent les législatives, Sánchez reconnaît sa défaite",
+          "url": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains"
+        },
+        {
+          "image": "https://static.blast-info.fr/stories/2026/open_graph-elections-en-espagne-vox-la-machine-d-extreme-droite-qui-veut-renverser-le-pouvoir-socialiste-IUEnmHIkS0GsgB3EGAeF_A.jpg",
+          "publishedAt": "2026-11-28T11:00:00+01:00",
+          "source": "Blast",
+          "summary": "Blast, média indépendant engagé à gauche, retrace l'ascension de Vox, dont la droite avait besoin pour gouverner selon les sondages d'avant scrutin.",
+          "tab": "international",
+          "tag": "Contexte",
+          "title": "Vox, trois ans de campagne contre Pedro Sánchez",
+          "url": "https://www.blast-info.fr/articles/2026/elections-en-espagne-vox-la-machine-d-extreme-droite-qui-veut-renverser-le-pouvoir-socialiste-IUEnmHIkS0GsgB3EGAeF_A"
+        },
+        {
+          "publishedAt": "2026-11-29T14:07:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "La rencontre entre les deux dirigeants s'est achevée sur un constat de profondes divergences, notamment sur une commission d'enquête indépendante sur le 7 octobre 2023. Gadi Eisenkot doit former un gouvernement d'ici au 6 décembre, avec la possibilité de demander deux semaines de plus.",
+          "tab": "international",
+          "tag": "Suivi",
+          "title": "Israël : toujours pas d'accord entre Netanyahu et Eisenkot",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/29/israel-profondes-divergences-lors-des-negociations-entre-netanyahu-et-eisenkot-3RMO62SBIFD6NNF7VXYCDFDCAQ/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2024/11/GettyImages-2181968883.jpg",
+          "publishedAt": "2026-11-30T00:49:00+01:00",
+          "source": "The Kyiv Independent",
+          "summary": "Dans cette région autonome prorusse, l'indépendant Alexandr Stoianoglo l'emporte avec environ 58 % des voix au second tour selon des résultats préliminaires, face au socialiste Fiodor Gagauz (41 %), qui détient la nationalité russe.",
+          "tab": "international",
+          "title": "Moldavie : la Gagaouzie élit un dirigeant ouvert à l'adhésion à l'UE",
+          "url": "https://kyivindependent.com/autonomous-pro-russian-moldovan-region-elects-leader-open-to-eu-accession/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2025/11/GettyImages-2230169609.jpg",
+          "publishedAt": "2026-11-29T11:25:00+01:00",
+          "source": "The Kyiv Independent",
+          "summary": "Dans un entretien à Al Jazeera, le président ukrainien a qualifié un gel du front de très grand compromis, destiné à ouvrir des négociations avec Moscou. La Russie continue d'exiger la cession du Donbass, que Kiev refuse.",
+          "tab": "guerres",
+          "title": "Zelensky se dit prêt à un cessez-le-feu sur la ligne de front actuelle",
+          "url": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/11/Screenshot-2026-11-29-at-10_38_10_20261129-083821.png",
+          "publishedAt": "2026-11-29T10:03:00+01:00",
+          "source": "The Kyiv Independent",
+          "summary": "Le ministère russe de la Défense revendique ces interceptions au-dessus de 20 régions, chiffre non vérifié de façon indépendante. Des incendies ont été signalés à Togliatti, Nijnekamsk et sur le polygone de Kapoustine Iar. Kiev n'a pas confirmé l'attaque.",
+          "tab": "guerres",
+          "title": "Moscou affirme avoir abattu 1 017 drones ukrainiens en une nuit",
+          "url": "https://kyivindependent.com/russia-claims-over-1-000-ukrainian-drones-downed-in-one-night-as-fires-rage-across-industrial-towns/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/11/GettyImages-2306248693_20261129-205905.jpg",
+          "publishedAt": "2026-11-29T22:03:00+01:00",
+          "source": "The Kyiv Independent",
+          "summary": "Selon Volodymyr Zelensky, la Russie a lancé en sept jours plus de 1 960 drones d'attaque, 1 600 bombes guidées et 8 missiles. Les frappes de la nuit de samedi à dimanche ont fait au moins trois morts et 25 blessés.",
+          "tab": "guerres",
+          "title": "Ukraine : plus de 3 500 drones, bombes et missiles russes en une semaine",
+          "url": "https://kyivindependent.com/russia-attacked-ukraine-with-over-3-500-drones-bombs-missiles-in-past-week-zelensky-says/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/02/GettyImages-1243506007.jpg",
+          "publishedAt": "2026-11-29T14:53:00+01:00",
+          "source": "The Kyiv Independent",
+          "summary": "Le premier sidérurgiste ukrainien arrêtera la production d'ici à la fin de l'année ; les salariés concernés toucheront deux tiers de leur salaire et environ 1 500 resteront pour l'entretien du site. L'entreprise invoque la taxe carbone européenne, les frappes russes et la hausse du coût de l'électricité.",
+          "tab": "economie",
+          "title": "Ukraine : ArcelorMittal Kryvyi Rih met 11 000 salariés au repos forcé",
+          "url": "https://kyivindependent.com/ukraines-largest-steelmaker-to-send-11-000-workers-home-but-wont-fire-staff/"
+        },
+        {
+          "publishedAt": "2026-11-29T10:27:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "Un chantier lancé début 2025 et prévu jusqu'à mi-2027 crée un chenal fluvial de 1,8 km entre Port 2000 et la Seine. L'objectif est d'acheminer environ 380 000 conteneurs par an par le fleuve vers l'Île-de-France d'ici à 2037, contre 220 000 aujourd'hui.",
+          "tab": "economie",
+          "title": "Le port du Havre investit 197 millions d'euros pour s'ouvrir à la Seine",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/29/le-port-du-havre-sagrandit-sur-la-mer-et-souvre-a-la-seine-4S7SXFSB6RGXDPIQPQ6R47TNNI/"
+        },
+        {
+          "image": "https://r2.vert.eco/2026/11/27182645/image-42526cde-a248-8055-b4c9-e98f187852d9.jpg",
+          "publishedAt": "2026-11-27T20:11:00+01:00",
+          "source": "Vert",
+          "summary": "La préfecture a relevé de 1 200 à 2 500 microgrammes de PFAS par kilo de matière sèche sur des terres d'Arthon, où une usine de moquettes épandait ses boues. Des récoltes et du bétail sont en cours d'analyse, la préfecture estimant qu'il n'y a pas d'alerte sanitaire.",
+          "tab": "ecologie",
+          "title": "Indre : record de contamination aux PFAS mesuré dans des sols agricoles",
+          "url": "https://vert.eco/sante-environnement/revelations-vert-dans-lindre-la-plus-importante-contamination-de-sols-agricoles-aux-pfas-jamais-mesuree-en-france/"
+        },
+        {
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/img_5630-16112.jpg?1795855587",
+          "publishedAt": "2026-11-28T09:46:00+01:00",
+          "source": "Reporterre",
+          "summary": "Les sécheresses successives ont décimé de jeunes sapins destinés aux prochains Noëls. Dans le Morvan, une exploitation bio teste de nouvelles essences, dates de plantation et méthodes adaptées au climat.",
+          "tab": "ecologie",
+          "title": "Les sécheresses menacent le sapin de Noël français",
+          "url": "https://reporterre.net/Le-sapin-de-Noel-francais-va-t-il-disparaitre"
+        },
+        {
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/hippocampes-5a5ba.jpg?1795935601",
+          "publishedAt": "2026-11-29T08:00:00+01:00",
+          "source": "Reporterre",
+          "summary": "Des plongeurs bénévoles participent à un suivi scientifique des hippocampes au large du Cap Ferret. Leur déclin semble suivre celui de leur habitat, fragilisé par le réchauffement.",
+          "tab": "ecologie",
+          "title": "Bassin d'Arcachon : des plongeurs amateurs recensent les hippocampes",
+          "url": "https://reporterre.net/J-en-ai-vu-un-ces-plongeurs-amateurs-pistent-les-discrets-hippocampes"
+        },
+        {
+          "image": "https://reporterre.net/local/cache-vignettes/L700xH467/jeanzaychaud-61160.jpg?1795855143",
+          "publishedAt": "2026-11-28T09:38:00+01:00",
+          "source": "Reporterre",
+          "summary": "Le plan de rénovation porté par la mairie du 14e arrondissement, qui invoque les vagues de chaleur et la baisse de la natalité, pourrait conduire à fermer cinq écoles. Parents et enseignants y voient surtout des économies.",
+          "tab": "ecologie",
+          "title": "Paris : cinq écoles du 14e menacées au nom de l'adaptation climatique",
+          "url": "https://reporterre.net/A-Paris-cinq-ecoles-pourraient-fermer-au-nom-de-l-adaptation-climatique"
+        },
+        {
+          "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/OpenAI-Apple.jpg?resize=1200%2C630&ssl=1",
+          "publishedAt": "2026-11-29T16:02:00+01:00",
+          "source": "Digital Trends",
+          "summary": "En réponse à la plainte d'Apple pour vol de secrets industriels, OpenAI a déposé des demandes reconventionnelles en Californie. Elle reproche à Apple d'avoir exigé des sous-traitants des informations sur ses projets matériels. Apple dénonce une manoeuvre de diversion ; le procès est prévu en juillet 2027.",
+          "tab": "tech",
+          "title": "OpenAI accuse Apple de faire pression sur ses fournisseurs",
+          "url": "https://www.digitaltrends.com/home-theater/openai-apple-supply-chain-dispute/"
+        },
+        {
+          "image": "https://breachnews.com/wp-content/uploads/2026/11/sap-github-security-incident-project-granite-20261127.webp",
+          "publishedAt": "2026-11-27T15:34:00+01:00",
+          "source": "BreachNews",
+          "summary": "Selon Der Spiegel, des attaquants ont utilisé des jetons d'employés volés pour copier et modifier du code source. SAP dit n'avoir trouvé aucune preuve d'accès aux données clients ; l'éditeur aurait restreint l'accès à GitHub et remplacé ses clés de signature.",
+          "tab": "tech",
+          "title": "SAP confirme un incident de sécurité sur son environnement GitHub",
+          "url": "https://breachnews.com/cyber-attacks/sap-security-incident-github-source-code-project-granite"
+        },
+        {
+          "publishedAt": "2026-11-29T10:17:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "À Caojing, à 60 km de Shanghai, les start-up bénéficient de bureaux partagés gratuits et de subventions allant jusqu'à 10 000 yuans, dans le cadre du programme gouvernemental IA Plus. Une trentaine de nomades numériques y vivent.",
+          "tab": "tech",
+          "title": "Chine : des villages misent sur l'IA pour attirer de jeunes actifs",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/29/en-chine-des-villages-misent-sur-lia-pour-attirer-de-jeunes-actifs-NCABO3QTCVFXNBLQPGUYNZ4GIE/"
+        },
+        {
+          "publishedAt": "2026-11-30T06:45:00+01:00",
+          "source": "NASA",
+          "summary": "Une étoile à neutrons concentre une masse comparable à celle du Soleil dans une sphère d'environ 20 km de diamètre. Selon la NASA, un volume de matière équivalent à un morceau de sucre pèserait environ un milliard de tonnes sur Terre.",
+          "tab": "savoir",
+          "title": "Un morceau d'étoile à neutrons de la taille d'un sucre pèserait un milliard de tonnes",
+          "url": "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "items": [
+        {
+          "image": "https://www.team-aaa.com/media/cache/article_big/upload/media/post_image/0001/15/5f9c5ed30118ef7b4da3152cee9f655e654a63c7.png",
+          "publishedAt": "2026-11-28T08:10:00+01:00",
+          "source": "Team-aAa",
+          "summary": "Le toplaner quitte G2 après 554 matchs et 12 trophées, son contrat ayant expiré le 16 novembre sans accord de prolongation. Selon la presse spécialisée, il aurait un accord verbal avec Movistar KOI pour 2027, non encore officialisé.",
+          "tab": "esport",
+          "title": "LEC : G2 officialise le départ de BrokenBlade après cinq saisons",
+          "url": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-g2-esports-officialise-le-depart-de-brokenblade-apres-cinq-saisons_137762"
+        },
+        {
+          "image": "https://www.team-aaa.com/media/cache/article_big/upload/media/post_image/0001/15/d3c69ccf2b99d202102c72109199040ca65c9d6e.png",
+          "publishedAt": "2026-11-27T12:00:00+01:00",
+          "source": "Team-aAa",
+          "summary": "KT Rolster complète son effectif avec Raptor, Taeyoon et Kellin, venus de BNK FEARX, autour de PerfecT et Bdd qui restent. L'arrivée de Taeyoon est officialisée.",
+          "tab": "esport",
+          "title": "LCK 2027 : KT Rolster recrute le trio de BNK FEARX",
+          "url": "https://www.team-aaa.com/fr/actualite/mercato-lol-lck-kt-rolster-boucle-son-roster-2027-en-recrutant-le-trio-de-bnk-fearx-autour-de-bdd-et-perfect_137740"
+        },
+        {
+          "publishedAt": "2026-11-28T14:00:00+01:00",
+          "source": "VLR.gg",
+          "summary": "L'équipe japonaise ajoute yatsuka, ex-DetonatioN FocusMe, et le Coréen KEN à Absol, SyouTa et eKo. Astell revient comme entraîneur principal après son service militaire.",
+          "tab": "esport",
+          "title": "VCT Pacific : ZETA DIVISION recrute yatsuka et KEN",
+          "url": "https://www.vlr.gg/795494/zeta-division-signs-yatsuka-ken-welcomes-coaches-astell-junior"
+        },
+        {
+          "publishedAt": "2026-11-28T13:00:00+01:00",
+          "source": "VLR.gg",
+          "summary": "VARREL signe Ash, Jinboong, Raxcal (prêté par Gen.G) et l'entraîneur Jovi, aux côtés de Foxy9 et XuNa. L'équipe dispute la qualification coréenne du Pacific Kickoff, où une seule place est en jeu.",
+          "tab": "esport",
+          "title": "Valorant : VARREL reconstruit son effectif avec quatre recrues",
+          "url": "https://www.vlr.gg/795486/varrel-adds-ash-jinboong-raxcal-jovi-in-offseason-rebuild"
+        },
+        {
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/ND-LIGA-J14-RM-ALAVES_MJ21819?wid=1200&hei=675",
+          "publishedAt": "2026-11-28T23:00:00+01:00",
+          "source": "Real Madrid CF",
+          "summary": "Toni Martínez (22e) et Ángel Pérez (61e) ont marqué pour Alavés, Mbappé réduisant l'écart (69e). Bellingham a été expulsé à la 88e minute et le Real voit s'arrêter une série de dix victoires toutes compétitions confondues.",
+          "tab": "football",
+          "title": "Liga : le Real Madrid chute 1-2 face à Alavés au Bernabéu",
+          "url": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-madrid-alaves-j14-liga-28-11-2026"
+        },
+        {
+          "publishedAt": "2026-11-28T18:45:00+01:00",
+          "source": "La DH (Belga)",
+          "summary": "Callum Wilson (doublé), Kristoffer Ajer et Kevin Schade ont marqué à Old Trafford. United est provisoirement 19e avec 8 points et pourrait finir lanterne rouge dimanche, Brentford monte à la 5e place.",
+          "tab": "football",
+          "title": "Premier League : Manchester United humilié 0-4 par Brentford",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/28/les-belges-a-letranger-avec-lammens-et-tielemans-manchester-united-sincline-lourdement-0-4-face-a-brentford-D65C6Z63KNH4JBPAJJYSIM2XNA/"
+        },
+        {
+          "publishedAt": "2026-11-28T18:04:00+01:00",
+          "source": "La DH (Belga)",
+          "summary": "Joshua Kimmich a été exclu à la 44e minute. Le Bayern reste 2e avec 23 points, à une longueur du Borussia Dortmund, leader.",
+          "tab": "football",
+          "title": "Bundesliga : à dix, le Bayern Munich accroché 0-0 à Hambourg",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/28/les-belges-a-letranger-en-inferiorite-numerique-le-bayern-munich-de-kompany-accroche-un-partage-0-0-a-hambourg-QPLLAZ5OAZE77P37ZZSUBIWNOU/"
+        },
+        {
+          "publishedAt": "2026-11-28T00:44:00+01:00",
+          "source": "La DH (AFP)",
+          "summary": "Selon une source proche du dossier confirmant Le Monde, le bureau et le domicile d'Ambroise de Rancourt, coordinateur du programme présidentiel du RN, ont été perquisitionnés le 9 novembre. L'enquête porte notamment sur des violations du secret professionnel et du secret de l'enquête.",
+          "tab": "presidentielle",
+          "tag": "Suivi",
+          "title": "Fuites vers le RN : perquisitions chez l'ancien directeur de cabinet de Marine Le Pen",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/28/france-perquisitions-aux-bureau-et-domicile-de-lex-directeur-de-cabinet-de-marine-le-pen-LJYF42TWOFFHZOCL4VTS7JIAWI/"
+        },
+        {
+          "image": "https://www.publicsenat.fr/app/uploads/2026/11/lisnard-ok-e1795803136164-1200x630.jpg",
+          "publishedAt": "2026-11-27T19:13:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Une trentaine de parlementaires de droite et du centre soutiennent le candidat de Nouvelle Énergie, dont huit députés LR. Une réunion de soutiens est prévue le 8 décembre à Paris, puis un meeting à Lyon le 13 décembre.",
+          "tab": "presidentielle",
+          "title": "David Lisnard revendique 15 à 20 sénateurs parmi ses soutiens",
+          "url": "https://www.publicsenat.fr/actualites/politique/de-15-a-20-senateurs-derriere-david-lisnard-qui-sont-les-soutiens-du-candidat-nouvelle-energie-au-senat"
+        },
+        {
+          "image": "https://r2.vert.eco/2026/11/26172541/image-42326cde-a248-80f4-8313-e1f137da4653.jpg",
+          "publishedAt": "2026-11-27T06:00:00+01:00",
+          "source": "Vert",
+          "summary": "Le média écologiste Vert récapitule les dossiers en cours : assistants parlementaires européens, fuites présumées du ministère de l'Intérieur, fonds du groupe ID, prêts de campagne et formation médias de Jordan Bardella. Marine Le Pen attend une décision de la Cour de cassation en 2027.",
+          "tab": "presidentielle",
+          "tag": "Contexte",
+          "title": "Les cinq affaires judiciaires qui visent le RN",
+          "url": "https://vert.eco/rapports-de-force/detournement-de-fonds-prets-illegaux-tout-comprendre-aux-cinq-affaires-judiciaires-en-cours-qui-empoisonnent-le-rn/"
+        },
+        {
+          "image": "https://www.publicsenat.fr/app/uploads/2026/11/SIPA_01318104_000106-scaled.jpg",
+          "publishedAt": "2026-11-28T15:56:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Un amendement de Bruno Retailleau, adopté samedi contre l'avis du gouvernement, porte une première demande de titre de séjour de 300 à 600 euros et les droits de naturalisation de 255 à 1 000 euros. Ses partisans en attendent 350 millions d'euros par an.",
+          "tab": "lois",
+          "title": "Budget 2027 : le Sénat double le prix des titres de séjour et des naturalisations",
+          "url": "https://www.publicsenat.fr/actualites/politique/budget-un-amendement-de-bruno-retailleau-double-le-prix-des-demandes-de-titres-de-sejour-et-de-naturalisation"
+        },
+        {
+          "image": "https://www.publicsenat.fr/app/uploads/2026/11/SIPA_ap22991350_000010-1200x630.jpg",
+          "publishedAt": "2026-11-28T15:39:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Proposée par des sénateurs LR, elle viserait les condamnés définitifs qui travaillent ou disposent de ressources suffisantes. Le gouvernement s'en est remis à la sagesse du Sénat ; la mesure doit encore figurer dans le texte final.",
+          "tab": "lois",
+          "title": "Budget 2027 : le Sénat vote une contribution de 5 euros par jour pour les détenus",
+          "url": "https://www.publicsenat.fr/actualites/politique/le-senat-vote-pour-une-contribution-de-cinq-euros-par-jour-par-prisonnier"
+        },
+        {
+          "image": "https://www.publicsenat.fr/app/uploads/2026/11/SIPA_01311139_000001-1200x630.jpg",
+          "publishedAt": "2026-11-27T17:27:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Les sénateurs doivent voter dimanche la première partie du projet de loi de finances. LR a obtenu une seconde délibération sur la fiscalisation des indemnités d'ALD et la suppression de la demi-part des mères isolées, votées plus tôt dans la semaine.",
+          "tab": "lois",
+          "tag": "Suivi",
+          "title": "Budget 2027 : vote du Sénat sur les recettes, après un nouvel examen des ALD et de la demi-part",
+          "url": "https://www.publicsenat.fr/actualites/parlementaire/budget-2027-apres-quelques-couacs-le-senat-sapprete-a-revoter-sur-la-fiscalisation-des-ald-et-la-suppression-de-la-demi-part-fiscale-des-meres-celibataires"
+        },
+        {
+          "image": "https://prod-img.taiwanplus.com/img/resize/960x540/12132dac-f1e3-4ecc-8c13-5ea48c3631ac.jpg",
+          "publishedAt": "2026-11-28T17:28:00+01:00",
+          "source": "TaiwanPlus",
+          "summary": "Le maire sortant Chiang Wan-an (KMT) est réélu à Taipei avec plus de 53 % des voix. Le parti au pouvoir passe de cinq à neuf villes et comtés sur 22, en prenant notamment Taichung.",
+          "tab": "international",
+          "title": "Taïwan : le KMT garde Taipei, le DPP progresse aux élections locales",
+          "url": "https://www.taiwanplus.com/news/taiwan-news/politics/261129002/kmt-taipei-mayor-chiang-wan-an-wins-second-term-as-dpp-expands-local-footprint"
+        },
+        {
+          "publishedAt": "2026-11-28T18:24:00+01:00",
+          "source": "La DH (Belga)",
+          "summary": "Après les législatives du 27 octobre sans majorité, Gadi Eisenkot est chargé de former un gouvernement d'ici le 6 décembre, délai prolongeable de 14 jours. Le Likoud et le parti d'Eisenkot doivent se rencontrer dimanche.",
+          "tab": "international",
+          "title": "Israël : Netanyahu propose à Eisenkot d'être Premier ministre le premier en cas de rotation",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/28/elections-legislatives-en-israel-netanyahu-propose-a-eisenkot-detre-le-premier-premier-ministre-en-cas-de-rotation-QUWGXSAGLJCBDDDVAL7OQEGSQI/"
+        },
+        {
+          "publishedAt": "2026-11-28T21:06:00+01:00",
+          "source": "La DH (Belga)",
+          "summary": "Ils marquaient le deuxième anniversaire du mouvement né de la suspension des négociations d'adhésion à l'UE. Les organisateurs, dont cinq partis d'opposition menacés d'interdiction, réclament de nouvelles élections.",
+          "tab": "international",
+          "title": "Géorgie : des dizaines de milliers de manifestants pro-UE à Tbilissi",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/28/georgie-des-dizaines-de-milliers-de-personnes-manifestent-pour-lue-a-tbilissi-2NQ5LKMVGNA5LNS5WSBMIY5YOQ/"
+        },
+        {
+          "publishedAt": "2026-11-28T18:34:00+01:00",
+          "source": "La DH (AFP)",
+          "summary": "Des milliers de personnes se sont rassemblées à l'appel d'étudiants et de partis d'opposition. Le ministère de la Santé fait état de 17 blessés, dont des policiers et des journalistes ; la police a utilisé gaz lacrymogènes et canons à eau.",
+          "tab": "international",
+          "title": "Albanie : nouvelles violences lors d'une manifestation antigouvernementale à Tirana",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/28/albanie-nouvelle-manifestation-et-affrontements-a-tirana-au-moins-17-blesses-DUMNXUY6UFESZOMRXDIRW5FMHY/"
+        },
+        {
+          "publishedAt": "2026-11-28T19:24:00+01:00",
+          "source": "La DH (Belga)",
+          "summary": "L'Australie, la Belgique, le Canada, la France, le Luxembourg, la Norvège, la Pologne et le Royaume-Uni demandent des scrutins présidentiel et législatif au premier trimestre 2027. L'Autorité palestinienne a repoussé les législatives à septembre 2027.",
+          "tab": "international",
+          "title": "Huit pays, dont la France, réclament des élections palestiniennes début 2027",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/28/conflit-israelo-palestinien-huit-pays-dont-la-belgique-appellent-a-des-elections-en-palestine-debut-2027-BQR3PRCIGNEORI56V46VLQJNPA/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/11/rubicon_20261128-182342.png",
+          "publishedAt": "2026-11-28T19:29:00+01:00",
+          "source": "The Kyiv Independent",
+          "summary": "Les Forces Sud ukrainiennes affirment avoir tué plus de 30 militaires russes et blessé jusqu'à 70 dans la ville occupée. Ces chiffres préliminaires n'ont pas pu être vérifiés de façon indépendante.",
+          "tab": "guerres",
+          "title": "Ukraine : frappe sur une base de l'unité de drones russe Rubicon à Berdiansk",
+          "url": "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/09/GettyImages-2272571775_20260921-160901.jpg",
+          "publishedAt": "2026-11-28T11:05:00+01:00",
+          "source": "The Kyiv Independent",
+          "summary": "Le maire de Moscou affirme que 460 drones ont visé la région, dont 123 interceptés en approche de la capitale. Des restrictions de vol ont touché Vnoukovo et Domodedovo ; Moscou revendique 1 246 drones abattus sur l'ensemble du territoire.",
+          "tab": "guerres",
+          "title": "Moscou : 460 drones ukrainiens dans la nuit selon Sobianine",
+          "url": "https://kyivindependent.com/ukraine-reportedly-launches-massive-attack-on-moscow-oblast-with-460-drones/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/11/map_20261128-191137_20261128-191141.png",
+          "publishedAt": "2026-11-28T05:06:00+01:00",
+          "source": "The Kyiv Independent",
+          "summary": "Le ministère ukrainien de la Défense confirme des frappes sur la raffinerie de Novochakhtinsk, touchée pour la deuxième fois en cinq jours, et sur la station de pompage de Nourlino, à plus de 1 300 km du front.",
+          "tab": "guerres",
+          "title": "Russie : Kiev frappe une raffinerie de Rostov et un nœud d'oléoducs en Bachkirie",
+          "url": "https://kyivindependent.com/fire-reported-near-oil-refinery-in-russias-rostov-oblast-amid-ukrainian-drone-attack/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/11/photo_2026-11-28-09_44_44_20261128-074452.jpeg",
+          "publishedAt": "2026-11-28T10:01:00+01:00",
+          "source": "The Kyiv Independent",
+          "summary": "La Russie a lancé 162 drones dans la nuit, dont 141 interceptés selon l'armée de l'air ukrainienne. Dans la région de Tchernihiv, une frappe sur des commerces à Nijyn a fait sept morts.",
+          "tab": "guerres",
+          "title": "Ukraine : 10 morts et 55 blessés en 24 heures, Nijyn durement touchée",
+          "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-55-across-ukraine-over-past-day-as-deadly-strike-hits-chernihiv-oblast-businesses/"
+        },
+        {
+          "publishedAt": "2026-11-28T22:17:00+01:00",
+          "source": "La DH (AFP)",
+          "summary": "Les deux gardiens d'une clinique de Gaza-Ville ont été tués vendredi ; l'armée israélienne affirme qu'ils étaient liés au Hamas, ce que conteste un proche. MSF, indignée, compte 17 employés tués à Gaza.",
+          "tab": "guerres",
+          "title": "Gaza : deux employés de MSF tués par une frappe israélienne",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/28/gaza-deux-employes-de-msf-tues-par-une-frappe-israelienne-accuses-par-larmee-detre-lies-au-hamas-YX4G6TEY7NDVJL7MXT7SCJ7KLE/"
+        },
+        {
+          "publishedAt": "2026-11-28T22:17:00+01:00",
+          "source": "La DH (AFP)",
+          "summary": "Une frappe sur une maison accueillant un mariage, dans l'est du pays, a fait 21 morts dont cinq enfants selon une fondation d'aide aux déplacés. L'armée n'a pas répondu aux sollicitations de l'AFP.",
+          "tab": "guerres",
+          "title": "Birmanie : une soixantaine de morts en trois jours de frappes de l'armée",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/28/birmanie-une-frappe-aerienne-sur-un-lieu-de-reception-de-mariage-fait-au-moins-20-morts-IVJ22OOHYJF5DMMLEDSDU43XNA/"
+        },
+        {
+          "publishedAt": "2026-11-28T02:24:00+01:00",
+          "source": "La DH (AFP)",
+          "summary": "L'agence anticipe un déficit de 5,3 % du PIB en 2027 et pointe la polarisation politique. Le vice-président de la BCE, Boris Vujcic, écarte de son côté un scénario à la grecque pour la France.",
+          "tab": "economie",
+          "title": "S&P maintient la note de la France à A+ mais passe la perspective à négative",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/28/lagence-de-notation-sp-maintient-la-note-de-la-france-mais-menace-de-la-degrader-MQAFXT5Y7JBSZDHT6SH43ERMOA/"
+        },
+        {
+          "publishedAt": "2026-11-27T18:59:00+01:00",
+          "source": "Boursorama (AFP)",
+          "summary": "L'indice parisien a pris 0,58 % vendredi, à 8 156,09 points, porté par les valeurs de semi-conducteurs comme STMicroelectronics (+3,86 %).",
+          "tab": "economie",
+          "title": "Le CAC 40 gagne 2,88 % sur la semaine et termine à 8 156 points",
+          "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-la-semaine-dans-le-vert-8d2f80ab8d5323d596dd7830333e9dda"
+        },
+        {
+          "image": "https://cdn.zonebourse.com/static/resize/0/0//images//reuters/2017-01/2017-01-05T153148Z_1_LYNXMPED040ZY_RTROPTP_2_USA-STOCKS.JPG",
+          "paywall": true,
+          "publishedAt": "2026-11-27T19:21:00+01:00",
+          "source": "Zonebourse (Reuters)",
+          "summary": "Le Nasdaq a gagné 2,31 %, le S&P 500 1,60 % et le Dow Jones 1,18 % vendredi, tirés par les fabricants de puces comme Micron (+7,6 %).",
+          "tab": "economie",
+          "title": "Wall Street rebondit nettement lors d'une séance écourtée",
+          "url": "https://www.zonebourse.com/actualite-bourse/point-marches-wall-street-termine-en-hausse-une-seance-ecourtee-portee-par-l-ia-ce7851d9d188f727"
+        },
+        {
+          "image": "https://images.connaissancedesenergies.org/www.connaissancedesenergies.org/news/v2/01M8FA661S0DGZAKS70HJ7GFAW.webp",
+          "publishedAt": "2026-11-27T21:10:00+01:00",
+          "source": "Connaissance des énergies (AFP)",
+          "summary": "Le Brent a cédé 1,17 % et le WTI 0,72 %, à 83,08 dollars. L'Opep+ se réunit ce dimanche pour fixer sa trajectoire de production 2027 et les niveaux de référence des quotas.",
+          "tab": "economie",
+          "title": "Pétrole : le Brent recule à 95,44 dollars avant la réunion de l'Opep+",
+          "url": "https://www.connaissancedesenergies.org/afp/le-petrole-recule-les-perspectives-de-surabondance-continuent-de-primer-sur-les-risques-geopolitiques-261127"
+        },
+        {
+          "publishedAt": "2026-11-28T22:17:00+01:00",
+          "source": "La DH (AFP)",
+          "summary": "La baisse des fleuves depuis juillet empêche les pirogues lourdes de passer. Depuis le déclenchement du plan Orsec le 22 octobre, 180 tonnes ont été livrées, dont 154 à Maripasoula.",
+          "tab": "ecologie",
+          "title": "Guyane : face à la sécheresse, l'armée ravitaille les communes isolées",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/28/en-guyane-face-a-la-secheresse-larmee-livre-des-denrees-aux-communes-isolees-WJM7HXUUNZEUDGACUT36YBJWLA/"
+        },
+        {
+          "publishedAt": "2026-11-28T06:34:00+01:00",
+          "source": "La DH (AFP)",
+          "summary": "Environ 2 000 familles sont touchées à Piura, dans le nord. Le pays est en état d'urgence dans 1 380 districts et plus de 9,3 millions de personnes sont exposées à un risque élevé d'inondations.",
+          "tab": "ecologie",
+          "title": "Pérou : des milliers de sinistrés après des inondations liées à El Niño",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/28/des-milliers-de-personnes-affectees-par-des-inondations-dans-le-nord-du-perou-OZ32OHI6JZCPDDDJIWV7B3LGEY/"
+        },
+        {
+          "image": "https://www.publicsenat.fr/app/uploads/2026/11/SIPA_01244398_000013-1200x630.jpg",
+          "publishedAt": "2026-11-27T16:53:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Le fonds passerait de 800 à 517 millions d'euros dans le texte du gouvernement. Le rapporteur LR propose d'y ajouter 200 millions et de rétablir un fonds territorial climat de 100 millions ; la mission écologie est examinée le 30 novembre.",
+          "tab": "ecologie",
+          "title": "Budget 2027 : le Sénat veut sauver le fonds chaleur de l'Ademe",
+          "url": "https://www.publicsenat.fr/actualites/environnement/budget-2027-la-majorite-senatoriale-veut-venir-au-secours-du-fonds-chaleur-et-sopposer-au-detournement-du-fonds-vert"
+        },
+        {
+          "publishedAt": "2026-11-27T12:00:00+01:00",
+          "source": "Reporterre",
+          "summary": "Des chercheurs étudient la capacité de micro-champignons à dégrader des polluants comme les hydrocarbures et le glyphosate.",
+          "tab": "ecologie",
+          "title": "Des champignons microscopiques pour dépolluer les sols",
+          "url": "https://reporterre.net/De-la-moisissure-pour-depolluer-nos-sols-La-piste-prometteuse-des-champignons"
+        },
+        {
+          "publishedAt": "2026-11-28T19:44:00+01:00",
+          "source": "La DH (Belga)",
+          "summary": "Le DWP confirme une tentative d'accès non autorisé ayant mis certains services hors ligne. Il assure que les versements de pensions et d'aides ne sont pas affectés et qu'aucune donnée personnelle n'a été compromise.",
+          "tab": "tech",
+          "title": "Royaume-Uni : le ministère du Travail et des Retraites visé par une cyberattaque",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/28/royaume-uni-le-service-des-retraites-victime-dune-cyberattaque-5HX37CRCVVELXMHSAHGA7B7ZEI/"
+        },
+        {
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjviiPK0v6Kpjxjo_jDNE9vaZ8-JKiq6Oct4uU6qPDfTXq66QnxuV2iExRo2Rx2FyHhyphenhyphenDquMIoxmlfo5GwxfKoEXRG8Pj38FDOzEKitDdhXBNOGN7b6sddsMozMuhI44c-3mimoE4OxU-Xg7h8IzhDiyrXmP6qBO-wW6xmitkIEv_EkU-FJUJBTNtQ8uY/s1600/swiss.jpg",
+          "publishedAt": "2026-11-27T12:00:00+01:00",
+          "source": "The Hacker News",
+          "summary": "Le Centre national pour la cybersécurité recense cinq attaques confirmées, dont quatre ont réussi à pénétrer les systèmes. Trois visaient des opérateurs d'infrastructures critiques, deux avec succès, sans perturbation majeure.",
+          "tab": "tech",
+          "title": "Suisse : premières cyberattaques menées par des agents d'IA",
+          "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html"
+        },
+        {
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgquhPuqGJrSE3xNpn5ZUELVAv-Y7qXqkHgpw7nbVqCay4gyraYO5NNE12rAGzuqk_zhreNwcyzjZf3vZZB5C4teohyuppUP-JlP41PQiLu-hGEFCsqMZO0T6MoaVk-uY818yaTaiJaX-d2O0h0RER22knXbUQc7qnwIcVbleLQrEspMQ8btNa4Q9mFrmue/s1600/gitcat.jpg",
+          "publishedAt": "2026-11-26T16:00:00+01:00",
+          "source": "The Hacker News",
+          "summary": "Apiiro recense 7 609 dépôts appartenant à 2 330 comptes, majoritairement de vrais développeurs. Un chargeur Python caché a été poussé sur 2 040 dépôts entre le 27 octobre et le 6 novembre.",
+          "tab": "tech",
+          "title": "PolinRider : plus de 7 600 dépôts GitHub piégés par des pirates nord-coréens présumés",
+          "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html"
+        },
+        {
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizySCkvtf5mXH_3zoxzuk-QyEdUnYmspglEsVYdqRITloUFrUDZCQJcwtQG09teFmXo2IJOknOQb7CXhUpjKjGnadD6TuOIvVWIoWmKcaxb8-1uwf-3AiXZPYCFf2RzDkHNZ06d2Q5OS6AcCV7JHjTACCJH2f5aipC8vllpOwj1dSBYQJtqJ_wDc5nXQwU/s1600/pcloud.jpg",
+          "publishedAt": "2026-11-28T12:00:00+01:00",
+          "source": "The Hacker News",
+          "summary": "L'entreprise évoque l'exposition d'un petit nombre d'adresses mail et des tentatives de connexion, mais affirme que les coffres chiffrés n'ont pas été compromis. C'est le troisième incident visant un gestionnaire de mots de passe ce mois-ci.",
+          "tab": "tech",
+          "title": "Le gestionnaire de mots de passe pCloud Pass victime d'une attaque",
+          "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2026/11/WA_BUILT_IN_ESIM_DATA_PLANS_FEATURE_ANDROID-1024x576.webp",
+          "publishedAt": "2026-11-27T07:09:00+01:00",
+          "source": "Next",
+          "summary": "La messagerie de Meta prévoit des forfaits avec volume fixe ou illimité, avec des partenaires comme Jio et Verizon. La fonction n'est pas encore disponible.",
+          "tab": "tech",
+          "title": "WhatsApp va vendre des forfaits de données eSIM pour voyager",
+          "url": "https://next.ink/brief-article/whatsapp-va-vendre-des-forfaits-de-donnees-pour-les-voyages-a-letranger/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2026/07/Noyau-os-manchot1-1024x495.webp",
+          "publishedAt": "2026-11-27T16:51:00+01:00",
+          "source": "Next",
+          "summary": "Ce projet open source charge le noyau XNU de macOS comme module Linux, sans machine virtuelle. Il reste une preuve de concept exigeant du matériel Apple Silicon et des protections désactivées.",
+          "tab": "tech",
+          "title": "xnulinux : le bureau de macOS tourne sur une base Linux",
+          "url": "https://next.ink/270674/oui-on-peut-faire-tourner-macos-sur-une-base-linux/"
+        },
+        {
+          "publishedAt": "2026-11-29T06:45:00+01:00",
+          "source": "Nature",
+          "summary": "Une étude publiée dans Nature en 2015 estime à environ 3 040 milliards le nombre d'arbres sur la planète. La Voie lactée compterait, elle, entre 100 et 400 milliards d'étoiles.",
+          "tab": "savoir",
+          "title": "Il y a plus d'arbres sur Terre que d'étoiles dans la Voie lactée",
+          "url": "https://www.nature.com/articles/nature14967"
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "items": [
