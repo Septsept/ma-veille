@@ -1,8 +1,357 @@
 {
-  "lastRun": "2026-12-07T06:55:00+01:00",
+  "lastRun": "2026-12-08T07:05:00+01:00",
   "nextRun": "demain vers 6 h 45",
   "note": "Mediapart, L'Humanité, So Foot et Alternatives Économiques ne sont pas lisibles par la veille automatique : leurs sujets peuvent apparaître via d'autres médias.",
   "days": [
+    {
+      "date": "2026-12-08",
+      "items": [
+        {
+          "image": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/Vitality_Rising_Bees_champions_nova_series_6d0ee41830.jpg",
+          "publishedAt": "2026-12-06T20:41:00+00:00",
+          "source": "Strafe Esports",
+          "summary": "L'équipe féminine de Vitality a battu SK Gaming Avarosa 3-0 en finale de la Nova Series le 6 décembre, son troisième titre majeur de 2026 après l'Equal Esports Cup et Game Changers Rising. Elle termine avec un bilan de 8-0 en manches sur les trois finales, rym étant élue MVP.",
+          "tab": "esport",
+          "title": "LoL Game Changers : les Vitality Rising Bees bouclent une saison parfaite avec la Nova Series",
+          "url": "https://www.strafe.com/news/read/vitality-rising-bees-seal-2026-golden-road-with-nova-series-title/"
+        },
+        {
+          "publishedAt": "2026-12-07T12:00:00+00:00",
+          "source": "VLR.gg",
+          "summary": "Le Kickoff Americas se jouera du 3 janvier au 26 février avec 12 équipes (8 partenaires et 4 issues du qualificatif ouvert), en triple élimination. Les trois premiers iront au premier Masters de l'année, à Séoul ; la billetterie ouvre le 15 décembre.",
+          "tab": "esport",
+          "title": "VCT Americas : le Kickoff 2027 inaugurera la nouvelle Riot Games Arena de São Paulo",
+          "url": "https://www.vlr.gg/798817/riot-games-arena-s-o-paulo-2-hosts-vct-americas-kickoff"
+        },
+        {
+          "publishedAt": "2026-12-06T12:00:00+00:00",
+          "source": "VLR.gg",
+          "summary": "Michael « Mikes » Hockom, responsable Valorant de FlyQuest, se met en retrait pour la prochaine saison afin de terminer son diplôme début 2027. Il évoque l'instabilité du secteur et le stress du coaching au plus haut niveau du VCT.",
+          "tab": "esport",
+          "title": "Valorant : Mikes quitte la direction sportive de FlyQuest pour reprendre ses études",
+          "url": "https://www.vlr.gg/798340/mikes-to-step-away-from-esports-to-pursue-education"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/u17-664cfd191a1a3.jpg",
+          "publishedAt": "2026-12-07T16:02:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Au Qatar, les Bleuets se sont imposés grâce à un but du Rennais Noah Loufoundou à la 85e minute, sur une passe de Loan Merrifield. Ils affronteront en demi-finale le vainqueur de Brésil-Italie.",
+          "tab": "football",
+          "title": "Mondial U17 : la France bat le Japon 1-0 et file en demi-finale",
+          "url": "https://www.footmercato.net/a905920929328610559-coupe-du-monde-u17-la-france-bat-le-japon-et-file-en-demi-finale"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ligue-des-nations-uefa-trophee.jpg",
+          "publishedAt": "2026-12-07T15:30:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "L'UEFA a désigné l'Angleterre comme hôte de la phase finale 2027, à Old Trafford et à l'Everton Stadium, à condition qu'elle batte la Norvège en quart de finale en mars. Sinon, le vainqueur de France-Espagne organisera le tournoi, à Décines et Saint-Étienne pour la France.",
+          "tab": "football",
+          "title": "Ligue des nations : l'Angleterre accueillera le Final Four si elle se qualifie",
+          "url": "https://www.footmercato.net/a4820103451255611949-ligue-des-nations-le-pays-hote-du-final-four-est-connu"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine484995-1920x1080.jpg",
+          "publishedAt": "2026-12-07T19:55:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Mardi 8 décembre à 21 h, le PSG (13 points) se déplace à Villa Park face à Aston Villa (9 points). Le même soir, Barcelone reçoit Manchester City, qui pourrait être privé de Rayan Cherki, touché par un virus selon la radio Cadena COPE.",
+          "tab": "football",
+          "title": "Ligue des champions : Aston Villa-PSG et Barça-Manchester City au programme de la 6e journée",
+          "url": "https://www.footmercato.net/a6675079037762242418-manchester-city-rayan-cherki-incertain-face-au-barca"
+        },
+        {
+          "image": "https://www.irishnews.com/resizer/v2/5TLRZ7OFQJOSVPZYTR4R7H6Y3I.jpg?smart=true&auth=2d2a85be2702beab1af58e44b0086d54d7fc2bef1f05c7f7a437697596e001c7&width=1200&height=630",
+          "publishedAt": "2026-12-05T18:46:00+00:00",
+          "source": "The Irish News (PA)",
+          "summary": "Des supporters en colère ont bloqué le bus de l'équipe au centre d'entraînement, repoussant le match de plus d'une heure et demie. Un doublé de Matheus Cunha et un but de Bruno Fernandes offrent à Mauricio Pochettino sa première victoire en championnat et mettent fin à une série de 11 matches sans succès.",
+          "tab": "football",
+          "title": "Premier League : après un coup d'envoi retardé par des supporters, Manchester United bat Coventry 3-1",
+          "url": "https://www.irishnews.com/sport/soccer/man-utd-escape-to-much-needed-victory-after-fan-protests-delay-coventry-game-ED4D4MC2INO4HCQAGDEAGCIPLI/"
+        },
+        {
+          "image": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01319103_000002-e1796398251784-1200x630.jpg",
+          "publishedAt": "2026-12-08T05:00:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Selon cette enquête pour Public Sénat, la presse régionale et Le Nouvel Obs, Marine Le Pen passe de 37 % à 30,5 % au premier tour quand le maire de Cannes est candidat. Dans les autres duels testés, elle l'emporte face à Jean-Luc Mélenchon (64 %), Raphaël Glucksmann (54 %) et Édouard Philippe (53,5 %).",
+          "tab": "presidentielle",
+          "title": "Sondage Odoxa : David Lisnard battrait Marine Le Pen au second tour, 53 % contre 47 %",
+          "url": "https://www.publicsenat.fr/actualites/politique/sondage-exclusif-david-lisnard-donne-gagnant-au-second-tour-a-53-des-voix-contre-47-pour-marine-le-pen"
+        },
+        {
+          "image": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01317477_000012-scaled.jpg",
+          "publishedAt": "2026-12-07T18:29:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Dans une tribune, des élus LR, Renaissance, Horizons, MoDem et LIOT demandent aux quatre candidats de débattre devant eux le 12 janvier. Philippe, Retailleau et Attal y sont favorables, Lisnard n'a pas encore répondu ; des sénateurs LR poussent par ailleurs un ticket Lisnard-Retailleau.",
+          "tab": "presidentielle",
+          "title": "Droite et centre : 187 parlementaires réclament un débat entre Lisnard, Philippe, Retailleau et Attal",
+          "url": "https://www.publicsenat.fr/actualites/politique/debat-entre-les-candidats-de-la-droite-et-du-centre-vers-un-ticket-lisnard-retailleau"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2022-06/kasbarian%2026juin2022%20Arthur%20Nicholas%20Orchard%20%20Hans%20Lucas%20%20Hans%20Lucas%20via%20AFP.jpg?itok=fZMqr6kh",
+          "publishedAt": "2026-12-07T09:16:00+01:00",
+          "source": "LCP",
+          "summary": "L'ancien ministre Guillaume Kasbarian, membre du groupe EPR, rejoint le parti du maire de Cannes, Nouvelle Énergie, en invoquant un désaccord stratégique avec Gabriel Attal. Quelques heures plus tôt, le député calédonien Nicolas Metzdorf avait annoncé le même choix.",
+          "tab": "presidentielle",
+          "title": "Les députés Guillaume Kasbarian et Nicolas Metzdorf rallient David Lisnard",
+          "url": "https://lcp.fr/actualites/presidentielle-le-depute-et-ancien-ministre-macroniste-guillaume-kasbarian-rejoint-les"
+        },
+        {
+          "image": "https://img.youtube.com/vi/X09uCtDsZi4/maxresdefault.jpg",
+          "publishedAt": "2026-12-07T14:54:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Devant l'Association de la presse présidentielle, la candidate du RN a posé comme ligne rouge que le budget n'engage pas le président élu en mai 2027, préférant un texte modifiable à une loi spéciale. Elle réclame notamment l'indexation des pensions sur l'inflation et des aides aux agriculteurs.",
+          "tab": "presidentielle",
+          "title": "Budget : Marine Le Pen n'exclut plus de renoncer à la censure",
+          "url": "https://www.publicsenat.fr/actualites/politique/censure-du-rn-sur-le-budget-on-se-dit-quil-vaut-mieux-un-mauvais-budget-quon-peut-changer-a-notre-arrivee-au-pouvoir-plutot-quune-loi-speciale-affirme"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2025-10/lecornu%204%20%20image%20LCP%2015%2010%202025%20mk.jpeg?itok=Fz8QAXu_",
+          "publishedAt": "2026-12-07T17:21:00+01:00",
+          "source": "LCP",
+          "summary": "Le projet de loi de financement de la Sécurité sociale revient à l'Assemblée mardi 8 décembre et le gouvernement devrait y engager sa responsabilité ; LFI a annoncé une motion de censure, qui pourrait être examinée vendredi. Le Sénat vote le budget de l'État mercredi, et les deux textes pourraient être définitivement adoptés le 19 décembre.",
+          "tab": "lois",
+          "title": "Budget 2027 : une série de sept 49.3 attendue, à commencer par le budget de la Sécu",
+          "url": "https://lcp.fr/actualites/budget-2027-le-premier-493-d-une-longue-serie-declenche-ce-mardi-446472"
+        },
+        {
+          "image": "https://img.youtube.com/vi/0oGXfhPeBV8/maxresdefault.jpg",
+          "publishedAt": "2026-12-07T23:15:00+01:00",
+          "source": "Public Sénat",
+          "summary": "L'amendement LR de Christine Lavarde et Max Brisson a été adopté par 182 voix contre 155, contre l'avis du gouvernement. La part individuelle, déjà ramenée à 111,1 millions d'euros pour les jeunes, serait presque supprimée ; la part collective reste à 55 millions.",
+          "tab": "lois",
+          "title": "Budget 2027 : le Sénat ampute de 90 millions d'euros la part individuelle du Pass Culture",
+          "url": "https://www.publicsenat.fr/actualites/culture/budget-2027-le-senat-sabre-une-part-importante-des-credits-du-pass-culture"
+        },
+        {
+          "image": "https://img.youtube.com/vi/stCKrWhGkcA/maxresdefault.jpg",
+          "publishedAt": "2026-12-07T17:34:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Les sénateurs ont voté les crédits de la mission défense, en hausse de 6,4 milliards d'euros par rapport à 2026. Deux amendements identiques PS et RN ont supprimé l'article qui mettait fin au dispositif de réparation financière des harkis créé en 2022, d'un coût de 310 millions d'euros.",
+          "tab": "lois",
+          "title": "Le Sénat adopte un budget de la défense en hausse de 6,4 milliards d'euros et maintient la réparation des harkis",
+          "url": "https://www.publicsenat.fr/actualites/international/dgse-renforcee-munitions-a400m-ia-premiere-unite-robotique-le-senat-adopte-un-budget-de-la-defense-en-hausse-de-64-milliards-deuros"
+        },
+        {
+          "image": "https://img.youtube.com/vi/j3xfMCKebB8/maxresdefault.jpg",
+          "publishedAt": "2026-12-07T10:00:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Un amendement centriste adopté à main levée, contre l'avis du gouvernement, prévoit une économie d'environ 900 000 euros. Le gouvernement rappelle qu'un décret de 2026 a déjà réduit ces dépenses d'environ 45 % par rapport à 2025.",
+          "tab": "lois",
+          "title": "Budget 2027 : le Sénat supprime le chauffeur et le secrétariat des anciens Premiers ministres",
+          "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-senat-supprime-les-avantages-des-anciens-premiers-ministres"
+        },
+        {
+          "image": "https://img.youtube.com/vi/w71Z_HSa4wg/maxresdefault.jpg",
+          "publishedAt": "2026-12-07T17:18:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Le texte doit être débattu au Parlement vraisemblablement en janvier. Le Premier ministre annonce aussi 60 000 places supplémentaires dans le supérieur d'ici 2029, 100 000 boursiers de plus pour 150 millions d'euros et des classes de seconde plafonnées à 28 élèves, pour un coût total de 500 millions d'euros en 2027.",
+          "tab": "lois",
+          "title": "Mouvement lycéen : Lecornu annonce un projet de loi pour remplacer Parcoursup en 2028",
+          "url": "https://www.publicsenat.fr/actualites/education/refonte-de-parcoursup-60-000-places-supplementaires-dans-le-superieur-100-000-nouveaux-boursiers-les-reponses-de-sebastien-lecornu-au-mouvement-lyceen"
+        },
+        {
+          "image": "https://www.boursorama.com/static/i/content/images/1/7/b/17b4dd48e0b12f2c40092c31b371ce5c-1200x800.jpg",
+          "publishedAt": "2026-12-07T16:23:00+01:00",
+          "source": "AFP via Boursorama",
+          "summary": "L'Union africaine a confirmé le report sine die de ce quatrième sommet de partenariat, prévu cette semaine en Libye, sans en donner la raison. Un responsable turc évoque une tenue probable début 2027 ; selon l'International Crisis Group, les conditions n'étaient pas réunies.",
+          "tab": "international",
+          "title": "Le sommet Turquie-Afrique de Tripoli reporté jusqu'à nouvel ordre",
+          "url": "https://www.boursorama.com/actualite-economique/actualites/report-jusqu-a-nouvel-ordre-du-sommet-turquie-afrique-a-tripoli-bb1a2e27e9ef45aceb88c44c3fc387ce"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2025/06/GettyImages-2206617145.jpg",
+          "publishedAt": "2026-12-07T23:49:00+00:00",
+          "source": "The Kyiv Independent",
+          "summary": "Selon le Wall Street Journal, un projet de note du Pentagone prévoit de suspendre l'aide à Kyiv, renseignement compris, et de retirer des troupes d'Europe si le Congrès ne vote pas de budget. Donald Trump a lui aussi évoqué un arrêt de l'aide étrangère ; la date limite est fixée au 11 décembre.",
+          "tab": "international",
+          "title": "États-Unis : en cas de shutdown, Washington menace de suspendre son aide à l'Ukraine",
+          "url": "https://kyivindependent.com/hegseth-weighs-halting-ukraine-aid-intelligence-sharing-amid-us-shutdown-threat-wsj-reports/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2307420480_20261207-011613_20261207-011658.jpg",
+          "publishedAt": "2026-12-07T01:51:06+00:00",
+          "source": "The Kyiv Independent",
+          "summary": "D'après Politico, les alliés européens de Kyiv se sont entendus sur un cadre de négociation avec la Russie et l'UE prépare un mécanisme pour rétablir rapidement les sanctions si Moscou viole un accord. La Russie n'a pas accepté ce format multilatéral et aucune date n'est fixée.",
+          "tab": "international",
+          "tag": "Suivi",
+          "title": "Ukraine : les Européens prévoient une levée graduelle des sanctions, réversible, en cas d'accord de paix",
+          "url": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/"
+        },
+        {
+          "image": "https://meduza.io/imgly/share/1796632123/en/news/2026/12/07/lithuania-plans-to-restrict-routes-for-russians-transiting-to-kaliningrad-region",
+          "publishedAt": "2026-12-07T08:28:42+00:00",
+          "source": "Meduza",
+          "summary": "Un projet d'arrêté du ministre de l'Intérieur limiterait le transit à trois points de passage et à un trajet défini, toujours en 24 heures, sous peine d'amende et d'expulsion. Il n'est pas encore signé. Meduza est un média russe indépendant installé en exil.",
+          "tab": "international",
+          "title": "La Lituanie veut imposer des itinéraires fixes aux Russes en transit vers Kaliningrad",
+          "url": "https://meduza.io/en/news/2026/12/07/lithuania-plans-to-restrict-routes-for-russians-transiting-to-kaliningrad-region"
+        },
+        {
+          "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-06-02/vxmdm0fu/Japanes-ship-Strait-of-Hormuz.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=201,0,2159,1439",
+          "publishedAt": "2026-12-07T22:57:00+04:00",
+          "source": "Khaleej Times (AFP)",
+          "summary": "Selon des responsables iraniens cités par l'AFP, quatre pétroliers ont pris feu dans le détroit, les premiers bilans évoquant un ou deux navires. L'agence maritime britannique UKMTO a aussi signalé un pétrolier touché par un projectile inconnu ; ces informations ne peuvent pas être vérifiées de façon indépendante.",
+          "tab": "guerres",
+          "title": "Ormuz : l'Iran affirme que quatre pétroliers ont pris feu après avoir heurté des mines",
+          "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-7-2026"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2298645873_20261207-094117.jpg",
+          "publishedAt": "2026-12-07T09:52:00+00:00",
+          "source": "The Kyiv Independent",
+          "summary": "Selon la chaîne publique ARD, une réforme du BND entrant en vigueur le 1er janvier 2027 lui permettra de fournir des coordonnées de cibles militaires en Russie et d'envoyer du personnel en Ukraine. Ces missions devront être approuvées par un conseil de contrôle indépendant.",
+          "tab": "guerres",
+          "title": "Le renseignement allemand pourra transmettre à Kyiv des cibles situées en Russie",
+          "url": "https://kyivindependent.com/german-intelligence-to-help-ukraine-target-sites-in-russia-public-broadcaster-says/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/08/GettyImages-2287234981_20260818-110426.jpg",
+          "publishedAt": "2026-12-07T10:26:50+00:00",
+          "source": "The Kyiv Independent",
+          "summary": "Dans un entretien au Telegraph, le président ukrainien juge insuffisantes des garanties non contraignantes et soutient l'extension du parapluie nucléaire du Royaume-Uni comme garantie d'après-guerre. Selon des sources, les négociateurs américains ont exclu l'envoi de troupes en Ukraine après la guerre.",
+          "tab": "guerres",
+          "title": "Zelensky demande que l'Ukraine soit couverte par la dissuasion nucléaire britannique",
+          "url": "https://kyivindependent.com/zelensky-endorses-extending-uks-nuclear-deterrent-to-ukraine-as-post-war-guarantee/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/Screenshot-2026-12-07-at-17_28_06_20261207-152810.png",
+          "publishedAt": "2026-12-07T15:46:15+00:00",
+          "source": "The Kyiv Independent",
+          "summary": "Le premier vice-ministre de l'Énergie Artem Nekrassov fait état de plus de 300 incidents ayant endommagé des installations. Des coupures ont touché les régions de Tchernihiv, Kharkiv, Kyiv, Soumy et Zaporijjia, et des délestages horaires sont en place dans la plupart des régions.",
+          "tab": "guerres",
+          "title": "Ukraine : près de 150 frappes russes sur le réseau énergétique en une semaine",
+          "url": "https://kyivindependent.com/russia-launched-150-attacks-on-ukraines-energy-infrastructure-last-week-energy-ministry-says/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/06/GettyImages-2274142371_20260601-114333.jpg",
+          "publishedAt": "2026-12-07T11:14:06+00:00",
+          "source": "The Kyiv Independent",
+          "summary": "Kyrylo Boudanov, chef de cabinet de Volodymyr Zelensky, indique que l'Ukraine veut prioriser les prisonniers détenus le plus longtemps, les blessés et les femmes. Le dernier échange, le 23 octobre, avait porté sur 270 personnes de chaque côté.",
+          "tab": "guerres",
+          "title": "Kyiv espère un échange de plus de 1 000 prisonniers d'ici la fin de la semaine",
+          "url": "https://kyivindependent.com/ukraine-hopes-to-hold-prisoner-exchange-involving-over-1-000-people-by-end-of-week-budanov-says/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/gettyimages-2283463441-612x612_20261208-015945_20261208-020152.jpg",
+          "publishedAt": "2026-12-08T02:05:45+00:00",
+          "source": "The Kyiv Independent",
+          "summary": "La ministre néerlandaise de la Défense, Dilan Yesilgöz-Zegerius, a annoncé ce financement, environ 380 millions de dollars, versé au mécanisme PURL de l'Otan pour acheter des armes américaines. Elle a insisté sur la défense antiaérienne, alors que Kyiv manque de missiles Patriot.",
+          "tab": "guerres",
+          "title": "Les Pays-Bas débloquent 350 millions d'euros d'aide militaire pour l'Ukraine",
+          "url": "https://kyivindependent.com/we-will-not-leave-ukrainians-out-in-the-cold-netherlands-to-provide-380-million-in-military-aid-to-ukraine/"
+        },
+        {
+          "publishedAt": "2026-12-07T21:26:55+00:00",
+          "source": "AP via KRMG",
+          "summary": "Lundi, le S&P 500 a cédé 1 % à 7 222,54 points, le Dow Jones 0,7 % à 50 420,61 points et le Nasdaq 1,5 % à 23 826,04 points ; le Russell 2000 a perdu 1,7 %. Les valeurs technologiques et des semi-conducteurs ont pesé, à deux jours de la décision de la Réserve fédérale.",
+          "tab": "economie",
+          "title": "Wall Street recule nettement, le Nasdaq perd 1,5 % avant la Fed",
+          "url": "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/"
+        },
+        {
+          "publishedAt": "2026-12-07T13:00:00+00:00",
+          "source": "Tesla (formulaire 8-K, SEC)",
+          "summary": "Dans un document déposé auprès de la SEC, Tesla indique que les comités spéciaux des deux sociétés d'Elon Musk n'ont pas trouvé d'accord sur les termes, notamment la valorisation, et que les discussions sont terminées. L'action Tesla a reculé de plus de 10 % lundi.",
+          "tab": "economie",
+          "title": "Tesla et SpaceX renoncent à fusionner, faute d'accord sur la valorisation",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm"
+        },
+        {
+          "publishedAt": "2026-12-07T17:40:00+01:00",
+          "source": "Trading Economics",
+          "summary": "L'indice parisien a gagné 0,02 % lundi pour finir à 8 349 points. Société Générale a progressé de 3,08 % et Orange de 1,78 %, tandis que STMicroelectronics a perdu 4,23 % et Hermès 2,46 %.",
+          "tab": "economie",
+          "title": "Le CAC 40 termine stable, Société Générale en tête",
+          "url": "https://tradingeconomics.com/france/stock-market"
+        },
+        {
+          "image": "https://images.connaissancedesenergies.org/www.connaissancedesenergies.org/news/v2/01M981QPSS867YYST6N3PR3HRV.webp",
+          "publishedAt": "2026-12-07T11:43:00+01:00",
+          "source": "AFP via Connaissance des Énergies",
+          "summary": "Lundi matin, le Brent de la mer du Nord gagnait 0,86 % à 92,42 dollars le baril et le WTI 0,61 % à 83,66 dollars. Les exportations de pétrole du Moyen-Orient ont de nouveau reculé en novembre après s'être presque rétablies en octobre.",
+          "tab": "economie",
+          "title": "Pétrole : le Brent remonte après de nouveaux incidents dans le détroit d'Ormuz",
+          "url": "https://www.connaissancedesenergies.org/afp/le-petrole-monte-legerement-apres-des-nouvelles-attaques-au-moyen-orient-261207"
+        },
+        {
+          "image": "https://images.connaissancedesenergies.org/www.connaissancedesenergies.org/news/v2/01M98AXZ010PMN37954J6S3D09.webp",
+          "publishedAt": "2026-12-07T14:24:00+01:00",
+          "source": "AFP via Connaissance des Énergies",
+          "summary": "Dans un rapport publié le 7 décembre, l'organisation estime que le sous-investissement freine la diversification des approvisionnements. Un précédent rapport chiffrait le besoin de financement entre 180 et 270 milliards de dollars sur 2022-2030, surtout pour le cuivre et le nickel.",
+          "tab": "economie",
+          "title": "Minerais critiques : l'OCDE alerte sur le manque d'investissement dans les mines",
+          "url": "https://www.connaissancedesenergies.org/afp/minerais-critiques-le-manque-dinvestissement-dans-les-mines-obstacle-a-la-diversification-261207"
+        },
+        {
+          "image": "https://images.connaissancedesenergies.org/www.connaissancedesenergies.org/news/v2/01M97Z0F3NBVBVJA2Q8KP4DF8Z.webp",
+          "publishedAt": "2026-12-07T10:56:00+01:00",
+          "source": "AFP via Connaissance des Énergies",
+          "summary": "Pour faire adopter le budget 2027, cinq partis ont convenu de déplacer vers le sud la limite au-delà de laquelle l'exploration est interdite en mer de Barents, jusqu'en 2029. Les Verts saluent une réduction inédite des zones ouvertes, l'industrie se dit très déçue ; le projet Wisting d'Equinor est épargné.",
+          "tab": "ecologie",
+          "title": "La Norvège ferme une plus grande partie de l'Arctique aux forages pétroliers et gaziers",
+          "url": "https://www.connaissancedesenergies.org/afp/la-norvege-etend-la-zone-de-larctique-fermee-aux-activites-petrolieres-et-gazieres-261207"
+        },
+        {
+          "image": "https://images.connaissancedesenergies.org/www.connaissancedesenergies.org/news/v2/01M96VWTNZGA48QS9P88KQG7S4.webp",
+          "publishedAt": "2026-12-07T00:42:00+01:00",
+          "source": "AFP via Connaissance des Énergies",
+          "summary": "Lors d'une consultation organisée par la mairie le 6 décembre, 5 912 votants se sont prononcés contre le projet Thermo-sur-Seine et 76 pour. Porté par Dalkia, Eiffage et RATP Solutions Ville, il fera l'objet de tables rondes dans les prochaines semaines selon le maire.",
+          "tab": "ecologie",
+          "title": "Vitry-sur-Seine : 98,73 % des votants rejettent le projet d'incinérateur",
+          "url": "https://www.connaissancedesenergies.org/afp/le-projet-dincinerateur-a-vitry-pres-de-paris-rejete-a-la-quasi-unanimite-des-votants-261207"
+        },
+        {
+          "image": "https://r2.vert.eco/2026/12/07161744/image-42f26cde-a248-8072-875a-e0c0ca7ed5a8.png",
+          "publishedAt": "2026-12-07T17:28:00+01:00",
+          "source": "Vert",
+          "summary": "À l'appel de la Confédération paysanne, de Cancer Colère et des Soulèvements de la Terre, ils ont occupé le site du géant des pesticides pendant une heure pour dénoncer les cancers professionnels et le projet européen Omnibus. Syngenta annonce une plainte. Vert est un média indépendant engagé sur l'écologie.",
+          "tab": "ecologie",
+          "title": "Gard : environ 150 militants bloquent l'usine Syngenta d'Aigues-Vives",
+          "url": "https://vert.eco/rapports-de-force/stopper-une-machine-a-tuer-dans-le-gard-pres-de-150-manifestants-bloquent-lusine-du-geant-des-pesticides-syngenta/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/09/GettyImages-584616518_20260910-135751.jpg",
+          "publishedAt": "2026-12-07T21:35:47+00:00",
+          "source": "The Kyiv Independent",
+          "summary": "Le Melicertes, chargé à Yamal, serait la 200e livraison de GNL russe dans l'UE en 2026, alors que ces importations deviennent illégales en janvier 2027. Zeebrugge a reçu trois cargaisons russes en novembre.",
+          "tab": "ecologie",
+          "title": "Un méthanier de la flotte fantôme russe attend au large de la Belgique avant l'interdiction européenne",
+          "url": "https://kyivindependent.com/belgium-set-to-receive-lng-from-russian-shadow-fleet-days-ahead-of-eu-ban/"
+        },
+        {
+          "publishedAt": "2026-12-05T08:02:00+00:00",
+          "source": "OfficeChai",
+          "summary": "Dans une prépublication de 177 pages signée OpenAI, la société dit avoir construit des sphères exotiques de dimension 4 grâce à l'homologie de Khovanov. La vérification formelle en Lean ne couvre que l'énoncé principal et n'est pas achevée, et aucun topologue n'a encore validé le résultat.",
+          "tab": "tech",
+          "title": "OpenAI affirme avoir réfuté la conjecture de Poincaré lisse en dimension 4",
+          "url": "https://officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem/"
+        },
+        {
+          "publishedAt": "2026-12-05T18:51:03+00:00",
+          "source": "TechCrunch",
+          "summary": "La plateforme ne supprime pas ces morceaux mais ne les rémunérera plus via les abonnements ; rien n'est annoncé pour la publicité. Les artistes disposeront d'un outil pour repérer les titres imitant leur voix par IA et demander leur retrait.",
+          "tab": "tech",
+          "title": "YouTube exclut la musique entièrement générée par IA des revenus d'abonnement",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/05/GettyImages-1245027156_20260506-164422.jpg",
+          "publishedAt": "2026-12-08T00:36:00+00:00",
+          "source": "The Kyiv Independent",
+          "summary": "Un décret signé le 7 décembre permet de placer sous gestion temporaire de l'État les centres de données qui ne réservent pas 10 % de leur capacité aux services désignés par le gouvernement, à fournir sous 24 heures. Objectif affiché : disposer de capacités de secours en cas de frappes ukrainiennes.",
+          "tab": "tech",
+          "title": "Russie : Poutine autorise la mise sous tutelle des data centers privés récalcitrants",
+          "url": "https://kyivindependent.com/putin-authorizes-temporary-state-takeover-of-private-data-centers-that-fail-to-reserve-capacity-for-government/"
+        },
+        {
+          "publishedAt": "2026-12-08T06:55:00+01:00",
+          "source": "Encyclopædia Britannica",
+          "summary": "Le 27 août 1896, l'Empire britannique a affronté les partisans du sultan de Zanzibar Khalid ibn Barghash. Selon l'Encyclopædia Britannica, le conflit n'a pas excédé 45 minutes et le candidat soutenu par Londres a été proclamé sultan l'après-midi même.",
+          "tab": "savoir",
+          "title": "La guerre la plus courte de l'histoire a duré moins d'une heure",
+          "url": "https://www.britannica.com/event/Anglo-Zanzibar-War"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "items": [
