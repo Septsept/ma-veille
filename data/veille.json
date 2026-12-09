@@ -1,8 +1,804 @@
 {
-  "lastRun": "2026-11-30T06:55:16+01:00",
+  "lastRun": "2026-12-02T06:54:43+01:00",
   "nextRun": "demain vers 6 h 45",
   "note": "Mediapart, L'Humanité, So Foot et Alternatives Économiques ne sont pas lisibles par la veille automatique : leurs sujets peuvent apparaître via d'autres médias.",
   "days": [
+    {
+      "date": "2026-12-02",
+      "items": [
+        {
+          "image": "https://s.yimg.com/lo/mysterio/api/6a9d523b569d5ad7ad14d5037c1ea8289e82b7756b899692282141009a7cd4ed/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgamedaily_articles_552%2F75fcecdb92c002b8565f4ab1cc02d639.jpg",
+          "publishedAt": "2026-12-01T04:03:00+01:00",
+          "source": "GameDaily via Yahoo Sports",
+          "summary": "G2 Esports a présenté son équipe League of Legends pour 2027. Caps et Hans Sama restent, rejoints par Rooster, Lyncas et Mikyx, après le départ de BrokenBlade annoncé fin novembre.",
+          "tab": "esport",
+          "tag": "Suivi",
+          "title": "LEC 2027 : G2 dévoile son effectif avec Rooster, Lyncas et Mikyx",
+          "url": "https://sports.yahoo.com/general/articles/g2-esports-reveals-2027-league-030357969.html"
+        },
+        {
+          "image": "https://cdn.thespike.gg/KC%25202.0%2Fleviatan-valorant-roster-2027-1080p_1796099788841.jpg",
+          "publishedAt": "2026-12-01T10:00:00+01:00",
+          "source": "THESPIKE.GG",
+          "summary": "Partis de LOUD la semaine dernière, Roberto « erde » Lobos et Lucca « lukxo » Travaioli rejoignent Leviatán. Ils évolueront aux côtés de Neon, blowz et spikeziN.",
+          "tab": "esport",
+          "tag": "Suivi",
+          "title": "VCT 2027 : Leviatán recrute erde et lukxo, champions du monde avec LOUD",
+          "url": "https://www.thespike.gg/valorant/news/leviatan-unveils-world-champion-duo-erde-and-lukxo-for-vct-2027/9337"
+        },
+        {
+          "image": "https://cdn.thespike.gg/KC%25202.0%2F100-thieves-posing-with-the-vct-americas-2026-stage-2-trophy-1080p_1796109697424.jpg",
+          "publishedAt": "2026-12-01T12:00:00+01:00",
+          "source": "THESPIKE.GG",
+          "summary": "Vainqueur de l'EWC 2026 et de la Stage 2 des Americas, troisième des Champions, 100 Thieves garde ses cinq joueurs. Asuna prolonge de six ans et Cryocells de quatre ans.",
+          "tab": "esport",
+          "title": "VCT Americas : 100 Thieves conserve tout son effectif pour 2027",
+          "url": "https://www.thespike.gg/valorant/news/100-thieves-retain-full-2026-valorant-roster-for-vct-2027/9339"
+        },
+        {
+          "image": "https://cdn.thespike.gg/.Sofia%2FWarden%20Buff_1796073089899.jpg",
+          "publishedAt": "2026-12-01T16:00:00+01:00",
+          "source": "THESPIKE.GG",
+          "summary": "Le patch 13.11 porte la cadence de tir du Warden de 6,5 à 7 balles par seconde. Courant décembre, les joueurs sous Windows 10 classés Ascendant et au-dessus devront activer TPM 2.0 et Secure Boot.",
+          "tab": "esport",
+          "title": "Valorant 13.11 : Warden renforcé, TPM 2.0 exigé sous Windows 10 en haut classement",
+          "url": "https://www.thespike.gg/valorant/news/valorant-patch-13-11-notes-warden-buffs-and-windows-10-requirements/9335"
+        },
+        {
+          "image": "https://cdn.thespike.gg/KC%25202.0%2Fcrazy-raccoons-accounces-roster-for-2027-1080p_1796036217692.png",
+          "publishedAt": "2026-11-30T12:00:00+01:00",
+          "source": "THESPIKE.GG",
+          "summary": "Absent du haut niveau depuis environ trois ans, Crazy Raccoon intègre la VCT Pacific comme équipe partenaire. Meiy, SugarZ3ro, CLZ, Aace et Akame débuteront au Kickoff de Bangkok le 11 janvier.",
+          "tab": "esport",
+          "title": "VCT Pacific : Crazy Raccoon revient avec un effectif japonais",
+          "url": "https://www.thespike.gg/valorant/news/crazy-raccoon-unveils-2027-valorant-roster/9326"
+        },
+        {
+          "image": "https://cdn.thespike.gg/.LucaUrazov%2Fmasters%20seoul-banner_1796145715915.jpg",
+          "publishedAt": "2026-12-01T20:00:00+01:00",
+          "source": "THESPIKE.GG",
+          "summary": "Le Masters de Valorant aura lieu du 20 février au 7 mars 2027 au KINTEX de Goyang. Les billets, de 27 100 à 150 000 wons, seront en vente publique le 9 décembre après une prévente le 8.",
+          "tab": "esport",
+          "title": "Masters Seoul 2027 : billetterie ouverte le 9 décembre",
+          "url": "https://www.thespike.gg/valorant/news/masters-seoul-2027-tickets-guide-sale-dates-prices-and-seating-tiers/9342"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/michael-olise-2627-6ae741d6bc377.jpg",
+          "publishedAt": "2026-12-01T22:41:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Le Bayern Munich s'est qualifié pour les quarts de finale grâce notamment à un triplé d'Aleksandar Pavlovic et à un but de Michael Olise dès la première minute pour son retour. Le gardien Jonas Urbig est sorti blessé. Cologne a été éliminé par Kiel, club de deuxième division.",
+          "tab": "football",
+          "title": "Coupe d'Allemagne : le Bayern écrase le Hertha 6-1, Cologne sorti par Kiel",
+          "url": "https://www.footmercato.net/a8781585626860755733-coupe-dallemagne-le-bayern-cogne-le-hertha-mais-deplore-un-nouveau-blesse"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bisseck-pavard-2425.jpg",
+          "publishedAt": "2026-12-01T23:00:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "L'Inter Milan a battu le Genoa 1-0 en huitième de finale. Benjamin Pavard a inscrit l'unique but sur corner, vers la demi-heure de jeu.",
+          "tab": "football",
+          "title": "Coupe d'Italie : Pavard qualifie l'Inter pour les quarts",
+          "url": "https://www.footmercato.net/a5301558976447413741-coupe-ditalie-benjamin-pavard-envoie-linter-en-quarts"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/konate-6aa9b716503ac.jpg",
+          "publishedAt": "2026-12-01T18:50:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Ibrahima Konaté souffre d'un petit problème musculaire et manquera le déplacement à la Real Sociedad ce mercredi. Le recours du club contre l'expulsion de Jude Bellingham face à Alavés a été rejeté.",
+          "tab": "football",
+          "title": "Real Madrid : Konaté blessé et Bellingham suspendu avant la Real Sociedad",
+          "url": "https://www.footmercato.net/a600451034658068381-real-madrid-ibrahima-konate-sest-blesse"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/zzo2079-1920x1080.jpg",
+          "publishedAt": "2026-12-01T18:31:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Les Bleuets ont battu l'Ouganda 1-0 au Qatar grâce à un but de Loan Merrifield à la 53e minute. Ils retrouveront la Serbie vendredi.",
+          "tab": "football",
+          "title": "Coupe du monde U17 : la France élimine l'Ouganda et affrontera la Serbie",
+          "url": "https://www.footmercato.net/a1892742106724107412-coupe-du-monde-u17-la-france-se-qualifie-pour-les-8es-de-finale"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/tirage-coupe-de-france.jpg",
+          "publishedAt": "2026-11-30T21:00:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Le PSG recevra Saint-Pierre de Milizac (N2), l'OM l'US Castanet (N2) et Lyon l'AS Nancy-Lorraine (L2). Le seul duel entre clubs de Ligue 1 oppose Nice à Toulouse. Les matchs auront lieu les 19 et 20 décembre.",
+          "tab": "football",
+          "title": "Coupe de France : le tirage des 32es de finale réserve un Nice-Toulouse",
+          "url": "https://www.footmercato.net/a5648000243227831016-coupe-de-france-le-tirage-complet-des-32es-de-finale"
+        },
+        {
+          "image": "https://img.youtube.com/vi/7U1MszvX_0o/maxresdefault.jpg",
+          "publishedAt": "2026-12-01T12:34:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Réunis lundi soir par Gérard Larcher, Édouard Philippe, David Lisnard, Bruno Retailleau et Gabriel Attal ne se sont accordés ni sur une primaire ni sur des débats. Bruno Retailleau a mis en garde contre un risque d'élimination dès le premier tour.",
+          "tab": "presidentielle",
+          "tag": "Suivi",
+          "title": "Droite et centre : le dîner chez Larcher n'a débouché sur rien, selon Retailleau",
+          "url": "https://www.publicsenat.fr/actualites/politique/malheureusement-cest-un-diner-qui-na-debouche-sur-rien-du-tout-bruno-retailleau-met-en-garde-apres-sa-rencontre-avec-edouard-philippe-david-lisnard"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-09/Capture%20d%27%C3%A9cran%202026-09-16%20090843.png?itok=0sokXfnh",
+          "publishedAt": "2026-12-01T11:13:00+01:00",
+          "source": "LCP",
+          "summary": "Le texte de 13 pages prévoit le soutien des Écologistes à Jean-Luc Mélenchon, 95 circonscriptions réservées aux législatives sous la bannière « Union populaire pour la 6e République » et un soutien maintenu à l'Ukraine. Les adhérents écologistes doivent le valider mi-décembre.",
+          "tab": "presidentielle",
+          "tag": "Suivi",
+          "title": "Accord LFI-Écologistes : 95 circonscriptions et une campagne pour Mélenchon",
+          "url": "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-11/AFP__20261113__D7DQ2P9__v2__HighRes__France2027PoliticsElection.jpg?itok=nqCdB81H",
+          "publishedAt": "2026-12-01T13:37:00+01:00",
+          "source": "LCP",
+          "summary": "Le responsable des parrainages, la chargée des relations presse et la directrice de la communication ont quitté l'équipe du judoka. Plusieurs départs sont liés à ses propos sur la guerre en Ukraine.",
+          "tab": "presidentielle",
+          "title": "Teddy Riner : départs en série dans son équipe de campagne",
+          "url": "https://lcp.fr/actualites/presidentielle-departs-en-serie-dans-l-equipe-de-campagne-de-teddy-riner-446152"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2025-09/Consultations%20%C3%A0%20Matignon%20-%2017092025.jpg?itok=IL_Sf0vW",
+          "publishedAt": "2026-12-01T19:40:00+01:00",
+          "source": "LCP",
+          "summary": "La candidate du RN rencontrera la présidente du Conseil italien en marge d'Atreju, la convention annuelle de Fratelli d'Italia, où elle prendra la parole. Elle verra aussi Matteo Salvini le matin.",
+          "tab": "presidentielle",
+          "title": "Marine Le Pen invitée à Rome par Giorgia Meloni le 6 décembre",
+          "url": "https://lcp.fr/actualites/pourquoi-le-deplacement-de-marine-le-pen-a-rome-signe-un-rapprochement-avec-giorgia"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/AFP__20260930__HL_NGUYONNET_3312483__v1__HighRes__FrancePoliticsModemMeetingIsleSurL.jpg?itok=BrQp5BdE",
+          "publishedAt": "2026-12-01T14:36:00+01:00",
+          "source": "LCP",
+          "summary": "Devant les députés de son groupe, François Bayrou a évoqué un candidat qui ne porterait pas une étiquette purement macroniste. Les noms de Christine Lagarde, Bernard Cazeneuve et François Hollande ont été cités.",
+          "tab": "presidentielle",
+          "title": "Bayrou esquisse devant le MoDem le profil d'un candidat du bloc central",
+          "url": "https://lcp.fr/actualites/devant-les-deputes-du-modem-francois-bayrou-esquisse-le-profil-d-un-candidat-qui"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/Mereana%20Reid%20Arbelot.jpg?itok=OjLkvSL3",
+          "publishedAt": "2026-12-01T21:00:00+01:00",
+          "source": "LCP",
+          "summary": "L'Assemblée a voté le texte conforme à la version du Sénat, par 203 voix pour, 0 contre et 99 abstentions. Les amendements du gouvernement visant à restreindre la présomption d'exposition n'ont pas été adoptés.",
+          "tab": "lois",
+          "tag": "Suivi",
+          "title": "Essais nucléaires : la loi d'indemnisation des victimes définitivement adoptée",
+          "url": "https://lcp.fr/actualites/indemnisation-des-victimes-d-essais-nucleaires-au-terme-d-un-bras-de-fer-avec-le"
+        },
+        {
+          "image": "https://img.youtube.com/vi/DC26vRKDddo/maxresdefault.jpg",
+          "publishedAt": "2026-12-01T16:25:00+01:00",
+          "source": "Public Sénat",
+          "summary": "L'amendement du rapporteur Albéric de Montgolfier exclut notamment les Armées, la Justice, l'Intérieur et l'Éducation. La commission des finances table sur 700 millions d'euros d'économies, soit environ 23 000 postes ; le gouvernement juge la mesure inefficace.",
+          "tab": "lois",
+          "title": "Budget 2027 : le Sénat vote le non-remplacement d'un fonctionnaire sur deux",
+          "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-senat-vote-le-non-remplacement-dun-fonctionnaire-sur-deux"
+        },
+        {
+          "image": "https://img.youtube.com/vi/CMPv8PYYfrE/maxresdefault.jpg",
+          "publishedAt": "2026-12-01T16:33:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Les agents publics malades ne seraient indemnisés qu'à partir du quatrième jour, comme dans le privé, contre un jour aujourd'hui. Le Sénat en attend 112 millions d'euros d'économies ; le gouvernement et la gauche s'y opposent.",
+          "tab": "lois",
+          "title": "Budget 2027 : le Sénat porte à trois jours le délai de carence des fonctionnaires",
+          "url": "https://www.publicsenat.fr/actualites/politique/mesquineries-sur-les-fonctionnaires-malades-le-senat-allonge-a-trois-jours-le-delai-de-carence-dans-la-fonction-publique-la-gauche-sinsurge"
+        },
+        {
+          "image": "https://img.youtube.com/vi/BNxYi9TDmTY/maxresdefault.jpg",
+          "publishedAt": "2026-12-02T02:21:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Dans la nuit, les sénateurs ont remplacé le dispositif du gouvernement par une APL dégressive selon les revenus des parents, limitée aux 20 % des foyers les plus aisés, à partir de septembre 2027. Le budget 2027 prévoit aussi un gel des APL.",
+          "tab": "lois",
+          "title": "APL : le Sénat réduit l'aide des étudiants issus des foyers les plus aisés",
+          "url": "https://www.publicsenat.fr/actualites/politique/apl-le-senat-modifie-les-regles-de-calcul-pour-les-etudiants-rattaches-au-foyer-fiscal-de-leurs-parents"
+        },
+        {
+          "publishedAt": "2026-12-01T18:00:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "Le dirigeant nord-coréen est arrivé mardi à Pékin après plus de 14 heures de train, pour sa septième visite en Chine depuis 2018 mais la première avec le statut de visite d'État. Selon l'AFP, Xi Jinping lui a assuré son soutien.",
+          "tab": "international",
+          "tag": "Suivi",
+          "title": "Kim Jong Un à Pékin pour sa première visite d'État en Chine",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/01/le-dirigeant-nord-coreen-kim-jong-un-attendu-en-visite-detat-a-pekin-VE3D5D26AFHF7ER3WLAAI6LJXY/"
+        },
+        {
+          "publishedAt": "2026-12-01T09:27:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "Gadi Eisenkot dispose de 48 sièges sur 120 avec ses trois partenaires et négocie avec le parti ultraorthodoxe JUT et la liste arabe Raam pour atteindre 61. Donald Trump dit être sur la même longueur d'onde que lui sur l'Iran.",
+          "tab": "international",
+          "tag": "Suivi",
+          "title": "Israël : Eisenkot cherche une majorité avant dimanche",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/01/israel-eisenkot-parle-a-trump-pendant-que-netanyahu-rallie-ses-soutiens-S4NY7VJJJVHIXJADPOWSYAGUC4/"
+        },
+        {
+          "publishedAt": "2026-12-02T02:37:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "La présidente par intérim a annoncé des grâces en décembre pour des faits de violence politique. Le gouvernement a publié sa dette extérieure, estimée à 242 % du PIB, et veut une restructuration amiable avec les créanciers.",
+          "tab": "international",
+          "title": "Venezuela : Delcy Rodriguez promet des grâces et reconnaît un défaut prolongé",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/02/venezuela-la-presidente-annonce-des-graces-politiques-veut-renegocier-la-dette-exterieure-LVPO7XQ44ZEX5HMNRUUFQBXX5M/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/11/HYY5Ra9XUAAflV5_20261130-233110.jpeg",
+          "publishedAt": "2026-11-30T23:31:00+01:00",
+          "source": "The Kyiv Independent",
+          "summary": "L'Albanie, la Belgique, le Canada, la Grèce, la Lettonie, le Luxembourg, la Roumanie, la Turquie et l'Ukraine ont signé à Luxembourg les statuts de la Defence, Security and Resilience Bank. Son capital autorisé visé est de 100 milliards d'euros.",
+          "tab": "international",
+          "title": "Neuf pays fondent une banque internationale de défense",
+          "url": "https://kyivindependent.com/founding-articles-for-canada-led-global-defense-bank-signed-by-9-countries-including-ukraine/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2302093671_20261202-023554.jpg",
+          "publishedAt": "2026-12-02T04:56:00+01:00",
+          "source": "The Kyiv Independent",
+          "summary": "Le président Gitanas Nauseda a annoncé ce renforcement à Tallinn, en accusant la Russie de provocations et de menaces hybrides. La Lituanie va aussi protéger davantage ses sites énergétiques et ses capacités antidrones.",
+          "tab": "international",
+          "title": "La Lituanie renforce ses troupes à la frontière de Kaliningrad",
+          "url": "https://kyivindependent.com/lithuania-to-reinforce-troops-along-russias-kaliningrad-border-amid-threat-of-provocations/"
+        },
+        {
+          "publishedAt": "2026-12-01T20:04:00+01:00",
+          "source": "Belga via La DH",
+          "summary": "Le pétrolier russe Senator, à vide, a heurté une pile du pont de Çanakkale avant de s'échouer, à la suite d'une avarie technique selon les autorités turques. La navigation a été suspendue mardi.",
+          "tab": "international",
+          "title": "Turquie : le trafic dans les Dardanelles interrompu par un pétrolier russe",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/01/la-navigation-via-les-dardanelles-a-larret-apres-un-incident-impliquant-un-petrolier-PCC665GVABGMVHLUIWBK55WDY4/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/_DSC9282_20261201-133501.jpg",
+          "publishedAt": "2026-12-01T21:40:00+01:00",
+          "source": "The Kyiv Independent (média ukrainien) et AFP",
+          "summary": "La Russie a tiré 36 missiles de croisière et 4 balistiques mardi. Le bilan est d'au moins 5 morts et 63 blessés selon les secours ukrainiens ; un pont a été visé à Tcherkassy et Londres a convoqué l'ambassadeur russe.",
+          "tab": "guerres",
+          "title": "Kiev frappée en plein jour : 5 morts, la résidence de l'ambassadeur britannique touchée",
+          "url": "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/"
+        },
+        {
+          "publishedAt": "2026-12-01T10:47:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "Selon trois sources militaires yéménites citées par l'AFP, trois missiles houthis ont tué 60 soldats progouvernementaux et blessé plus de 150 autres côté saoudien de la frontière. Les combats ont fait plus de 2 300 morts depuis leur reprise en juillet, selon l'ONU.",
+          "tab": "guerres",
+          "title": "Arabie saoudite : une frappe houthie tue 60 soldats yéménites",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/01/arabie-saoudite-une-frappe-houthie-tue-60-soldats-yemenites-sources-militaires-yemenites-a-lafp-6XBXMKI5NVF65A4X67JABSK7EI/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/Screenshot-2026-12-01-at-14_46_01_20261201-124607_20261201-124726.png",
+          "publishedAt": "2026-12-01T15:13:00+01:00",
+          "source": "The Kyiv Independent (média ukrainien)",
+          "summary": "Les forces spéciales ukrainiennes disent avoir visé l'usine Morozov de Rostec, dans la région de Léningrad, à plus de 900 km de la frontière. Le site produit explosifs et charges propulsives pour les Iskander-M ; les dégâts ne sont pas vérifiés de façon indépendante.",
+          "tab": "guerres",
+          "title": "Russie : l'Ukraine frappe une usine de composants de missiles Iskander",
+          "url": "https://kyivindependent.com/ukraine-strikes-russian-plant-producing-iskander-missile-parts-military-says/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2273158420_20261005-151306_20261201-084639.jpg",
+          "publishedAt": "2026-12-01T09:00:00+01:00",
+          "source": "The Kyiv Independent (média ukrainien)",
+          "summary": "Selon l'état-major ukrainien, les pertes russes ont atteint 68 104 soldats en novembre, contre 54 400 en octobre, précédent record. Ces chiffres ne sont pas vérifiables de façon indépendante.",
+          "tab": "guerres",
+          "title": "Kiev affirme que la Russie a perdu un nombre record de soldats en novembre",
+          "url": "https://kyivindependent.com/one-regiment-a-day-russia-suffers-record-troop-losses-in-november-ukraine-says/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2282216271_20261201-171458.jpg",
+          "publishedAt": "2026-12-01T19:20:00+01:00",
+          "source": "The Kyiv Independent (média ukrainien)",
+          "summary": "Le budget 2027-2029 prévoit 17 100 milliards de roubles pour la défense en 2027, environ 35 % des dépenses publiques, avec un déficit d'environ 5 000 milliards de roubles par an.",
+          "tab": "guerres",
+          "title": "Poutine signe un budget aux dépenses militaires record",
+          "url": "https://kyivindependent.com/as-peace-talks-continue-putin-signs-budget-locking-in-record-military-spending/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/HYeZz0fXsAAc04l_20261201-220511.jpeg",
+          "publishedAt": "2026-12-02T00:11:00+01:00",
+          "source": "The Kyiv Independent (média ukrainien)",
+          "summary": "Pour la première fois, l'opération européenne Atalanta a abordé un navire soupçonné d'appartenir à la flotte fantôme russe, qui naviguait sans pavillon selon Kaja Kallas.",
+          "tab": "guerres",
+          "title": "Flotte fantôme : une opération navale de l'UE arraisonne un navire en mer d'Arabie",
+          "url": "https://kyivindependent.com/eu-naval-operation-boards-russian-shadow-fleet-ship-in-arabian-sea-for-first-time/"
+        },
+        {
+          "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltaadc37391e227e26/6b0f77b494c0ac91384ac19d/GettyImages-73562040.jpg?branch=production&width=1024&quality=75&auto=webp&crop=16:9",
+          "publishedAt": "2026-12-02T01:00:00+01:00",
+          "source": "Time",
+          "summary": "L'investisseur est décédé le 1er décembre. Sous sa direction, Berkshire Hathaway a affiché un rendement annuel de 19,7 % entre 1965 et 2025, contre 10,5 % pour le S&P 500 ; il avait quitté la direction générale fin 2025 au profit de Greg Abel.",
+          "tab": "economie",
+          "title": "Warren Buffett, l'« oracle d'Omaha », est mort à 96 ans",
+          "url": "https://time.com/article/2026/12/02/warren-buffett-dies/"
+        },
+        {
+          "image": "https://www.boursorama.com/bundles/boursoramaui/images/news/trading-news-7.jpg",
+          "publishedAt": "2026-12-01T22:18:00+01:00",
+          "source": "Boursorama",
+          "summary": "Le Dow Jones a pris 0,22 % à 50 935,33 points, le S&P 500 0,81 % à 7 404,20 points et le Nasdaq 1,31 % à 24 800,05 points. Nvidia a gagné environ 2,8 % et Bloom Energy près de 18 %.",
+          "tab": "economie",
+          "title": "Wall Street poursuit son rebond, le Nasdaq gagne 1,31 %",
+          "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-hausse-le-rebond-de-l-ia-se-confirme-6d7c65c92ffbf5093482aacddd2ac94e"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2026/11/Nvidia-bond-1024x495.webp",
+          "publishedAt": "2026-12-01T23:00:00+01:00",
+          "source": "AFP via La DH et Next",
+          "summary": "Revenu à la tête de Nvidia onze jours après sa démission, Jensen Huang a été auditionné à huis clos sur l'accès de la Chine aux puces du groupe. Il assure n'avoir partagé aucune information sensible ; une audition publique au Sénat est prévue jeudi.",
+          "tab": "economie",
+          "tag": "Suivi",
+          "title": "Nvidia : Jensen Huang entendu près de 12 heures par le Congrès",
+          "url": "https://next.ink/271093/apres-son-retour-aux-commandes-de-nvidia-jensen-huang-sur-le-gril-au-congres/"
+        },
+        {
+          "image": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01267931_000001-e1796122862368-1200x630.jpg",
+          "publishedAt": "2026-12-01T08:00:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Le salaire minimum net mensuel passe de 1 477,90 à 1 501,90 euros. Le prix repère du gaz progresse de 5,8 % et la prime de Noël des bénéficiaires du RSA sera versée le 15 décembre.",
+          "tab": "economie",
+          "title": "Le Smic augmente de 1,6 % au 1er décembre",
+          "url": "https://www.publicsenat.fr/actualites/economie/revalorisation-du-smic-augmentation-du-prix-du-gaz-prime-de-noel-des-changements-au-1er-decembre-sur-le-budget-des-menages"
+        },
+        {
+          "image": "https://meduza.io/imgly/share/1796085835/en/feature/2026/12/01/gasoline-shortages-return-to-russia-amid-renewed-ukrainian-strikes-on-oil-refineries",
+          "publishedAt": "2026-12-01T01:43:00+01:00",
+          "source": "Meduza (média russe indépendant en exil)",
+          "summary": "Selon le service participatif Gde Toplivo, la part des stations russes disposant d'essence est passée de 90 % le 10 novembre à 49 % le 29 novembre. Saint-Pétersbourg limite les achats à 30 litres par plein.",
+          "tab": "economie",
+          "title": "Russie : les pénuries d'essence reviennent après les frappes sur les raffineries",
+          "url": "https://meduza.io/en/feature/2026/12/01/gasoline-shortages-return-to-russia-amid-renewed-ukrainian-strikes-on-oil-refineries"
+        },
+        {
+          "publishedAt": "2026-12-01T12:24:00+01:00",
+          "source": "Reporterre",
+          "summary": "Une fuite d'environ 2 500 litres de gazole sur le site de la centrale en démantèlement a contaminé la nappe, selon l'Autorité de sûreté nucléaire et de radioprotection.",
+          "tab": "ecologie",
+          "title": "Fessenheim : 2 500 litres de gazole ont atteint la nappe phréatique",
+          "url": "https://reporterre.net/Fuite-a-la-centrale-de-Fessenheim-2-500-litres-de-gazole-ont-contamine-la-nappe"
+        },
+        {
+          "publishedAt": "2026-12-01T22:54:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "L'Inpe a recensé 21 638 foyers d'incendie en novembre. Le total depuis janvier reste nettement inférieur à celui de 2024, année de sécheresse historique.",
+          "tab": "ecologie",
+          "title": "Amazonie brésilienne : record d'incendies pour un mois de novembre depuis 2004",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/01/lamazonie-bresilienne-connait-ses-plus-nombreux-incendies-depuis-20-ans-NLFRUZGEEZDPVGG64RK3CPPWKA/"
+        },
+        {
+          "publishedAt": "2026-12-01T21:37:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "Des centaines de phoques de la Caspienne s'échouent chaque année au Kazakhstan, dont plus de 2 000 en 2024. Pollution pétrolière, filets, maladies et baisse du niveau de la mer sont étudiés ; la population a chuté de plus de 70 % en un siècle selon l'UICN.",
+          "tab": "ecologie",
+          "title": "Mer Caspienne : la mortalité massive des phoques reste inexpliquée",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/01/en-mer-caspienne-la-mort-massive-de-phoques-interroge-les-chercheurs-YW5NZPYBNFEOVPDVXMZ2YQBTPY/"
+        },
+        {
+          "publishedAt": "2026-12-01T11:52:00+01:00",
+          "source": "Reporterre",
+          "summary": "L'association présente une trajectoire permettant de sortir des énergies fossiles et du nucléaire à l'échelle mondiale d'ici 2070, en s'appuyant sur la sobriété et les renouvelables.",
+          "tab": "ecologie",
+          "title": "négaWatt publie un scénario mondial sans fossiles ni nucléaire en 2070",
+          "url": "https://reporterre.net/Sortie-du-nucleaire-et-des-energies-fossiles-un-virage-radical-est-possible-voici-comment"
+        },
+        {
+          "publishedAt": "2026-12-01T15:30:00+01:00",
+          "source": "Reporterre",
+          "summary": "Des opposants occupent des arbres sur le tracé de l'A412 pour empêcher le déboisement jusqu'à l'échéance de février 2027.",
+          "tab": "ecologie",
+          "title": "Haute-Savoie : des militants perchés dans les arbres contre l'autoroute A412",
+          "url": "https://reporterre.net/Si-la-foret-est-encore-la-c-est-parce-qu-on-est-la-des-militants-perches-dans-les-arbres"
+        },
+        {
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjM_0wvLhQvwoXi6OAlaPQ2ZAQ8yab8KxfcdC_4ZDasZ0GZoQxhbxXF1UGDZihcvavgB7n6PwDMUSs89a3ILRaGmMFPI-RuG_gEqNIOKsWtQTNjdR7tF9Lc5lXyMxuG_HBzDb5cffN1DADnDpUQlget24nPeQhNrwDRzQl9z1QFnJX0QB1wIwUUT8pbyAs/s1600/Anthropic.png",
+          "publishedAt": "2026-12-01T18:00:00+01:00",
+          "source": "The Hacker News",
+          "summary": "Anthropic a publié un algorithme quantique issu de ses modèles non publiés, plus rapide en théorie sur certains problèmes de réseaux euclidiens. Un groupe de 21 cryptographes conclut qu'il ne menace pas en pratique ces standards post-quantiques.",
+          "tab": "tech",
+          "title": "Des modèles Claude trouvent une attaque quantique théorique contre ML-KEM et ML-DSA",
+          "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html"
+        },
+        {
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhayhBPUoGoNXbnUtL3rWKAyN3DzPoNzA3cPWdGNJjmUsvq5i6il1wlM93UM3NxcsKav5XwRx3ci1nPHRonAs8dN2q05dgclyd9TCL_DHrEmdEeAkPZiMmuI2JdpcH7DOhHwXkwe97yIHmeB0U7Q4Df7QZEiBpEEVDSYkU9if6N2GaTNabSXWLr3bLsMl8/s1600/uefi.png",
+          "publishedAt": "2026-12-01T16:00:00+01:00",
+          "source": "The Hacker News",
+          "summary": "Les IA de Google et d'Anthropic ont découvert séparément la faille CVE-2026-97631 dans le code de démarrage réseau PXE d'EDK II. Notée 9,5 sur 10 par TianoCore, elle n'est pas encore corrigée chez tous les fabricants.",
+          "tab": "tech",
+          "title": "UEFI : une faille vieille de 18 ans permet de contourner Secure Boot",
+          "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+        },
+        {
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuqNvzyG8EMb9y8dfQ6r3_UZ4Cn4uxU49w2sxcKzTf_WNXFY83OxFd10cvvYbwfENTgADaonT0B1jQlyqBGqXAMqNB4RvPb4DyFOa76OCM1RBdwW8fc6ydL-Jn1nN4WjtmVzC_etlvN4FszJPYXNIE7apZvJ9CsGPAr2dGqTC-oVZp37h2ozVhmzX2Iy8/s1600/canada.jpg",
+          "publishedAt": "2026-12-01T14:00:00+01:00",
+          "source": "The Hacker News",
+          "summary": "Ottawa a coupé son système NEXCOL après plusieurs semaines d'activité malveillante, attribuée selon le gouvernement à des acteurs utilisant des outils dopés à l'IA. Le service a été rétabli samedi ; on ignore si des données ont été volées.",
+          "tab": "tech",
+          "title": "Canada : le système de permis d'exportation militaire piraté, l'IA soupçonnée",
+          "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2024/09/Donneessante-1024x496.webp",
+          "publishedAt": "2026-11-30T15:00:00+01:00",
+          "source": "Next",
+          "summary": "L'intrusion, détectée le 23 novembre, a touché notamment 2 Go du dossier patient informatisé. Le groupe Scarlettgroup revendique 747 Go ; la CNIL a été notifiée et une plainte déposée.",
+          "tab": "tech",
+          "title": "CHU de Bordeaux : environ 30 Go de données exfiltrés",
+          "url": "https://next.ink/brief-article/fuites-de-donnees-au-tour-du-chu-de-bordeaux/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2024/06/Matriochka-1024x496.webp",
+          "publishedAt": "2026-12-01T10:00:00+01:00",
+          "source": "Next",
+          "summary": "Les plateformes ont 72 heures pour bloquer depuis la France des contenus visés par les sanctions européennes, dont 85 chaînes Telegram, dix comptes Meta et cinq comptes X liés à RT et Sputnik.",
+          "tab": "tech",
+          "title": "L'Arcom somme Meta, Telegram et X de bloquer des comptes russes sanctionnés",
+          "url": "https://next.ink/brief-article/larcom-met-en-demeure-meta-telegram-et-x-de-bloquer-des-comptes-russes-sous-sanctions-ue/"
+        },
+        {
+          "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/11/VIENNA_POLICE_VIENNA_26331516295218.jpg",
+          "publishedAt": "2026-11-30T18:30:00+01:00",
+          "source": "404 Media",
+          "summary": "Des chercheurs ont repéré UltraMob, conçu par une société italienne de surveillance, capable d'activer le micro, de suivre la position et d'accéder aux photos. Apple ne l'a retiré qu'après leur signalement.",
+          "tab": "tech",
+          "title": "Un logiciel espion gouvernemental est resté six mois sur l'App Store",
+          "url": "https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/"
+        },
+        {
+          "publishedAt": "2026-12-02T06:45:00+01:00",
+          "source": "Live Science",
+          "summary": "Les plus anciennes écailles de type requin datent d'environ 450 millions d'années, alors que le premier véritable arbre connu, Archaeopteris, remonte à environ 385 millions d'années. Les requins modernes, eux, n'apparaissent qu'il y a environ 195 millions d'années.",
+          "tab": "savoir",
+          "title": "Les ancêtres des requins sont plus anciens que les arbres",
+          "url": "https://www.livescience.com/animals/sharks/are-sharks-really-older-than-trees"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "items": [
+        {
+          "publishedAt": "2026-11-30T12:00:00+01:00",
+          "source": "VLR.gg",
+          "summary": "Trace Esports a annoncé le départ de Ke « FKEY » Chen, arrivé avant la Stage 2 et passé du rôle de duelliste à celui d'initiateur. L'équipe, éliminée avant les playoffs par Bilibili Gaming, a déjà recruté CHICHOO, nobody et Nicc pour 2027.",
+          "tab": "esport",
+          "title": "VCT China : Trace Esports se sépare de FKEY après quatre mois",
+          "url": "https://www.vlr.gg/796086/trace-esports-parts-ways-with-fkey-after-four-months"
+        },
+        {
+          "publishedAt": "2026-11-30T10:00:00+01:00",
+          "source": "VLR.gg",
+          "summary": "Non retenue comme partenaire VCT, l'organisation coréenne recrute XoNs, apeX et NGen, issus notamment de DRX Academy, autour de Flicker et yong. KRX est l'une des quatre équipes invitées au qualificatif coréen pour le VCT Pacific Kickoff 2027.",
+          "tab": "esport",
+          "title": "Valorant : KRX repart avec une équipe jeune encadrée par glow et xeta",
+          "url": "https://www.vlr.gg/795874/krx-signs-xons-apex-ngen-in-new-team-to-be-led-by-glow-xeta"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/velodrome-62ea60f99cb01.jpg",
+          "publishedAt": "2026-11-30T18:21:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "L'UEFA a pris une mesure provisoire après les affrontements entre supporters au Vélodrome : le match de Ligue Europa contre le Celta Vigo, le 10 décembre, se jouera sans public. L'enquête disciplinaire se poursuit et une sanction définitive reste possible.",
+          "tab": "football",
+          "tag": "Suivi",
+          "title": "Incidents face au Levski Sofia : l'OM jouera à huis clos contre le Celta Vigo",
+          "url": "https://www.footmercato.net/a1878553908608295770-uefa-premiere-sanction-contre-lom"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jamal-musiala-2627-7-6b0d6cc995867.jpg",
+          "publishedAt": "2026-11-30T20:59:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Revenu tôt de blessure, Musiala s'est de nouveau déchiré la cuisse droite contre Lille en Ligue des champions le 25 novembre. Selon Sky Allemagne, son indisponibilité passe d'environ quatre semaines à au moins huit.",
+          "tab": "football",
+          "title": "Bayern Munich : Jamal Musiala absent au moins deux mois",
+          "url": "https://www.footmercato.net/a8344598133811608075-bayern-munich-cest-encore-plus-grave-que-prevu-pour-jamal-musiala"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine407732-1920x1080.jpg",
+          "publishedAt": "2026-11-30T16:35:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Victime d'une rupture du ligament croisé antérieur du genou droit le 21 novembre à Nice, Désiré Doué a été opéré lundi à la clinique Aspetar de Doha. Le club annonce le début de sa rééducation, sans date de retour.",
+          "tab": "football",
+          "title": "PSG : Désiré Doué opéré avec succès du ligament croisé",
+          "url": "https://www.footmercato.net/a6113357324492512335-psg-desire-doue-opere-avec-succes-a-doha"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/match-cover-fr-7480705240228831587-7540704180214421418.jpg",
+          "publishedAt": "2026-11-30T22:45:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Un but d'Adrien Rabiot dès la 8e minute a suffi au Milan AC pour battre Cagliari 1-0 et remonter à la 4e place avec 30 points. En clôture de la 13e journée, l'Atalanta s'est imposée 2-1 à Lecce.",
+          "tab": "football",
+          "title": "Serie A : Milan s'impose à Cagliari, l'Atalanta gagne à Lecce",
+          "url": "https://www.footmercato.net/live/4302033702913977888-cagliari-vs-ac-milan"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-11/Capture%20d%E2%80%99e%CC%81cran%202026-11-30%20a%CC%80%2020.00.38.png?itok=CCfOSii2",
+          "publishedAt": "2026-11-30T20:59:00+01:00",
+          "source": "LCP",
+          "summary": "Marine Tondelier a annoncé sur France 2 un accord présidentiel et législatif avec La France insoumise, sous un label commun pour les législatives et avec la proportionnelle au programme. Les adhérents écologistes voteront du 10 au 13 décembre ; Yannick Jadot, Jérémie Iordanoff et Delphine Batho dénoncent un alignement sur LFI.",
+          "tab": "presidentielle",
+          "title": "Les Écologistes concluent un accord avec LFI et soutiendront Jean-Luc Mélenchon",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean"
+        },
+        {
+          "publishedAt": "2026-12-01T01:37:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "Interrogé par Politico, Emmanuel Macron a estimé que Donald Trump devait rester en dehors de l'élection française. Le président américain a qualifié Marine Le Pen de « voix conservatrice » sans lui apporter officiellement son soutien.",
+          "tab": "presidentielle",
+          "title": "Macron demande à Trump de ne pas s'ingérer dans la présidentielle",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/01/macron-appelle-trump-a-ne-pas-singerer-dans-la-presidentielle-francaise-SW3FHHKJAVEVNNYMCV7ZA3H42A/"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-11/Vallaud.jpg?itok=hddg7Hmj",
+          "publishedAt": "2026-11-30T19:58:00+01:00",
+          "source": "LCP",
+          "summary": "Le chef des députés socialistes a qualifié de « rumeur de presse » l'hypothèse d'un retrait de Raphaël Glucksmann au profit de François Hollande. Vainqueur de la primaire de la gauche sociale-démocrate, Glucksmann reste le candidat soutenu par le PS.",
+          "tab": "presidentielle",
+          "title": "PS : Boris Vallaud écarte un remplacement de Glucksmann par Hollande",
+          "url": "https://lcp.fr/actualites/francois-hollande-recours-du-ps-pour-la-presidentielle-nous-n-avons-qu-un-candidat-c-est"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-11/FotoJet%20%283%29.jpg?itok=gXrv60x5",
+          "publishedAt": "2026-11-30T12:44:00+01:00",
+          "source": "LCP",
+          "summary": "Le président du Sénat a convié lundi soir les quatre prétendants pour chercher une méthode de départage et un candidat unique. Attal et Retailleau défendent une primaire et des débats télévisés, Philippe privilégie un programme commun ; un grand sondage national vers février est aussi évoqué.",
+          "tab": "presidentielle",
+          "title": "Droite et centre : Larcher réunit Attal, Philippe, Retailleau et Lisnard au Sénat",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-de-quoi-vont-parler-attal-philippe-retailleau-et-lisnard-autour-de"
+        },
+        {
+          "image": "https://www.publicsenat.fr/app/uploads/2026/11/SIPA_01261545_000006.jpg",
+          "publishedAt": "2026-11-30T17:00:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Lors de l'examen de la mission Écologie, les sénateurs ont voté un amendement relevant de 250 millions d'euros les crédits des infrastructures cyclables, contre l'avis du gouvernement et de la commission des finances. Ils ont aussi ajouté 100 millions au Fonds vert pour les pistes des collectivités ; le maintien de ces hausses dans la navette reste incertain.",
+          "tab": "lois",
+          "title": "Budget 2027 : le Sénat ajoute 250 millions d'euros pour le vélo",
+          "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-senat-releve-de-250-millions-deuros-les-financements-en-faveur-du-velo"
+        },
+        {
+          "image": "https://img.youtube.com/vi/of5Ew6CTb3E/maxresdefault.jpg",
+          "publishedAt": "2026-11-30T18:00:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Le gouvernement prévoit de porter le Fonds vert à 1 milliard d'euros en 2027, dont 200 millions pour les bâtiments de l'État. Les sénateurs ont adopté un amendement LR supprimant cette ligne, au motif que le fonds doit bénéficier aux collectivités.",
+          "tab": "lois",
+          "title": "Fonds vert : le Sénat supprime les 200 millions réservés aux bâtiments de l'État",
+          "url": "https://www.publicsenat.fr/actualites/environnement/une-filouterie-budgetaire-le-senat-furieux-que-letat-se-reserve-une-partie-du-fonds-vert-pour-ses-propres-besoins"
+        },
+        {
+          "publishedAt": "2026-11-30T12:00:00+01:00",
+          "source": "Reporterre",
+          "summary": "Des parlementaires critiquent la décision du gouvernement de ne plus soutenir en l'état la proposition de loi d'indemnisation des victimes des essais nucléaires français, adoptée auparavant à l'unanimité. Certains parlent d'arguments coloniaux.",
+          "tab": "lois",
+          "tag": "Suivi",
+          "title": "Essais nucléaires : des députés dénoncent le revirement du gouvernement sur l'indemnisation",
+          "url": "https://reporterre.net/Des-arguments-coloniaux-des-deputes-denoncent-le-revirement-du-gouvernement-sur-les"
+        },
+        {
+          "publishedAt": "2026-12-01T01:37:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "Le dirigeant nord-coréen a quitté Pyongyang en train spécial lundi soir pour une visite d'État auprès de Xi Jinping, selon l'agence KCNA. Le train aurait franchi le pont de Dandong vers 1 h du matin, heure locale.",
+          "tab": "international",
+          "title": "Kim Jong Un en route vers Pékin pour une visite d'État",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/01/le-dirigeant-nord-coreen-kim-jong-un-attendu-en-visite-detat-en-chine-TOA7RX5OK5FIXH766UOPSBIWAU/"
+        },
+        {
+          "publishedAt": "2026-11-30T19:44:00+01:00",
+          "source": "Belga via La DH",
+          "summary": "Karol Nawrocki a opposé son veto aux deux propositions de loi votées en octobre, qui ouvraient notamment l'IVG en cas de malformations fœtales graves. La loi actuelle ne l'autorise qu'en cas de viol, d'inceste ou de danger pour la vie de la mère.",
+          "tab": "international",
+          "title": "Pologne : le président Nawrocki bloque l'assouplissement de la loi sur l'avortement",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/30/le-president-polonais-met-son-veto-a-lassouplissement-de-la-loi-sur-lavortement-2PWFJ5QCTBHBXAGGLEN7K65KOQ/"
+        },
+        {
+          "publishedAt": "2026-11-30T23:34:00+01:00",
+          "source": "Belga via La DH",
+          "summary": "Par 60 voix contre 43, les députés ont adopté en première lecture un texte annulant la réforme de la commission de nomination des juges. L'offensive est portée par le camp de Gadi Eisenkot et les partis arabes, majoritaires ensemble.",
+          "tab": "international",
+          "title": "Israël : la Knesset entame l'abrogation d'une partie de la réforme judiciaire de Netanyahu",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/30/israel-etape-clef-franchie-pour-detricoter-une-reforme-judiciaire-de-netanyahu-DYAG7SXQHFDKLDTA2F3KTHJEBY/"
+        },
+        {
+          "publishedAt": "2026-11-30T12:00:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "L'ancien président philippin est jugé à La Haye pour 84 meurtres et deux tentatives liés à sa guerre contre la drogue entre 2011 et 2019. L'accusation prévoit d'entendre une centaine de témoins.",
+          "tab": "international",
+          "title": "CPI : Rodrigo Duterte plaide non coupable de crimes contre l'humanité",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/30/le-proces-de-lex-president-philippin-duterte-souvre-devant-la-cpi-S5P6AP3BSRFLZIZA6K4BEIPS4Q/"
+        },
+        {
+          "image": "https://meduza.io/imgly/share/1796016492/en/news/2026/11/30/swiss-voters-approve-easing-restrictions-on-arms-exports-to-36-western-countries-the-change-won-t-affect-ukraine",
+          "publishedAt": "2026-11-30T06:28:00+01:00",
+          "source": "Meduza (média russe indépendant en exil)",
+          "summary": "Les électeurs ont approuvé le 29 novembre la levée de l'autorisation préalable de réexportation pour les acheteurs de 36 pays occidentaux. L'Ukraine n'est pas concernée et la Russie reste sous embargo total.",
+          "tab": "international",
+          "title": "Suisse : oui à 54,3 % à l'assouplissement des exportations d'armes",
+          "url": "https://meduza.io/en/news/2026/11/30/swiss-voters-approve-easing-restrictions-on-arms-exports-to-36-western-countries-the-change-won-t-affect-ukraine"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/11/GettyImages-2307037412_20261130-163830.jpg",
+          "publishedAt": "2026-11-30T19:45:00+01:00",
+          "source": "The Kyiv Independent",
+          "summary": "Les cinq points de passage routiers sont fermés depuis lundi 19 h, une mesure réexaminée dans six mois. Tallinn invoque une campagne russe croissante de sabotage et d'espionnage.",
+          "tab": "international",
+          "tag": "Suivi",
+          "title": "L'Estonie ferme ses postes-frontières routiers avec la Russie",
+          "url": "https://kyivindependent.com/estonia-closes-road-border-crossings-with-russia-citing-growing-sabotage-campaign/"
+        },
+        {
+          "publishedAt": "2026-11-30T20:04:00+01:00",
+          "source": "Belga via La DH",
+          "summary": "Sevda Ebrahimi, 32 ans, avait transmis à des médias iraniens de l'étranger une photo du site d'une frappe de missile à Bandar Abbas. La Cour suprême a confirmé sa condamnation pour « corruption sur terre », selon les ONG HRANA et Dadban.",
+          "tab": "guerres",
+          "title": "Iran : une vidéoblogueuse condamnée à mort pour avoir partagé une photo",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/30/une-blogueuse-iranienne-condamnee-a-mort-pour-avoir-partage-une-photo-LR22YPHIABEZ5ESLZNFHOIPDNE/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/11/photo_2026-11-30-12_18_50_20261130-101933.jpeg",
+          "publishedAt": "2026-11-30T11:00:00+01:00",
+          "source": "The Kyiv Independent (média ukrainien)",
+          "summary": "La Russie a lancé 139 drones dans la nuit, dont 104 neutralisés ; 20 blessés sont recensés dans la seule région de Zaporijjia. Un drone a frappé à 7 km de Dorohusk, l'armée polonaise assurant que son espace aérien n'a pas été violé.",
+          "tab": "guerres",
+          "title": "Ukraine : 5 morts et 57 blessés, un drone russe tombe à 7 km de la Pologne",
+          "url": "https://kyivindependent.com/russian-attacks-kill-5-injure-57-across-ukraine-over-past-day-as-russian-drone-strikes-7-kilometers-from-polish-border/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/11/photo_2026-11-30-15_04_37_20261130-200456.jpeg",
+          "publishedAt": "2026-12-01T04:01:00+01:00",
+          "source": "The Kyiv Independent (média ukrainien)",
+          "summary": "Le général Alexus Grynkewich, en première visite en Ukraine, et une délégation de la Commission européenne ont discuté des garanties de sécurité. Zelensky juge qu'elles prennent une forme plus concrète, tout en n'ayant pas vu d'engagement écrit sur l'intégrité territoriale.",
+          "tab": "guerres",
+          "title": "Garanties de sécurité : Zelensky reçoit le commandant suprême de l'Otan à Kiev",
+          "url": "https://kyivindependent.com/security-guarantees-taking-on-a-more-concrete-form-zelensky-says-following-talks-with-top-nato-official/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/11/GettyImages-2249168963_20261130-171744.jpg",
+          "publishedAt": "2026-11-30T20:24:00+01:00",
+          "source": "The Kyiv Independent (média ukrainien)",
+          "summary": "Le Humanitarian Research Lab de Yale a documenté 372 groupes d'enfants envoyés vers 132 sites, dont au moins 15 013 enfants vers des programmes de rééducation prorusse. L'initiative ukrainienne Bring Kids Back UA recense 20 775 cas vérifiés individuellement.",
+          "tab": "guerres",
+          "title": "Yale : jusqu'à 38 601 enfants ukrainiens déplacés vers la Russie et la Crimée",
+          "url": "https://kyivindependent.com/up-to-38-601-ukrainian-children-forcibly-moved-to-russia-and-occupied-crimea-yale-researchers-say/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/11/GettyImages-2306385317_20261130-165927.jpg",
+          "publishedAt": "2026-11-30T19:39:00+01:00",
+          "source": "The Kyiv Independent (média ukrainien)",
+          "summary": "Selon Bild, le BfV attribue les incendies visant des stations Starlink en Pologne, en Bulgarie et en Lituanie à des membres d'un gang turc pilotés depuis la Russie. Les quatre pays préparent une équipe d'enquête commune début décembre.",
+          "tab": "guerres",
+          "title": "Sabotages d'installations Starlink en Europe : le renseignement allemand accuse Moscou",
+          "url": "https://kyivindependent.com/german-intelligence-links-starlink-sabotage-attacks-across-europe-to-russia-media-reports/"
+        },
+        {
+          "publishedAt": "2026-11-30T01:37:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "Le cabinet de sécurité israélien a validé un premier déploiement de la force prévue par le plan Trump, sans en donner la date ; cinq pays ont promis des troupes. Israël contrôle désormais plus de 60 % de Gaza, contre 53 % en octobre 2025.",
+          "tab": "guerres",
+          "title": "Gaza : Israël approuve un déploiement pilote de la force internationale de stabilisation",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/30/israel-approuve-un-deploiement-pilote-de-la-force-internationale-chargee-de-securiser-gaza-ZSZKPVAPTNH2HEASGPZI4FLPM4/"
+        },
+        {
+          "publishedAt": "2026-12-01T02:04:00+01:00",
+          "source": "Belga via La DH",
+          "summary": "Lundi, le Nasdaq a gagné environ 1,45 %, le S&P 500 près de 0,7 % et le Dow Jones environ 0,1 %. Sur le mois, le Nasdaq recule de 3,8 %, le S&P 500 de 3,1 % et le Dow Jones de 1,8 %.",
+          "tab": "economie",
+          "title": "Wall Street termine novembre en baisse malgré un net rebond final",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/01/wall-street-cloture-en-hausse-un-mois-de-novembre-mouvemente-PG56Y7N3NFDVTMNKSOJDGJIGFI/"
+        },
+        {
+          "image": "https://images.connaissancedesenergies.org/www.connaissancedesenergies.org/news/v2/01M8M3GZYNZ6K5Y8W676CBFY3B.webp",
+          "publishedAt": "2026-11-29T17:50:00+01:00",
+          "source": "AFP via Connaissance des énergies",
+          "summary": "Réunis en ligne le 29 novembre, les membres de l'Opep+ ont repoussé l'application des niveaux qui devaient servir aux quotas dès janvier, certains pays réclamant des discussions jusqu'à fin mars. Prochaine réunion ministérielle le 6 juin 2027.",
+          "tab": "economie",
+          "tag": "Suivi",
+          "title": "Pétrole : l'Opep+ reporte ses nouveaux niveaux de référence de production",
+          "url": "https://www.connaissancedesenergies.org/afp/petrole-lopep-gagne-du-temps-face-a-une-decision-qui-divise-en-interne-261129"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/11/GettyImages-1333901686_20261130-152105.jpg",
+          "publishedAt": "2026-11-30T17:58:00+01:00",
+          "source": "The Kyiv Independent",
+          "summary": "Kiev prévoit cette première tranche, avec l'objectif d'atteindre 3 milliards d'euros grâce aux partenaires européens et aux banques de développement. Les primes pour certaines infrastructures atteignent 5 à 30 % de la valeur des projets.",
+          "tab": "economie",
+          "title": "Ukraine : 600 millions d'euros pour un fonds d'assurance contre les risques de guerre",
+          "url": "https://kyivindependent.com/ukraine-sets-aside-600-million-euros-for-war-risk-insurance-fund/"
+        },
+        {
+          "image": "https://meduza.io/imgly/share/1796015997/en/news/2026/11/30/russia-bans-buckwheat-exports-for-six-months-as-planted-acreage-hits-lowest-level-since-the-1990s",
+          "publishedAt": "2026-11-30T06:19:00+01:00",
+          "source": "Meduza (média russe indépendant en exil)",
+          "summary": "Moscou suspend ses exportations de sarrasin, hors Union économique eurasiatique, après une récolte semée sur environ 708 000 hectares, la plus faible surface depuis 1990. Les droits d'exportation sur les pois, pois chiches et lentilles passent de 5 % à zéro.",
+          "tab": "economie",
+          "title": "Russie : six mois d'interdiction d'exporter du sarrasin",
+          "url": "https://meduza.io/en/news/2026/11/30/russia-bans-buckwheat-exports-for-six-months-as-planted-acreage-hits-lowest-level-since-the-1990s"
+        },
+        {
+          "image": "https://r2.vert.eco/2026/11/30084747/Sans-titre-23.png",
+          "publishedAt": "2026-11-30T06:00:00+01:00",
+          "source": "Vert",
+          "summary": "Une carte interactive de Vert, fondée sur l'Observatoire des coupes rases de Canopée, recense environ 2,5 % de la surface forestière rasée entre mi-2018 et mi-2025. Les deux tiers des coupes se concentrent en Nouvelle-Aquitaine, Bourgogne-Franche-Comté et Auvergne-Rhône-Alpes.",
+          "tab": "ecologie",
+          "title": "Coupes rases : plus de 425 000 hectares de forêts rasés en France en sept ans",
+          "url": "https://vert.eco/biodiversite/les-forets-pres-de-chez-vous-ont-elles-ete-recemment-rasees-decouvrez-notre-carte-de-france-interactive/"
+        },
+        {
+          "publishedAt": "2026-11-30T09:00:00+01:00",
+          "source": "Reporterre",
+          "summary": "Une perturbation inhabituellement précoce du vortex polaire arctique pourrait favoriser des vagues de froid sévère en Europe de l'Ouest cet hiver.",
+          "tab": "ecologie",
+          "title": "Vortex polaire : une perturbation précoce pourrait amener un hiver très froid",
+          "url": "https://reporterre.net/Vortex-polaire-une-perturbation-inedite-qui-pourrait-rendre-l-hiver-glacial"
+        },
+        {
+          "publishedAt": "2026-12-01T00:54:00+01:00",
+          "source": "Belga via La DH",
+          "summary": "Le service météorologique américain prévoit jusqu'à environ 10 cm de pluie en 24 heures sur la côte sud de la Californie. Les zones brûlées par les incendies de janvier 2025 sont les plus exposées aux coulées de boue.",
+          "tab": "ecologie",
+          "title": "Los Angeles se prépare à une tempête et à des inondations potentiellement mortelles",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/01/intemperies-los-angeles-se-prepare-a-une-violente-tempete-et-sattend-a-des-inondations-ZYIEJMZJQRECBPQTEOFAX3BTQQ/"
+        },
+        {
+          "publishedAt": "2026-11-30T08:00:00+01:00",
+          "source": "Reporterre",
+          "summary": "Des militants se sont rendus sur la réserve de substitution, qui pourrait être remplie cet hiver, pour signifier qu'ils sont prêts à se mobiliser de nouveau.",
+          "tab": "ecologie",
+          "title": "Sainte-Soline : la perspective d'un remplissage de la mégabassine remobilise ses opposants",
+          "url": "https://reporterre.net/C-est-de-la-provocation-la-megabassine-de-Sainte-Soline-pourrait-etre-remplie-cet-hiver"
+        },
+        {
+          "publishedAt": "2026-11-30T10:00:00+01:00",
+          "source": "Reporterre",
+          "summary": "Un manifeste porté par plus de 140 associations et 300 scientifiques avance douze mesures pour une alimentation plus saine et plus écologique, à destination des candidats à la présidentielle 2027.",
+          "tab": "ecologie",
+          "title": "Alimentation : 140 associations et 300 scientifiques publient 12 propositions",
+          "url": "https://reporterre.net/12-propositions-concretes-pour-une-alimentation-plus-saine-et-plus-ecologique"
+        },
+        {
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihlNUzjWAY_QykmrTP0aDu2ATGVPIg-xBZzyBdYqfRqARShZdL0-GpGlmj8KKNHQ-l6Yhzy1UEciyX1cGQYpYUx0soXN37ICfPhH7-TDrlLQHoI0bCKZ9YaLBvWbhlYvjtNpO7EHLHWx9upzVovS5zGXgLdbXumvGsAris9utNvZQUh0zBXRCVbQ8o-e-J/s1600/CyberStrikeAI.jpg",
+          "publishedAt": "2026-11-30T12:00:00+01:00",
+          "source": "The Hacker News",
+          "summary": "Le spécialiste chinois a supprimé la version open source de cette plateforme de test d'intrusion par IA, utilisée comme outil de commande dans des intrusions selon Wiz et Kaspersky. Des copies du projet, qui comptait plus de 1 300 forks, restent en ligne.",
+          "tab": "tech",
+          "title": "ThreatBook retire l'outil CyberStrikeAI, détourné par des pirates",
+          "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
+        },
+        {
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg4VFZs-B9AodfkZcWrIXqMNzrAymUhBpV3_ISWPWd0DF987B-zgYMRnQntmomihCcD4qSHByTi0hLNNeD8dlgodjol7ouXK-HWFIZET3JlspWuD5bY-n6toeptVq19M31V-ZtBeEI47On913GJOjLHvEpmzxcqHCnWfTUFvaq1fM651ezkqp0O6V-ppI/s1600/easydns.jpg",
+          "publishedAt": "2026-11-30T14:00:00+01:00",
+          "source": "The Hacker News",
+          "summary": "Le registraire canadien a détecté une connexion non autorisée à son compte AWS, exposant les clés AWS stockées par des clients, leurs coordonnées et des empreintes de mots de passe easyMail non salées. Les clients sont invités à changer leurs clés et mots de passe.",
+          "tab": "tech",
+          "title": "easyDNS piraté : des clés AWS de clients exposées et utilisées",
+          "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
+        },
+        {
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdXD_6WFJuQRa-JsiOMUM5sTWr6pK5VGRLdNfvn3leJlrHqI04TAgHA2Y6SuCVKVrGy-rTe83tiaNHAYqfdjjtg6bdHg6e17LIrBqO0ff3nSX3ZHvAYO0msokLYC4neEAO-NWHpoiUUwJkxVdz4JvE1s6uTEd8vmf9Kpesn9DTil5gwMZ8L8LS1jMBnNBH/s1600/android-trojan.jpg",
+          "publishedAt": "2026-11-30T10:00:00+01:00",
+          "source": "The Hacker News",
+          "summary": "Selon CloudSEK, le kit Godfather Tech usurpe des applications bancaires dans 56 pays et territoires. Il envoie les SMS des victimes à un modèle de langage pour estimer leur situation financière et prioriser les cibles.",
+          "tab": "tech",
+          "title": "Android : un malware imite 182 banques et utilise l'IA pour cibler les plus riches",
+          "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
+        },
+        {
+          "image": "https://www.publicsenat.fr/app/uploads/2026/11/Banque-dimages-du-Senat-Wlad-Simitch-Capa-Pictures-178-1200x630.jpg",
+          "publishedAt": "2026-11-30T15:00:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Proposée par la sénatrice centriste Nathalie Goulet, elle examinera les attaques et fuites de données des trois dernières années, la dépendance aux prestataires américains et les moyens de l'ANSSI. Rapport attendu au printemps 2027.",
+          "tab": "tech",
+          "title": "Cyberattaques : le Sénat lance une commission d'enquête sur la souveraineté numérique",
+          "url": "https://www.publicsenat.fr/actualites/politique/cyberattaques-le-senat-lance-une-commission-denquete-pour-defendre-la-souverainete-numerique-francaise"
+        },
+        {
+          "image": "https://meduza.io/imgly/share/1796018472/en/news/2026/11/30/durov-says-spain-is-investigating-telegram-over-an-alleged-breach-of-eu-data-protection-rules",
+          "publishedAt": "2026-11-30T07:01:00+01:00",
+          "source": "Meduza (média russe indépendant en exil)",
+          "summary": "Le régulateur espagnol s'intéresserait à un message envoyé en février aux utilisateurs pour critiquer les projets de régulation du gouvernement Sánchez. Durov répond que le RGPD protège la vie privée, pas les responsables politiques.",
+          "tab": "tech",
+          "title": "Espagne : Telegram visé par une enquête au titre du RGPD, selon Pavel Durov",
+          "url": "https://meduza.io/en/news/2026/11/30/durov-says-spain-is-investigating-telegram-over-an-alleged-breach-of-eu-data-protection-rules"
+        },
+        {
+          "publishedAt": "2026-12-01T06:00:00+01:00",
+          "source": "Smithsonian's National Zoo",
+          "summary": "Les poussins éclosent avec un duvet blanc-gris et mettent plusieurs années à prendre leur couleur. Le rose vient des pigments caroténoïdes contenus dans les algues et les crevettes qu'ils mangent.",
+          "tab": "savoir",
+          "title": "Les flamants roses naissent gris et deviennent roses grâce à leur nourriture",
+          "url": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts"
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "items": [
