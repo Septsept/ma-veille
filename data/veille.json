@@ -1,8 +1,386 @@
 {
-  "lastRun": "2026-12-02T06:54:43+01:00",
+  "lastRun": "2026-12-03T06:57:00+01:00",
   "nextRun": "demain vers 6 h 45",
   "note": "Mediapart, L'Humanité, So Foot et Alternatives Économiques ne sont pas lisibles par la veille automatique : leurs sujets peuvent apparaître via d'autres médias.",
   "days": [
+    {
+      "date": "2026-12-03",
+      "items": [
+        {
+          "image": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/Movistar_KOI_2027_roster_463073d89b.jpg",
+          "publishedAt": "2026-12-01T20:42:00+01:00",
+          "source": "Strafe Esports",
+          "summary": "Movistar KOI a officialisé son effectif 2027 : BrokenBlade, Elyoya, Jojopyun, Carzzy et Alvaro. Carzzy revient pour un troisième passage après trois ans chez Vitality, et Movistar prolonge son parrainage jusqu'à fin 2029.",
+          "tab": "esport",
+          "title": "LEC 2027 : Movistar KOI recrute BrokenBlade et Carzzy",
+          "url": "https://www.strafe.com/news/read/movistar-koi-signs-broken-blade-and-carzzy-for-the-2027-lec-season/"
+        },
+        {
+          "image": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/Core_JJ_and_Yeon_join_Cloud9_35ee977736.jpg",
+          "publishedAt": "2026-12-01T21:49:00+01:00",
+          "source": "Strafe Esports",
+          "summary": "Cloud9 présente un effectif composé de Frog au top, Blaber à la jungle, Loki au milieu, Yeon en bot et CoreJJ au support. L'équipe s'était séparée de Thanatos, Tactical et Vulcan fin novembre.",
+          "tab": "esport",
+          "title": "LCS 2027 : CoreJJ, Yeon et Frog rejoignent Cloud9",
+          "url": "https://www.strafe.com/news/read/corejj-yeon-and-frog-join-cloud9-for-the-2027-lcs-season/"
+        },
+        {
+          "image": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/Shopify_Rebellion_lcs_2027_a6d63902f9.jpg",
+          "publishedAt": "2026-12-02T23:40:00+01:00",
+          "source": "Strafe Esports",
+          "summary": "Shopify Rebellion aligne Clear (venu de BNK FEARX), Gryffinn, Quad et Massu (tous trois issus de FlyQuest) et Vulcan (ex-Cloud9). Reapered prend la place d'entraîneur principal.",
+          "tab": "esport",
+          "title": "LCS 2027 : Shopify Rebellion repart avec un effectif entièrement nouveau",
+          "url": "https://www.strafe.com/news/read/shopify-rebellion-unveils-entirely-new-roster-for-lcs-2027/"
+        },
+        {
+          "image": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/Old_Gold_Ivern_skin_c28c96135e.jpg",
+          "publishedAt": "2026-12-02T11:32:00+01:00",
+          "source": "Strafe Esports",
+          "summary": "Riot prévoit des renforcements pour Akshan et Neeko, une baisse des dégâts de Kai'Sa en version puissance, et des retouches pour rendre Ivern viable en puissance. Le Gantelet de givre passe de 15 à 20 points d'accélération de compétence.",
+          "tab": "esport",
+          "title": "League of Legends : le patch 26.24, dernier de l'année, attendu le 9 décembre",
+          "url": "https://www.strafe.com/news/read/lol-patch-26-24-preview-akshan-buffs-ivern-build-changes-and-kai-sa-ap-nerfs/"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lamineyamalraphinha2.jpg",
+          "publishedAt": "2026-12-02T23:28:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Raphinha sur penalty puis Lamine Yamal ont donné l'avantage au Barça avant la réduction du score de Jonathan David (88e). Le Barça compte six points d'avance sur le Real, mais Yamal est sorti à la 62e minute en se tenant l'arrière de la cuisse.",
+          "tab": "football",
+          "title": "Liga : le Barça bat l'Atlético 2-1, Lamine Yamal sort blessé",
+          "url": "https://www.footmercato.net/a1316486129804586091-liga-le-fc-barcelone-remporte-son-choc-contre-latletico-de-madrid"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine502399-1920x1080.jpg",
+          "publishedAt": "2026-12-02T20:53:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Camavinga, Rüdiger, Arda Güler sur coup franc direct puis Vinicius Jr ont marqué en seconde période. Les Madrilènes se relancent après leur défaite 2-1 contre Alavés.",
+          "tab": "football",
+          "title": "Liga : le Real Madrid s'impose 4-0 sur la pelouse de la Real Sociedad",
+          "url": "https://www.footmercato.net/a2949530068286649722-liga-le-real-madrid-ecrase-la-sociedad-avec-un-vinicius-jr-buteur"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mu-6b1097ac7e53e.jpg",
+          "publishedAt": "2026-12-02T23:15:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Arsenal a concédé l'égalisation à la 88e minute (1-1), ce qui permet à Manchester City de revenir à quatre points. Manchester United, battu 2-1 par Newcastle (doublé de Barnes), reste 19e après une troisième défaite de suite.",
+          "tab": "football",
+          "title": "Premier League : Arsenal accroché à Brentford, Manchester United coule à Newcastle",
+          "url": "https://www.footmercato.net/a1026837677682555572-premier-league-newcastle-enfonce-manchester-united-brentford-contrarie-arsenal"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bradley.jpg",
+          "publishedAt": "2026-12-02T22:37:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Chelsea a renversé Crystal Palace 2-1 grâce à Colwill et Estevao après la 90e minute, et Barcola a donné la victoire à Liverpool contre Sunderland (2-1) à la 95e. Manchester City a battu Leeds 2-0.",
+          "tab": "football",
+          "title": "Premier League : Chelsea et Liverpool arrachent la victoire dans le temps additionnel",
+          "url": "https://www.footmercato.net/a5031864497658270443-premier-league-chelsea-arrache-une-victoire-inesperee-barcola-delivre-liverool"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/nkunku-6aca7bc0bcb78.jpg",
+          "publishedAt": "2026-12-02T20:56:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Le huitième de finale, à 3-3 après 90 minutes, s'est décidé sur un but de Nkunku à la 119e minute. Medina et Gruda ont tous deux été exclus.",
+          "tab": "football",
+          "title": "Coupe d'Allemagne : Leipzig élimine Leverkusen 5-4 après prolongation",
+          "url": "https://www.footmercato.net/a8503230933927079433-coupe-dallemagne-nkunku-offre-la-qualification-au-rb-leipzig-5-4-face-au-bayer"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine487309-1920x1080.jpg",
+          "publishedAt": "2026-12-02T22:09:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Le défenseur marocain du PSG a été sacré pour la deuxième année de suite lors de la cérémonie organisée à Lagos. Le Maroc est élu sélection de l'année devant le Sénégal et Yassine Bounou meilleur gardien africain.",
+          "tab": "football",
+          "title": "CAF Awards : Achraf Hakimi conserve son Ballon d'or africain",
+          "url": "https://www.footmercato.net/a8159204407217008637-caf-awards-2026-achraf-hakimi-remporte-encore-le-ballon-dor-africain"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/AFP__20261202__D99B8PT__v1__HighRes__France2027PoliticsElection_0.jpg?itok=MzPb-qqu",
+          "publishedAt": "2026-12-02T15:25:00+01:00",
+          "source": "LCP",
+          "summary": "En présentant 74 engagements et un livret programme, le candidat Renaissance a estimé qu'un mode de départage devait être choisi d'ici Noël. Sans primaire, il propose une réunion en janvier des candidats refusant à la fois le RN et LFI.",
+          "tab": "presidentielle",
+          "title": "Gabriel Attal fixe à Noël l'échéance pour départager la droite et le centre",
+          "url": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne"
+        },
+        {
+          "publishedAt": "2026-12-02T16:22:00+01:00",
+          "source": "Reporterre",
+          "summary": "Selon Reporterre, plus de 1 300 scientifiques appellent les médias à faire de l'écologie un thème central de la présidentielle 2027.",
+          "tab": "presidentielle",
+          "title": "Plus de 1 300 scientifiques demandent aux médias de placer l'écologie au cœur de la campagne",
+          "url": "https://reporterre.net/Plus-de-1-300-scientifiques-demandent-aux-medias-de-mettre-l-ecologie-au-coeur-de-la-presidentielle"
+        },
+        {
+          "publishedAt": "2026-12-02T07:10:00+01:00",
+          "source": "Reporterre",
+          "summary": "La France insoumise met en avant la création d'un service public chargé de réparer, réutiliser et recycler vêtements, emballages et objets, selon Reporterre.",
+          "tab": "presidentielle",
+          "title": "Programme : LFI propose un service public du réemploi",
+          "url": "https://reporterre.net/Vetements-emballages-objets-LFI-propose-un-service-public-du-reemploi-pour-reduire-le"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-08/AFP__20260829__C6T89XE__v1__HighRes__FrancePoliticsGovernmentEconomy.jpg?itok=NaeJxX7P",
+          "publishedAt": "2026-12-02T09:02:00+01:00",
+          "source": "LCP, AFP via La DH",
+          "summary": "Le Premier ministre veut faire adopter le budget de l'État et celui de la Sécurité sociale avant Noël, avec un objectif de déficit de 5 %. Il négocie d'abord avec le PS et le RN pour éviter une censure et a soumis au Conseil d'État une loi spéciale de secours.",
+          "tab": "lois",
+          "title": "Budgets 2027 : Lecornu prêt à recourir au 49.3",
+          "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-pret-a-recourir-au-493-446182"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-11/52909691774_d2ffb58754_k.jpg?itok=RLPEUJjc",
+          "publishedAt": "2026-12-03T00:45:00+01:00",
+          "source": "LCP",
+          "summary": "Députés et sénateurs se sont partagés à 7 voix contre 7 dans la nuit sur le projet de loi de relance du logement, qui vise 400 000 constructions par an. Le blocage porte sur un droit de veto encadré des maires sur les attributions de logements sociaux ; le texte repartira en nouvelle lecture après le budget.",
+          "tab": "lois",
+          "title": "Logement : échec de la commission mixte paritaire",
+          "url": "https://lcp.fr/actualites/logement-echec-de-la-reunion-de-conciliation-entre-deputes-et-senateurs-quel-avenir-pour"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-11/Illustration%20chien%20et%20chat%20-%20AFP.jpg?itok=Z0kc9hjU",
+          "publishedAt": "2026-12-02T10:10:00+01:00",
+          "source": "LCP",
+          "summary": "La proposition de loi d'Ian Boucard a été adoptée par 160 voix contre 1, avec des amendes de 3 000 à 15 000 euros pour les exposants. Le texte doit maintenant être examiné par le Sénat.",
+          "tab": "lois",
+          "title": "Les députés interdisent la vente de chiens et de chats dans les foires et salons",
+          "url": "https://lcp.fr/actualites/apres-les-animaleries-les-deputes-interdisent-la-vente-de-chiens-et-de-chats-dans-les"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/gettyimages-2307285295-612x612_20261203-022651_20261203-022818.jpg",
+          "publishedAt": "2026-12-03T03:29:00+01:00",
+          "source": "Kyiv Independent, AFP via La DH",
+          "summary": "Réunis à Bruxelles, les ministres des Affaires étrangères de l'Otan ont discuté de la proposition polonaise d'intercepter missiles et drones russes avant qu'ils n'atteignent l'espace aérien allié. Marco Rubio la juge acceptable si elle est coordonnée avec Kiev, mais Mark Rutte reconnaît l'absence de consensus.",
+          "tab": "international",
+          "title": "Otan : Rubio ouvert à l'idée polonaise d'abattre des missiles russes au-dessus de l'Ukraine",
+          "url": "https://kyivindependent.com/i-dont-see-why-that-would-be-controversial-rubio-signals-openness-to-intercepting-russian-missiles-over-ukraine/"
+        },
+        {
+          "publishedAt": "2026-12-02T21:15:00+01:00",
+          "source": "Belga via La DH",
+          "summary": "Une décision présidentielle publiée au Federal Register rend la Syrie éligible à l'aide militaire et aux équipements de défense américains. Washington poursuit ainsi sa normalisation avec le pouvoir d'Ahmad al-Chareh.",
+          "tab": "international",
+          "title": "Trump autorise l'aide militaire américaine à la Syrie",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/02/trump-autorise-laide-militaire-americaine-a-la-syrie-EYNAIFV4INDN3LSRK6HZH6XGAM/"
+        },
+        {
+          "publishedAt": "2026-12-02T18:07:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "La Chambre des représentants a voté le texte par 419 voix contre 4, puis le Sénat à l'unanimité. Il permettrait aux victimes, aux juges et aux parlementaires de poursuivre le ministère de la Justice en cas d'obstruction ; Donald Trump n'a pas dit s'il le signerait.",
+          "tab": "international",
+          "title": "Affaire Epstein : le Congrès adopte une nouvelle loi pour forcer la publication des documents",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/02/affaire-epstein-le-congres-americain-adopte-une-nouvelle-loi-pour-forcer-la-publication-de-documents-M2OSK4BSVFCR3P45J5Y4A4OIIA/"
+        },
+        {
+          "publishedAt": "2026-12-03T00:45:00+01:00",
+          "source": "Belga via La DH",
+          "summary": "Naftali Bennett refuse de soutenir un gouvernement minoritaire appuyé sur la Liste unifiée, principal parti arabe. Gadi Eisenkot dispose de 48 sièges sur 120 et vise 63 sièges avec les ultra-orthodoxes de Judaïsme unifié de la Torah et le parti Raam.",
+          "tab": "international",
+          "tag": "Suivi",
+          "title": "Israël : Eisenkot maintient son projet de coalition malgré le refus de Bennett",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/03/elections-legislatives-en-israel-eisenkot-determine-a-former-un-nouveau-gouvernement-malgre-les-divisions-dans-son-camp-7AOZCGL4IRGRXAZ7JUOWMCE2MQ/"
+        },
+        {
+          "publishedAt": "2026-12-02T17:47:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "Trois jours après la défaite du PSOE aux législatives, un rapport transmis au juge Santiago Pedraz évoque un rôle du Premier ministre sortant dans une opération visant à entraver des enquêtes touchant ses proches. Pedro Sánchez dénonce des accusations fausses.",
+          "tab": "international",
+          "title": "Espagne : la Guardia Civil demande une enquête visant Pedro Sánchez",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/02/espagne-pedro-sanchez-rattrape-par-une-enquete-sur-le-parti-socialiste-M3PXO6SWXNGG3AYWYG3JYLUJIE/"
+        },
+        {
+          "publishedAt": "2026-12-02T21:04:00+01:00",
+          "source": "Belga via La DH, Iran International",
+          "summary": "Ancien conseiller de Bachar al-Assad, il est soupçonné de complicité de crimes contre l'humanité et de crimes de guerre. Arrêté à Beyrouth le 18 novembre, il a été livré par le Liban et placé sous mandat d'arrêt à son arrivée à Roissy.",
+          "tab": "international",
+          "title": "Attaques chimiques en Syrie : l'ex-général Bassam al-Hassan remis à la France",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/02/conflit-en-syrie-attaques-chimiques-en-syrie-lex-general-al-hassan-place-en-retention-en-france-QS7HVEPUWJGSFJ6SZSXPBRJQ7A/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-02_18-59-51_20261202-170008.jpg",
+          "publishedAt": "2026-12-02T20:06:00+01:00",
+          "source": "AFP via La DH, Kyiv Independent",
+          "summary": "Selon le ministère ukrainien de l'Intérieur, les frappes de mercredi ont fait au moins 24 morts et plus de 90 blessés, dont 10 morts à Kiev visée en journée par des drones à réaction, 6 à la gare routière de Kharkiv et 4 à Zaporijia. L'ambassade d'Allemagne à Kiev a été endommagée.",
+          "tab": "guerres",
+          "title": "Ukraine : au moins 24 morts dans des frappes russes, l'ambassade d'Allemagne touchée",
+          "url": "https://kyivindependent.com/ukraine-war-latest-10-killed-in-kyiv-as-russia-launches-35-jet-powered-drones-in-daytime-attack/"
+        },
+        {
+          "image": "https://meduza.io/imgly/share/1796195493/en/news/2026/12/02/drone-attack-burns-down-preschool-in-russia-s-tambov-region",
+          "publishedAt": "2026-12-02T05:11:00+01:00",
+          "source": "Meduza",
+          "summary": "Plus de 60 drones ukrainiens ont visé la région de Tambov, où une crèche de Kotovsk a brûlé ; des chaînes ukrainiennes évoquent une frappe sur la poudrerie locale, non confirmée. Le maire de Moscou fait état de 412 drones lancés vers la région de la capitale. Meduza est un média russe indépendant en exil.",
+          "tab": "guerres",
+          "title": "Russie : une crèche détruite par des drones dans la région de Tambov, 412 drones vers Moscou",
+          "url": "https://meduza.io/en/news/2026/12/02/drone-attack-burns-down-preschool-in-russia-s-tambov-region"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2270871091_20261203-003109_20261203-003112.jpg",
+          "publishedAt": "2026-12-03T01:55:00+01:00",
+          "source": "Kyiv Independent",
+          "summary": "La diplomatie russe affirme que les drones marins de l'attaque du 22 novembre au large de la Libye ont été lancés depuis l'Albanie et a convoqué les ambassadeurs albanais et libyen. Tirana dément toute implication.",
+          "tab": "guerres",
+          "title": "Moscou accuse l'Ukraine d'avoir attaqué ses navires depuis des ports albanais",
+          "url": "https://kyivindependent.com/russia-claims-ukraine-attacked-ships-from-albanian-ports-summons-ambassadors/"
+        },
+        {
+          "publishedAt": "2026-12-02T17:27:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "Le Hamas fait état de plus de 20 000 tentes inondées depuis mardi soir. Selon l'ONU, environ 1,4 million des 2,1 millions d'habitants vivent sous des tentes ou dans des abris de fortune, tandis qu'Israël affirme avoir laissé entrer plus de 103 000 tentes.",
+          "tab": "guerres",
+          "title": "Gaza : plus de 20 000 tentes de déplacés inondées par les pluies",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/02/gaza-plus-de-20000-tentes-de-deplaces-inondees-apres-des-pluies-selon-le-hamas-GWYDQZBXUBBQFAYFPUUNPWZ4BA/"
+        },
+        {
+          "image": "https://i.iranintl.com/images/rdk9umy0/production/db9cf8c5ee6601f34a26517fa65baf20dcd3b38f-1200x800.jpg?rect=0,85,1200,630&w=1200&h=630&q=66&fit=max&auto=format",
+          "publishedAt": "2026-12-02T11:37:00+01:00",
+          "source": "Iran International",
+          "summary": "Le Trésor américain affirme qu'aucune cargaison de pétrole iranien n'a été chargée depuis le 25 août, au terme de 100 jours d'une campagne de sanctions visant plus de 280 cibles. Iran International est un média d'opposition au pouvoir iranien.",
+          "tab": "guerres",
+          "title": "Blocus américain : l'Iran n'a chargé aucun pétrole depuis fin août, selon le Trésor",
+          "url": "https://www.iranintl.com/en/202612026707"
+        },
+        {
+          "publishedAt": "2026-12-02T23:14:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "Le Dow Jones a gagné 0,63 %, tandis que le S&P 500 a cédé 0,04 % et le Nasdaq 0,45 %. Nvidia a reculé de plus de 3 %, SanDisk et Intel de plus de 4 %.",
+          "tab": "economie",
+          "title": "Wall Street : le rebond de la tech s'essouffle après l'audition de Jensen Huang",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/02/le-rebond-des-valeurs-technologiques-sessouffle-a-wall-street-apres-laudition-de-huang-AP77ZNX5YZG6BDUHNUC5I652LY/"
+        },
+        {
+          "image": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01268366_000005-1200x630.jpg",
+          "publishedAt": "2026-12-01T18:29:00+01:00",
+          "source": "Public Sénat",
+          "summary": "En 2024, 8,8 % de la population de France métropolitaine vivait sous le seuil de pauvreté, soit environ 5,6 millions de personnes. La part des personnes pauvres au moins quatre années de suite est passée de 4,3 % à 7,2 % en une décennie.",
+          "tab": "economie",
+          "title": "Pauvreté : un niveau record depuis 1996, selon l'Observatoire des inégalités",
+          "url": "https://www.publicsenat.fr/actualites/societe/la-pauvrete-atteint-un-niveau-record-depuis-1996-alerte-anne-brunner-directrice-des-etudes-de-lobservatoire-des-inegalites"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2238913641_20261202-222625_20261202-222701.jpg",
+          "publishedAt": "2026-12-02T23:55:00+01:00",
+          "source": "Kyiv Independent",
+          "summary": "Les recettes accusent un manque de 85,1 milliards de hryvnias par rapport à l'objectif 2026, selon la présidente de la commission du budget de la Rada. Les recettes fiscales sont inférieures de plus de 144 milliards de hryvnias aux prévisions sur onze mois, en raison des destructions russes.",
+          "tab": "economie",
+          "title": "Ukraine : un trou de 1,9 milliard de dollars dans les recettes budgétaires",
+          "url": "https://kyivindependent.com/ukraine-faces-1-9-billion-shortfall-as-russian-destruction-hammers-infrastructure/"
+        },
+        {
+          "publishedAt": "2026-12-03T02:44:00+01:00",
+          "source": "Belga via La DH",
+          "summary": "Des fissures du catalyseur peuvent laisser entrer du monoxyde de carbone dans l'habitacle des Escape 2020-2022 et Bronco 2021-2024. Ford a été informé de deux décès potentiellement liés et espère une réparation d'ici août 2027.",
+          "tab": "economie",
+          "title": "Ford rappelle environ 704 000 véhicules aux États-Unis pour un risque d'intoxication",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/03/ford-rappelle-700000-vehicules-aux-etats-unis-pour-un-risque-dintoxication-au-co-VWB4J5Y27VHE5E43WRK5HKWT7E/"
+        },
+        {
+          "image": "https://meduza.io/imgly/share/1796169782/en/news/2026/12/02/russia-launches-legal-crypto-trading-on-an-exchange-but-usdt-sees-no-trades-on-the-first-day",
+          "publishedAt": "2026-12-01T22:03:00+01:00",
+          "source": "Meduza",
+          "summary": "Le bitcoin, l'ether et l'USDT sont échangeables sur une Bourse russe depuis le 1er décembre. Plus de 50 transactions ont porté sur le bitcoin et l'ether le premier jour, aucune sur l'USDT, soumis à une TVA de 22 %.",
+          "tab": "economie",
+          "title": "Russie : premiers échanges légaux de cryptomonnaies en Bourse",
+          "url": "https://meduza.io/en/news/2026/12/02/russia-launches-legal-crypto-trading-on-an-exchange-but-usdt-sees-no-trades-on-the-first-day"
+        },
+        {
+          "publishedAt": "2026-12-02T16:27:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "Selon les données préliminaires de Copernicus, novembre a été 2,05 °C plus chaud que l'ère préindustrielle, un record mensuel. Le 28 novembre a atteint +2,3 °C, et 2026 affiche en moyenne 1,57 °C de réchauffement après onze mois.",
+          "tab": "ecologie",
+          "title": "Climat : novembre 2026 dépasse pour la première fois 2 °C de réchauffement",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/02/climat-le-monde-sest-rechauffe-de-plus-de-2c-en-novembre-par-rapport-a-lere-preindustrielle-une-premiere-4GNQQ7ND7NHK3B4HLKMW2TV4EE/"
+        },
+        {
+          "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2023-03/Chooz_Nuclear_Power_Plant-9361.jpg?itok=-hecjPtr",
+          "publishedAt": "2026-12-02T16:45:00+01:00",
+          "source": "LCP, Vert, Reporterre",
+          "summary": "Ces réacteurs s'ajouteraient aux six EPR2 prévus à Penly, Gravelines et Bugey, chiffrés par EDF à 72,8 milliards d'euros aux conditions de 2020. Auditionnés à l'Assemblée, les acteurs de la filière ont défendu le projet face aux doutes de députés sur les coûts.",
+          "tab": "ecologie",
+          "title": "Nucléaire : Macron confirme huit EPR2 supplémentaires",
+          "url": "https://lcp.fr/actualites/strategique-pour-le-pays-les-acteurs-du-nucleaire-defendent-le-projet-de-construction"
+        },
+        {
+          "publishedAt": "2026-12-02T22:36:00+01:00",
+          "source": "Belga via La DH",
+          "summary": "Le WWF recense 940 espèces décrites entre 2015 et 2025 au Burundi, en Éthiopie, au Kenya, au Rwanda, en Tanzanie et en Ouganda, dont 607 invertébrés et 168 plantes et champignons. L'ONG pointe la déforestation, l'agriculture, la pollution et le changement climatique.",
+          "tab": "ecologie",
+          "title": "Afrique de l'Est : 940 nouvelles espèces décrites en dix ans, déjà menacées",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/02/plus-de-900-nouvelles-especes-recensees-entre-2015-et-2025-en-afrique-de-lest-W5BB4PDRYZEO5LDTZYTCTW2DCM/"
+        },
+        {
+          "publishedAt": "2026-12-03T06:01:00+01:00",
+          "source": "Reporterre",
+          "summary": "Reporterre enquête sur l'accumulation des batteries en fin de vie liée à l'électrification des usages, sans solution établie pour les traiter.",
+          "tab": "ecologie",
+          "title": "Électrification : les batteries usagées s'accumulent sans filière claire",
+          "url": "https://reporterre.net/Le-monde-s-electrifie-et-les-batteries-s-accumulent-sans-qu-on-sache-quoi-en-faire"
+        },
+        {
+          "publishedAt": "2026-12-02T21:27:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "Airbus, ASML, BMW, Ericsson, Mistral AI, Nokia, SAP et Siemens s'engagent sur des projets communs de calcul, de puces et de conception assistée par IA, lors d'un sommet à l'Élysée. La présidence avance un gain possible de 150 milliards d'euros de PIB par an à l'horizon 2030-2035.",
+          "tab": "tech",
+          "title": "Huit géants industriels européens s'allient sur l'IA",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/02/huit-geants-industriels-europeens-sengagent-sur-des-projets-pour-gagner-la-course-a-lia-TJT5MZHQR5FOREN3YHOY6UBQIY/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2026/05/Steam-1024x495.webp",
+          "publishedAt": "2026-12-01T12:15:00+01:00",
+          "source": "Next",
+          "summary": "Valve a reçu environ 8 760 soumissions en juin et a dû revoir son processus d'évaluation. L'éditeur promet des précisions début 2027 et vise une prochaine édition en juin.",
+          "tab": "tech",
+          "title": "Steam annule son Next Fest de février face à l'afflux de démos",
+          "url": "https://next.ink/271225/face-a-lafflux-de-demos-steam-annule-la-prochaine-edition-de-son-next-fest/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2026/07/Google-labyrinthe-1024x495.webp",
+          "publishedAt": "2026-12-01T08:24:00+01:00",
+          "source": "Next",
+          "summary": "Un nouveau réglage séparera l'historique de recherche, Maps, Shopping, Traduction et Actualités de l'utilisation de ces données pour entraîner l'IA générative. Il sera déployé dans le monde entier au cours des prochains mois.",
+          "tab": "tech",
+          "title": "Google permettra de garder son historique sans entraîner son IA",
+          "url": "https://next.ink/271090/google-va-finalement-permettre-de-garder-son-historique-de-recherche-sans-entrainer-son-ia/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2026/05/Russia-max-1024x495.webp",
+          "publishedAt": "2026-12-01T09:55:00+01:00",
+          "source": "Next",
+          "summary": "Le Bureau of Industry and Security invoque des risques inacceptables et impose à l'opérateur londonien de cesser ses services américains au 1er janvier 2027. RETN conteste et annonce des recours.",
+          "tab": "tech",
+          "title": "Les États-Unis ordonnent à l'opérateur RETN de retirer ses équipements",
+          "url": "https://next.ink/271036/les-etats-unis-ordonnent-a-loperateur-retn-de-debrancher-ses-equipements-reseaux/"
+        },
+        {
+          "image": "https://meduza.io/imgly/share/1796169249/en/news/2026/12/02/russia-could-soon-make-some-blocked-websites-disappear-worldwide-not-just-inside-the-country",
+          "publishedAt": "2026-12-01T21:54:00+01:00",
+          "source": "Meduza",
+          "summary": "Le ministère russe du Numérique veut obliger les registraires à suspendre sans délai des domaines .ru, .рф et .su sur ordre des autorités, y compris pour des sites déjà bloqués en Russie. Une simple suspension rendrait ces sites invisibles aussi hors du pays.",
+          "tab": "tech",
+          "title": "Russie : un projet pour suspendre des domaines .ru et les rendre inaccessibles à l'étranger",
+          "url": "https://meduza.io/en/news/2026/12/02/russia-could-soon-make-some-blocked-websites-disappear-worldwide-not-just-inside-the-country"
+        },
+        {
+          "image": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/Twitch_Banner_75b5e78cd4.jpg",
+          "publishedAt": "2026-12-02T22:20:00+01:00",
+          "source": "Strafe Esports",
+          "summary": "À la tête de la plateforme depuis mars 2023, il restera en poste jusqu'à la nomination d'un successeur, non encore désigné. Son mandat a été marqué par des centaines de licenciements.",
+          "tab": "tech",
+          "title": "Twitch : le PDG Dan Clancy annonce son départ",
+          "url": "https://www.strafe.com/news/read/twitch-ceo-dan-clancy-announces-departure-after-nearly-four-years/"
+        },
+        {
+          "publishedAt": "2026-12-03T06:57:00+01:00",
+          "source": "Wikipédia",
+          "summary": "La partie rouge et charnue de la fraise est un réceptacle floral, ce qu'on appelle un faux-fruit. Les vrais fruits sont les petits grains à sa surface, des akènes contenant chacun une graine.",
+          "tab": "savoir",
+          "title": "La fraise n'est pas un vrai fruit au sens botanique",
+          "url": "https://fr.wikipedia.org/wiki/Fraise_(fruit)"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "items": [
