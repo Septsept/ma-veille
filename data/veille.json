@@ -1,8 +1,332 @@
 {
-  "lastRun": "2026-12-03T06:57:00+01:00",
+  "lastRun": "2026-12-04T06:53:32+01:00",
   "nextRun": "demain vers 6 h 45",
   "note": "Mediapart, L'Humanité, So Foot et Alternatives Économiques ne sont pas lisibles par la veille automatique : leurs sujets peuvent apparaître via d'autres médias.",
   "days": [
+    {
+      "date": "2026-12-04",
+      "items": [
+        {
+          "image": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/ghost_lck_lol_f90583d623.jpg",
+          "publishedAt": "2026-12-03T12:00:00+01:00",
+          "source": "Strafe Esports",
+          "summary": "L'ancien tireur de DAMWON Gaming, sacré aux Worlds 2020 puis deux fois en LCK en 2021, met fin à sa carrière à 27 ans dans une vidéo publiée par KT Rolster. Il souhaite désormais intégrer un staff d'entraîneurs.",
+          "tab": "esport",
+          "title": "League of Legends : Ghost, champion du monde 2020, prend sa retraite",
+          "url": "https://www.strafe.com/news/read/2020-lol-world-champion-ghost-announces-retirement/"
+        },
+        {
+          "image": "https://strafe-uploads-prod.s3.us-east-1.amazonaws.com/faker_chovy_lck_lol_df8f5518e3.jpg",
+          "publishedAt": "2026-12-03T12:00:00+01:00",
+          "source": "Strafe Esports",
+          "summary": "La KeSPA a dévoilé 19 nommés, dont 13 joueurs de League of Legends et deux de Valorant. Le public désigne six lauréats, trois au maximum par jeu, jusqu'au 7 décembre ; la cérémonie aura lieu à Séoul le 15 décembre.",
+          "tab": "esport",
+          "title": "Hall of Fame de l'esport coréen : Faker, Chovy et Zeus parmi les 19 nommés",
+          "url": "https://www.strafe.com/news/read/faker-chovy-and-zeus-nominated-for-south-koreas-esports-hall-of-fame-stars-award/"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten218782-1920x1080.jpg",
+          "publishedAt": "2026-12-03T14:56:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Le club a annoncé une lésion mineure aux ischio-jambiers droits après sa sortie contre l'Atlético. Yamal manquera notamment le déplacement à Manchester City en Ligue des champions le 8 décembre.",
+          "tab": "football",
+          "tag": "Suivi",
+          "title": "Barça : Lamine Yamal absent jusqu'après la trêve de Noël",
+          "url": "https://www.footmercato.net/a2356313319612588923-le-barca-annonce-que-lamine-yamal-sera-absent-pendant-plusieurs-semaines"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/euro-2028.jpg",
+          "publishedAt": "2026-12-03T13:01:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Le tirage au sort des qualifications a lieu le 6 décembre à Belfast, avec 12 groupes. La France est dans le chapeau 1 ; la taille de son groupe dépendra de son quart de finale de Ligue des nations contre l'Espagne.",
+          "tab": "football",
+          "title": "Euro 2028 : la France tête de série avant le tirage des éliminatoires dimanche",
+          "url": "https://www.footmercato.net/a7787470048126128404-tirage-au-sort-de-leuro-2028-ce-qui-attend-lequipe-de-france"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/xnaphotosthree173492-1920x1080.jpg",
+          "publishedAt": "2026-12-03T22:54:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "La Juventus s'est imposée 2-1 jeudi soir, Randal Kolo Muani marquant le but décisif sur penalty juste avant la pause. Elle affrontera en quarts le vainqueur de Roma-Hellas Vérone.",
+          "tab": "football",
+          "title": "Coupe d'Italie : la Juventus en quarts grâce à un penalty de Kolo Muani",
+          "url": "https://www.footmercato.net/a2859406785697811206-coupe-ditalie-randal-kolo-muani-qualifie-la-juventus-en-1-4-de-finale"
+        },
+        {
+          "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/roberto-de-zerbi-2627.jpg",
+          "publishedAt": "2026-12-03T22:51:00+01:00",
+          "source": "Foot Mercato",
+          "summary": "Fulham a ouvert le score par Muniz avant l'égalisation de Lucas Bergvall à l'heure de jeu. Tottenham reste 8e et Fulham 16e après la 13e journée.",
+          "tab": "football",
+          "title": "Premier League : Tottenham et Fulham se quittent sur un nul 1-1",
+          "url": "https://www.footmercato.net/a1054629091054081574-premier-league-tottenham-et-fulham-se-neutralisent-dans-le-derby-londonien"
+        },
+        {
+          "image": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01313628_000043-scaled.jpg",
+          "publishedAt": "2026-12-03T10:18:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Le maire socialiste de Saint-Ouen, candidat depuis juin, renonce faute de décollage dans les sondages et assure n'avoir rien négocié. Il participera au meeting de Glucksmann dimanche et appelle d'autres figures sociales-démocrates à le rejoindre.",
+          "tab": "presidentielle",
+          "title": "Karim Bouamrane retire sa candidature et rallie Raphaël Glucksmann",
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-rallie-raphael-glucksmann"
+        },
+        {
+          "image": "https://img.youtube.com/vi/DgZSgRmYxFE/maxresdefault.jpg",
+          "publishedAt": "2026-12-03T09:55:00+01:00",
+          "source": "Public Sénat",
+          "summary": "La présidente d'Occitanie estime que l'accord conclu le 30 novembre, qui réserve 95 circonscriptions aux Écologistes et prévoit une sortie progressive de l'Otan, sert surtout à garantir des sièges. Elle soutient Raphaël Glucksmann et refuse de commenter une éventuelle candidature de François Hollande.",
+          "tab": "presidentielle",
+          "title": "Accord LFI-Écologistes : Carole Delga dénonce un renoncement européen",
+          "url": "https://www.publicsenat.fr/actualites/politique/accord-lfi-ecologistes-cest-un-renoncement-de-lideal-europeen-pour-les-ecologistes-juge-carole-delga"
+        },
+        {
+          "image": "https://img.youtube.com/vi/WGtDo2o7soc/maxresdefault.jpg",
+          "publishedAt": "2026-12-02T21:54:00+01:00",
+          "source": "Public Sénat",
+          "summary": "Les crédits de la mission relations avec les collectivités augmentent de 333 millions d'euros, une hausse jugée trompeuse par le rapporteur LR. Les sénateurs ont ajouté 150 millions contre les cyberattaques visant les collectivités.",
+          "tab": "lois",
+          "title": "Budget 2027 : le Sénat adopte 4,1 milliards d'euros pour les collectivités",
+          "url": "https://www.publicsenat.fr/actualites/parlementaire/budget-2027-le-senat-adopte-des-credits-en-hausse-de-333-millions-deuros-pour-les-collectivites-territoriales-une-dynamique-trompeuse-alerte-le-rapporteur"
+        },
+        {
+          "image": "https://img.youtube.com/vi/Z8hCDe_7i38/maxresdefault.jpg",
+          "publishedAt": "2026-12-02T16:31:00+01:00",
+          "source": "Public Sénat",
+          "summary": "L'amendement LR, identique à un amendement RN, a été adopté par 215 voix contre 130 malgré l'opposition du gouvernement. Celui-ci invoquait le renouvellement des titres et les besoins en cybersécurité après l'attaque d'avril 2026.",
+          "tab": "lois",
+          "title": "Passeports et cartes grises : le Sénat retire 29,5 millions d'euros à l'ANTS",
+          "url": "https://www.publicsenat.fr/actualites/parlementaire/passeports-cartes-grises-malgre-lopposition-du-gouvernement-le-senat-vote-une-baisse-de-295-millions-deuros-des-credits-de-lagence-des-titres-securises"
+        },
+        {
+          "image": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01250719_000010-1200x630.jpg",
+          "publishedAt": "2026-12-03T17:37:00+01:00",
+          "source": "Public Sénat",
+          "summary": "La commission des affaires européennes du Sénat a présenté une proposition de résolution sur le projet européen Kids Act, avec une vingtaine de recommandations. Elle prône la sécurité dès la conception des plateformes et une vérification d'âge certifiée et respectueuse de la vie privée.",
+          "tab": "lois",
+          "title": "Mineurs en ligne : les sénateurs proposent une protection graduée plutôt qu'un seuil à 15 ans",
+          "url": "https://www.publicsenat.fr/actualites/parlementaire/protection-des-mineurs-en-ligne-les-senateurs-defendent-une-regulation-europeenne-graduee-plutot-quune-interdiction-a-15-ans"
+        },
+        {
+          "publishedAt": "2026-12-03T13:17:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "Arrivé en tête des législatives avec 132 sièges, le Parti populaire d'Alberto Núñez Feijóo négocie avec Vox (52 sièges), soit 184 sièges au-delà de la majorité absolue de 176. Une entrée de l'extrême droite au gouvernement serait une première depuis la mort de Franco.",
+          "tab": "international",
+          "title": "Espagne : le PP et Vox ouvrent des négociations pour gouverner",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/03/espagne-droite-et-extreme-droite-entament-des-negociations-pour-former-un-gouvernement-W3IECBI7PBFSHOFR63WXV5KYRA/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2307840809_20261203-205416.jpg",
+          "publishedAt": "2026-12-03T21:57:00+01:00",
+          "source": "The Kyiv Independent",
+          "summary": "Selon le Wall Street Journal, Marco Rubio a dit aux diplomates de l'Otan que Moscou n'était pas sérieux dans les négociations, tout en promettant de poursuivre le dialogue. Une lettre de 38 parlementaires des deux partis demande à Trump de retirer l'émissaire Steve Witkoff des pourparlers.",
+          "tab": "international",
+          "title": "Ukraine : Rubio doute du sérieux russe, 38 élus réclament le départ de Witkoff",
+          "url": "https://kyivindependent.com/marco-rubio-casts-doubt-on-russian-seriousness-in-peace-talks-wsj-reports/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-1242332025_20261203-120345.jpg",
+          "publishedAt": "2026-12-03T13:13:00+01:00",
+          "source": "The Kyiv Independent",
+          "summary": "Les ministres de l'Intérieur des 27 veulent ramener la délivrance de visas aux Russes au minimum, avec plus de contrôles et une politique plus stricte pour le tourisme. Ces engagements ne sont pas juridiquement contraignants à ce stade ; 632 000 visas avaient été délivrés en 2025.",
+          "tab": "international",
+          "title": "L'UE s'accorde sur huit mesures pour réduire les visas Schengen des Russes",
+          "url": "https://kyivindependent.com/eu-agrees-on-8-steps-to-choke-off-schengen-visas-for-russians/"
+        },
+        {
+          "image": "https://meduza.io/imgly/share/1796283703/en/news/2026/12/03/moscow-accuses-u-s-of-obstructing-journalism-after-homeland-security-detained-a-reporter-for-russian-state-tv-s-channel-one",
+          "publishedAt": "2026-12-03T05:41:00+01:00",
+          "source": "Meduza",
+          "summary": "Mikhaïl Akintchenko, correspondant de Pervy Kanal, a été interpellé par des agents du département de la Sécurité intérieure, selon l'ambassade de Russie. Moscou réclame sa libération immédiate ; le motif n'a pas été communiqué.",
+          "tab": "international",
+          "title": "Un journaliste de la télévision d'État russe arrêté à Washington",
+          "url": "https://meduza.io/en/news/2026/12/03/moscow-accuses-u-s-of-obstructing-journalism-after-homeland-security-detained-a-reporter-for-russian-state-tv-s-channel-one"
+        },
+        {
+          "publishedAt": "2026-12-03T18:37:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "Le président a qualifié de fausse une information du Washington Post selon laquelle il sondait son entourage pour remplacer Hegseth. Le ministre est fragilisé par l'impopularité de la guerre contre l'Iran ; les démocrates contrôleront les deux chambres du Congrès en janvier.",
+          "tab": "international",
+          "title": "Trump dément vouloir limoger son ministre de la Défense Pete Hegseth",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/03/trump-nie-toute-intention-de-renvoyer-son-ministre-de-la-defense-un-dur-a-cuire-BVN5NWLMLFGBXJONWHNWARSFQQ/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/Screenshot-2026-12-03-at-10_24_29_20261203-082437.png",
+          "publishedAt": "2026-12-03T09:39:00+01:00",
+          "source": "The Kyiv Independent, AFP",
+          "summary": "Le centre commercial du quartier d'Obolon, situé au-dessus de la station de métro Heroïv Dnipra, a été touché jeudi matin, faisant aussi 12 blessés, selon le maire Vitali Klitschko. La veille, un musicien de l'Opéra national avait été tué par un drone tombé près du bâtiment.",
+          "tab": "guerres",
+          "title": "Kiev : une frappe russe sur un centre commercial fait au moins 4 morts",
+          "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2305291055_20261203-233555.jpg",
+          "publishedAt": "2026-12-04T00:39:00+01:00",
+          "source": "The Kyiv Independent",
+          "summary": "Dmitri Peskov a évoqué des actions symétriques, sans les préciser, en réponse à la proposition polonaise soutenue par Marco Rubio. L'Otan n'a pas trouvé de consensus sur cette idée, selon Mark Rutte.",
+          "tab": "guerres",
+          "tag": "Suivi",
+          "title": "Le Kremlin menace la Pologne si elle abat des missiles russes au-dessus de l'Ukraine",
+          "url": "https://kyivindependent.com/kremlin-threatens-symmetrical-actions-if-poland-shoots-down-russian-missiles-over-ukraine/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-03_18-08-54_20261204-025518_20261204-025547.jpg",
+          "publishedAt": "2026-12-04T04:14:00+01:00",
+          "source": "The Kyiv Independent",
+          "summary": "Des habitants ont signalé des explosions à Dzerjinsk, où se trouve l'usine Sverdlov, l'un des plus grands producteurs d'explosifs militaires russes, et un incendie près d'un arsenal à Iouganets. Les dégâts n'ont pas pu être vérifiés de façon indépendante.",
+          "tab": "guerres",
+          "title": "Russie : une usine d'explosifs et un arsenal visés par des drones près de Nijni Novgorod",
+          "url": "https://kyivindependent.com/fires-explosions-reported-in-russias-nizhny-novgorod-oblast-amid-drone-attack/"
+        },
+        {
+          "publishedAt": "2026-12-03T18:07:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "Des débris d'un missile de croisière intercepté sont tombés sur un immeuble de bureaux, blessant légèrement quatre personnes. Depuis la reprise des combats en juillet, les attaques houthies ont fait 27 morts en Arabie saoudite selon Riyad.",
+          "tab": "guerres",
+          "title": "Le centre de Riyad touché pour la première fois par une frappe attribuée aux Houthis",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/03/le-centre-de-riyad-touche-pour-la-premiere-fois-par-une-frappe-attribuee-aux-houthis-2JFJ4XWELRB2NB3G7U2GLHJHRI/"
+        },
+        {
+          "image": "https://i.iranintl.com/images/rdk9umy0/production/74cedd2b4ad174bf263ef1b943ca4c704c487289-1280x853.jpg?rect=0,91,1280,672&w=1200&h=630&q=66&fit=max&auto=format",
+          "publishedAt": "2026-12-04T03:44:00+01:00",
+          "source": "Iran International",
+          "summary": "Les membres du Conseil de sécurité de l'ONU ont réclamé la fin des attaques contre les navires marchands, alors que le blocus naval américain des ports iraniens se poursuit. Le rial est tombé à environ 3 millions pour un dollar et l'inflation avoisine 86 %. Iran International est un média d'opposition basé à l'étranger.",
+          "tab": "guerres",
+          "title": "Ormuz : le Conseil de sécurité appelle à la liberté de navigation",
+          "url": "https://www.iranintl.com/en/202612040201"
+        },
+        {
+          "publishedAt": "2026-12-04T00:07:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "Depuis mars, la mission a arraisonné sept pétroliers soupçonnés de transporter du pétrole russe. L'UE a placé 670 navires sur liste noire ; Londres et Paris organisent vendredi une conférence pour maintenir la pression.",
+          "tab": "guerres",
+          "title": "Méditerranée : l'opération européenne Irini traque la flotte fantôme russe",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/04/au-coeur-de-la-mediterranee-leurope-traque-la-flotte-fantome-russe-QKUJXNDQH5HL7LAJSYDCINZ6DA/"
+        },
+        {
+          "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-1358097413--1-_20261203-171924.jpg",
+          "publishedAt": "2026-12-03T18:31:00+01:00",
+          "source": "The Kyiv Independent",
+          "summary": "La Banque nationale d'Ukraine prévoit ce changement au plus tôt au second semestre 2027, l'UE représentant 65 % du commerce de biens du pays en 2025. La hryvnia reste la monnaie nationale et les conditions de change des ménages ne changent pas.",
+          "tab": "economie",
+          "title": "Ukraine : la banque centrale va passer du dollar à l'euro comme devise de référence",
+          "url": "https://kyivindependent.com/ukraines-national-bank-to-switch-from-dollar-to-euro-as-reference-currency-amid-eu-push/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2024/05/Ia-oui-oui-1024x496.webp",
+          "publishedAt": "2026-12-03T14:39:00+01:00",
+          "source": "Next",
+          "summary": "Selon sa déclaration fiscale consultée par le New York Times, la fondation détient l'équivalent de 167 milliards de dollars en parts d'OpenAI, ce qui en fait la plus riche des États-Unis. Elle n'a versé qu'environ 41 millions de dollars de subventions en 2025.",
+          "tab": "economie",
+          "title": "La fondation OpenAI pèse 167 milliards de dollars",
+          "url": "https://next.ink/271894/forte-de-167-milliards-de-dollars-la-fondation-openai-devient-la-plus-riche-des-etats-unis/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2026/04/ia-hopital-1024x495.webp",
+          "publishedAt": "2026-12-03T08:00:00+01:00",
+          "source": "Next",
+          "summary": "Les livraisons de PC reculeraient de 13,9 % en 2026 puis de 11,2 % en 2027, au plus bas depuis 2005. Pour les smartphones, IDC anticipe 14 % de baisse cette année et 12,6 % l'an prochain.",
+          "tab": "economie",
+          "title": "Pénurie de mémoire : IDC prévoit une deuxième année de chute pour les PC et smartphones",
+          "url": "https://next.ink/271809/la-crise-de-la-memoire-pousse-les-marches-pc-et-smartphone-vers-une-deuxieme-annee-noire/"
+        },
+        {
+          "image": "https://r2.vert.eco/2026/12/03164641/image-42b26cde-a248-8008-ac2d-e1ed105efa9c.jpg",
+          "publishedAt": "2026-12-03T18:04:00+01:00",
+          "source": "Vert, AFP",
+          "summary": "Selon Météo-France, la température moyenne atteint environ 15 °C, soit 0,5 °C de plus que le précédent record de 2022 et 3,3 °C au-dessus de l'ère préindustrielle. Plus de 100 000 hectares ont brûlé, du jamais-vu depuis 50 ans.",
+          "tab": "ecologie",
+          "title": "Climat : 2026 sera l'année la plus chaude jamais mesurée en France",
+          "url": "https://vert.eco/climat/elle-prefigure-lavenir-2026-sera-lannee-la-plus-chaude-jamais-mesuree-en-france/"
+        },
+        {
+          "publishedAt": "2026-12-03T13:07:00+01:00",
+          "source": "AFP via La DH",
+          "summary": "L'Organisation météorologique mondiale prévoit une anomalie moyenne de 3,6 °C dans le Pacifique équatorial de décembre à février, contre 2,6 °C lors du record de 2015-2016. L'ONU estime que 49 millions de personnes supplémentaires pourraient basculer dans l'insécurité alimentaire aiguë d'ici fin 2027.",
+          "tab": "ecologie",
+          "title": "El Niño : l'épisode actuel est le plus puissant jamais observé, selon l'OMM",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/03/el-nino-est-le-plus-puissant-jamais-observe-selon-lonu-XTSECUOJH5AJVEVVDROWA47CDE/"
+        },
+        {
+          "image": "https://r2.vert.eco/2026/12/02165141/image-42926cde-a248-804e-b833-c56f94e8ef5c.jpg",
+          "publishedAt": "2026-12-02T18:04:00+01:00",
+          "source": "Vert",
+          "summary": "La deuxième édition des Futurs énergétiques 2050 table sur une consommation d'environ 980 TWh en 2050, contre 1 450 TWh aujourd'hui. Trois scénarios prévoient de 6 à 22 EPR2, un seul une sortie complète du nucléaire.",
+          "tab": "ecologie",
+          "title": "Neutralité carbone 2050 : RTE publie cinq scénarios, avec ou sans nouveau nucléaire",
+          "url": "https://vert.eco/energie/la-neutralite-carbone-en-2050-cest-encore-possible-selon-deux-rapports-dexperts-avec-ou-sans-nucleaire/"
+        },
+        {
+          "publishedAt": "2026-12-02T07:00:00+01:00",
+          "source": "Reporterre",
+          "summary": "Reporterre dévoile le plan du gouvernement pour l'Office national des forêts sur cinq ans. Les syndicats craignent que l'absence d'objectif chiffré serve à justifier davantage de coupes rases.",
+          "tab": "ecologie",
+          "title": "Forêts : le contrat entre l'État et l'ONF publié avec près d'un an de retard",
+          "url": "https://reporterre.net/Gueule-de-bois-pour-les-forets-l-Etat-ouvre-grand-la-porte-aux-coupes-rases"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2025/07/Cadenas-ouvert1-1024x496.webp",
+          "publishedAt": "2026-12-02T17:25:00+01:00",
+          "source": "Next",
+          "summary": "La banque a suspendu son site et ses applications après une attaque survenue le 1er décembre, qui a entraîné une fuite de données d'ampleur encore inconnue. Aucune opération frauduleuse n'a été relevée à ce stade ; la CNIL a été notifiée et une plainte déposée.",
+          "tab": "tech",
+          "title": "BRED Banque Populaire victime d'une cyberattaque",
+          "url": "https://next.ink/brief-article/bred-banque-populaire-victime-dune-cyberattaque-le-site-web-et-les-apps-suspendus/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2026/12/shadow-1024x546.jpg",
+          "publishedAt": "2026-12-03T17:02:00+01:00",
+          "source": "Next",
+          "summary": "Le service de PC dans le nuage, coupé depuis le 29 novembre, a rouvert ses six centres de données. Selon son directeur technique, les assaillants cherchaient à exploiter les GPU pour miner de la cryptomonnaie ; aucune donnée client n'aurait été touchée.",
+          "tab": "tech",
+          "title": "Shadow rétabli après une attaque menée par des agents IA",
+          "url": "https://next.ink/brief-article/shadow-toujours-a-larret-apres-des-attaques/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2026/09/openai-dots-1024x535.jpg",
+          "publishedAt": "2026-12-03T15:34:00+01:00",
+          "source": "Next",
+          "summary": "Ces agents, dotés de leur propre ordinateur et navigateur dans le nuage, poursuivent des tâches entre les conversations. Le déploiement progressif, France comprise, est réservé aux abonnés Plus et supérieurs ; un réglage d'amélioration du modèle reste activé par défaut.",
+          "tab": "tech",
+          "title": "OpenAI déploie ses agents personnels dots en Europe",
+          "url": "https://next.ink/272003/agents-personnels-openai-fait-debouler-ses-dots-sur-leurope/"
+        },
+        {
+          "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/01-1.jpg",
+          "publishedAt": "2026-12-02T14:51:00+01:00",
+          "source": "404 Media",
+          "summary": "En testant la nouvelle fonction dans un café, un journaliste de 404 Media a constaté que la montre transcrivait des échanges auxquels il ne participait pas. Les résumés apparaissaient ensuite sur la montre et l'iPhone.",
+          "tab": "tech",
+          "title": "Apple Watch : la fonction Siri Recap enregistre aussi les conversations des passants",
+          "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2024/06/Raspberryia-1024x496.webp",
+          "publishedAt": "2026-12-02T17:11:00+01:00",
+          "source": "Next",
+          "summary": "Les images du système sont désormais générées chaque jour, et l'installation d'un navigateur devient un choix au premier démarrage. Raspberry Pi invoque la multiplication des failles trouvées grâce à l'IA.",
+          "tab": "tech",
+          "title": "Raspberry Pi OS retire Chromium et Firefox de ses images standard",
+          "url": "https://next.ink/271738/raspberry-pi-os-passe-aux-images-quotidiennes-et-retire-les-navigateurs/"
+        },
+        {
+          "image": "https://next.ink/wp-content/uploads/2025/08/Openai1-1024x496.webp",
+          "publishedAt": "2026-12-02T09:28:00+01:00",
+          "source": "Next",
+          "summary": "Dans une plainte amendée devant la justice fédérale californienne, Apple reproche à OpenAI d'avoir obtenu ces informations en recrutant d'anciens salariés. Le juge s'est dit très probablement favorable à une injonction ; OpenAI conteste et contre-attaque.",
+          "tab": "tech",
+          "title": "Apple accuse OpenAI de lui avoir dérobé 481 secrets d'affaires",
+          "url": "https://next.ink/271439/apple-accuse-openai-davoir-derobe-481-secrets-daffaires/"
+        },
+        {
+          "publishedAt": "2026-12-04T06:45:00+01:00",
+          "source": "PBS NOVA",
+          "summary": "Le koala est le seul non-primate à avoir des empreintes digitales, si proches des nôtres que l'anthropologue Maciej Henneberg n'a pas su les distinguer au microscope dans ses travaux de 1996. Ce trait serait apparu par évolution convergente, nos lignées étant séparées depuis plus de 100 millions d'années.",
+          "tab": "savoir",
+          "title": "Les koalas ont des empreintes digitales presque identiques aux nôtres",
+          "url": "https://www.pbs.org/wgbh/nova/article/koala-fingerprints"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "items": [
